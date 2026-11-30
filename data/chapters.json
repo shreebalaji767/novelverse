@@ -3592,6 +3592,15 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-01.md",
       "publishedAt": "2026-11-30",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-02",
+      "number": "02",
+      "order": 2,
+      "title": "An Unidentified Superhuman",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-02.md",
+      "publishedAt": "2026-11-30",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
   "updatedAt": "2026-11-30"
