@@ -407,6 +407,158 @@
           "description": "Commercial families and businesses involved in goods, transport, lending, supplies and trade."
         }
       ]
+    },
+    {
+      "id": "red-verdict-world",
+      "novelId": "red-verdict",
+      "name": "The World of RED VERDICT",
+      "type": "Modern superhero setting · Science fiction · Urban fantasy",
+      "summary": "A modern Earth-like world in which approximately 0.8% of humanity possesses superhuman abilities known as Gifts. Superheroes are licensed and regulated, but hero work has also become a commercial entertainment industry. Agencies compete for sponsorships, rankings, media attention and government contracts, while ordinary professionals remain essential to public safety. The central conflict concerns how society can hold powerful individuals accountable without placing every Gift under centralized control.",
+      "geography": "New Avalon is the principal metropolitan setting. Major locations include GHA Headquarters, Crimson Tower, Frost Estate, Morgan Research Institute, Blackwell Manor, Meridian Complex and the abandoned Project Aegis Laboratory.",
+      "history": "Project Aegis began as a program intended to protect humanity from catastrophic Gift incidents. It was abandoned, but its technology and institutional legacy became central to the Meridian Board's plans. The Board is rebuilding the Crown Engine, a network capable of interfering with superhuman abilities across the globe. Victoria's emergence as Red Verdict brings the conflict into public view.",
+      "powerHierarchy": [
+        {
+          "level": 1,
+          "title": "Special Threat Class",
+          "description": "A separate designation for individuals whose abilities cannot be adequately evaluated using conventional hero ranks. Victoria receives this classification."
+        },
+        {
+          "level": 2,
+          "title": "A Rank",
+          "description": "International elite heroes with the ability and record to operate at the highest level."
+        },
+        {
+          "level": 3,
+          "title": "B Rank",
+          "description": "National-level heroes."
+        },
+        {
+          "level": 4,
+          "title": "C Rank",
+          "description": "Regional-level heroes."
+        },
+        {
+          "level": 5,
+          "title": "D Rank",
+          "description": "Local-level heroes."
+        },
+        {
+          "level": 6,
+          "title": "E Rank",
+          "description": "Beginner-level registered heroes."
+        }
+      ],
+      "locations": [
+        {
+          "id": "new-avalon",
+          "name": "New Avalon",
+          "description": "The principal metropolitan city and primary setting, including the financial district where Victoria first becomes publicly known."
+        },
+        {
+          "id": "crimson-tower",
+          "name": "Crimson Tower",
+          "description": "Headquarters of Helena Crimson's Crimson Vanguard Corporation."
+        },
+        {
+          "id": "gha-headquarters",
+          "name": "GHA Headquarters",
+          "description": "The central administrative base of the Global Hero Administration, responsible for regulation, rankings and international emergency coordination."
+        },
+        {
+          "id": "frost-estate",
+          "name": "Frost Estate",
+          "description": "Seraphina Frost's private residence."
+        },
+        {
+          "id": "morgan-research-institute",
+          "name": "Morgan Research Institute",
+          "description": "Celeste Morgan's scientific facility for the study of Gifts."
+        },
+        {
+          "id": "blackwell-manor",
+          "name": "Blackwell Manor",
+          "description": "Morgana Blackwell's private and secretive residence."
+        },
+        {
+          "id": "meridian-complex",
+          "name": "Meridian Complex",
+          "description": "The secret central facility associated with the Meridian Board's conspiracy."
+        },
+        {
+          "id": "project-aegis-laboratory",
+          "name": "Project Aegis Laboratory",
+          "description": "An abandoned research facility tied to the original Project Aegis program."
+        }
+      ],
+      "organizations": [
+        {
+          "id": "global-hero-administration",
+          "name": "Global Hero Administration (GHA)",
+          "description": "Regulates registered superheroes, maintains rankings and coordinates international emergency responses."
+        },
+        {
+          "id": "crimson-vanguard",
+          "name": "Crimson Vanguard Corporation",
+          "description": "Helena's hero-management company, handling sponsorships, contracts, equipment and professional hero management."
+        },
+        {
+          "id": "meridian-board",
+          "name": "Meridian Board",
+          "description": "A secret organization of businesspeople, administrators and former government officials seeking centralized control of superhuman abilities."
+        },
+        {
+          "id": "independent-villain-network",
+          "name": "Independent Villain Network",
+          "description": "A loose collection of criminal organizations, underground technology suppliers and independent supervillains."
+        },
+        {
+          "id": "project-aegis",
+          "name": "Project Aegis",
+          "description": "An abandoned scientific program originally designed to protect humanity from catastrophic Gift incidents."
+        },
+        {
+          "id": "crown-engine",
+          "name": "The Crown Engine",
+          "description": "A technological network being rebuilt by the Meridian Board, capable of interfering with and coordinating Gift-related systems."
+        }
+      ],
+      "timeline": [
+        {
+          "id": "aegis-program",
+          "title": "Project Aegis",
+          "date": "Before the main storyline",
+          "description": "A scientific program is established to protect humanity from catastrophic Gift incidents and is later abandoned."
+        },
+        {
+          "id": "victoria-emergence",
+          "title": "The emergence of Red Verdict",
+          "date": "Opening events",
+          "description": "Victoria stops a catastrophic supervillain attack in New Avalon's financial district and becomes a public sensation."
+        },
+        {
+          "id": "meridian-reconstruction",
+          "title": "The Crown Engine reconstruction",
+          "date": "Main storyline",
+          "description": "The Meridian Board rebuilds the Crown Engine as an instrument capable of interfering with Gifts across the globe."
+        }
+      ],
+      "socialCustoms": [
+        "Hero registration and licensing",
+        "Public hero rankings",
+        "Agency sponsorships and celebrity interviews",
+        "Superhero merchandise",
+        "Supervillain insurance policies",
+        "Specialized disaster-response teams",
+        "International superhero tournaments",
+        "Government oversight of Gift use"
+      ],
+      "narrativeRules": [
+        "Victoria is an adult female protagonist; romance is excluded.",
+        "The setting combines modern institutions, superhuman Gifts and science-fiction technology.",
+        "Hero work must account for civilian safety, legal authority and public accountability.",
+        "Ordinary professionals and citizens have meaningful roles in emergencies.",
+        "The Crown Engine conspiracy must be resolved through established evidence, capabilities and consequences."
+      ]
     }
   ]
 }
