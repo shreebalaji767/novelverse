@@ -3610,6 +3610,15 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-03.md",
       "publishedAt": "2026-11-30",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-04",
+      "number": "04",
+      "order": 4,
+      "title": "The World's Most Expensive Surveillance Operation",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-04.md",
+      "publishedAt": "2026-11-30",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
   "updatedAt": "2026-11-30"
