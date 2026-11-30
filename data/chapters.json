@@ -3619,6 +3619,15 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-04.md",
       "publishedAt": "2026-11-30",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-05",
+      "number": "05",
+      "order": 5,
+      "title": "A Hero Without a License",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-05.md",
+      "publishedAt": "2026-11-30",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
   "updatedAt": "2026-11-30"
