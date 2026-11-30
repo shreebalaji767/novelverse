@@ -1472,6 +1472,553 @@
       ],
       "relationships": [],
       "appearances": []
+    },
+    {
+      "id": "tshv-victoria-vale",
+      "novelId": "superhero-association-thinks-im-a-villain",
+      "name": "Victoria Vale",
+      "aliases": [],
+      "role": "Main protagonist · Unregistered superhero · Age 27",
+      "summary": "A calm, intelligent and practical woman who wants a peaceful ordinary life despite possessing extraordinary abilities. She secretly saves people in a black-and-white costume with crimson details, avoids fame and refuses to register with the Global Hero Association.",
+      "appearance": "Her civilian appearance is not yet fixed. Her secret hero costume is black and white with crimson details.",
+      "personality": "Calm, intelligent, practical, observant and occasionally lazy. She dislikes unnecessary attention, publicity and administrative complications. Her humour is usually dry and situational.",
+      "history": "Victoria lives in New Avalon and secretly intervenes when disasters or crimes put people in danger. Repeated appearances at major incidents draw the attention of the Global Hero Association, which cannot identify her or classify her abilities.",
+      "abilities": [
+        {
+          "name": "Extraordinary physical abilities",
+          "description": "Possesses immense strength, speed and durability."
+        },
+        {
+          "name": "Energy manipulation",
+          "description": "Can manipulate energy for offensive, defensive and practical purposes."
+        },
+        {
+          "name": "Kinetic force control",
+          "description": "Can control kinetic forces, allowing her to redirect or neutralise impacts."
+        },
+        {
+          "name": "Flight",
+          "description": "Can fly without conventional equipment."
+        },
+        {
+          "name": "Regeneration",
+          "description": "Can recover from injuries at an extraordinary rate."
+        },
+        {
+          "name": "Advanced spatial perception",
+          "description": "Perceives spatial relationships and movement with exceptional precision."
+        },
+        {
+          "name": "Adaptive resistance",
+          "description": "Develops resistance to attacks she has previously encountered; this ability has limits and does not prevent surprise or deception."
+        },
+        {
+          "name": "Prime Anomaly connection",
+          "description": "Her abilities appear connected to the mysterious Prime Anomaly."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Independent / Unregistered",
+          "description": "Has no official GHA licence or agency contract."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "id": "tshv-helena-cross",
+      "novelId": "superhero-association-thinks-im-a-villain",
+      "name": "Helena Cross",
+      "aliases": [],
+      "role": "Supreme Director of the Global Hero Association · Age 48",
+      "summary": "The intelligent, calculating and politically powerful head of the world's largest superhero regulatory organization. She is determined to preserve institutional authority while confronting an unidentified superhuman who refuses to follow its procedures.",
+      "appearance": "Not yet specified.",
+      "personality": "Strategic, controlled, politically perceptive and accustomed to managing powerful people and competing institutions.",
+      "history": "As Supreme Director, Helena oversees licensing, rankings, international coordination, intelligence and public accountability. Victoria's repeated interference with official operations becomes a major institutional problem.",
+      "abilities": [],
+      "affiliations": [
+        {
+          "name": "Global Hero Association",
+          "description": "Supreme Director."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "id": "tshv-vanessa-blaze",
+      "novelId": "superhero-association-thinks-im-a-villain",
+      "name": "Vanessa Blaze",
+      "aliases": [],
+      "role": "World Rank 8 · Legendary fire heroine · Age 42",
+      "summary": "A celebrated fire heroine with an enormous personality, competitive instincts and years of field experience. Victoria's unexplained strength becomes an irresistible challenge to her professional pride.",
+      "appearance": "Not yet specified.",
+      "personality": "Bold, competitive, expressive and confident, with the instincts of a veteran frontline hero.",
+      "history": "Years of high-profile missions have made Vanessa one of the best-known registered heroines. She becomes involved as the Association tries to understand Victoria's capabilities.",
+      "abilities": [
+        {
+          "name": "Fire manipulation",
+          "description": "Controls and projects powerful flames for combat and rescue operations."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Global Hero Association",
+          "description": "World Rank 8."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "id": "tshv-miranda-sterling",
+      "novelId": "superhero-association-thinks-im-a-villain",
+      "name": "Dr. Miranda Sterling",
+      "aliases": [],
+      "role": "Chief Scientific Researcher · Age 45",
+      "summary": "A brilliant and eccentric scientist whose professional curiosity is captured by Victoria's impossible abilities and the data that conventional superpower models cannot explain.",
+      "appearance": "Not yet specified.",
+      "personality": "Brilliant, eccentric, analytical and intensely curious. She can become so absorbed in a research question that ordinary social expectations escape her.",
+      "history": "Leads scientific research connected to superhuman abilities and their evaluation. Victoria's unexplained power profile challenges accepted research models.",
+      "abilities": [
+        {
+          "name": "Scientific expertise",
+          "description": "Specialises in superhuman biology, ability measurement and anomalous phenomena."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Global Hero Association",
+          "description": "Chief Scientific Researcher."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "id": "tshv-selene-voss",
+      "novelId": "superhero-association-thinks-im-a-villain",
+      "name": "Selene Voss",
+      "aliases": [],
+      "role": "World Rank 15 · Shadow specialist · Age 39",
+      "summary": "A quiet, calculating heroine who specialises in stealth and intelligence. She is assigned to investigate Victoria and must distinguish genuine evidence from assumptions made by the Association.",
+      "appearance": "Not yet specified.",
+      "personality": "Quiet, patient, observant and calculating. Prefers preparation and reliable information to dramatic confrontation.",
+      "history": "Works in intelligence-oriented operations and covert assignments. Her investigation of Victoria places her between institutional orders and the evidence she personally uncovers.",
+      "abilities": [
+        {
+          "name": "Shadow specialisation",
+          "description": "Uses shadow-oriented superhuman abilities for stealth and intelligence operations; exact limits remain to be established."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Global Hero Association",
+          "description": "World Rank 15."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "id": "tshv-catherine-stone",
+      "novelId": "superhero-association-thinks-im-a-villain",
+      "name": "Catherine Stone",
+      "aliases": [],
+      "role": "Former World Rank 1 · Retired legendary heroine · Age 50",
+      "summary": "A retired heroine whose reputation and experience continue to influence the superhero world. Her perspective carries weight even when she no longer participates in active ranking.",
+      "appearance": "Not yet specified.",
+      "personality": "Experienced, composed and independent; her precise temperament will be developed through her role in the story.",
+      "history": "Once held the number-one world ranking. Retirement has not erased her influence or the lessons she learned from decades of superhero work.",
+      "abilities": [
+        {
+          "name": "Veteran hero experience",
+          "description": "Possesses extensive operational knowledge from a legendary career; specific powers are not yet established."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Former Global Hero Association",
+          "description": "Retired from active hero service."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "id": "tshv-rebecca-shaw",
+      "novelId": "superhero-association-thinks-im-a-villain",
+      "name": "Rebecca Shaw",
+      "aliases": [],
+      "role": "Director of Hero Personnel · Age 36",
+      "summary": "A practical and stylish administrator who is constantly exhausted by personnel disputes, scheduling problems and the administrative disasters created by superhero operations.",
+      "appearance": "Not yet specified.",
+      "personality": "Practical, efficient, direct and dryly humorous. She values clear procedures but knows when paperwork is obstructing real work.",
+      "history": "Manages hero personnel and the human consequences of the Association's policies. Victoria's unregistered interventions generate a stream of unusual staffing and disciplinary questions.",
+      "abilities": [
+        {
+          "name": "Personnel management",
+          "description": "Experienced in hero recruitment, deployment administration and institutional procedures."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Global Hero Association",
+          "description": "Director of Hero Personnel."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "id": "tshv-eleanor-frost",
+      "novelId": "superhero-association-thinks-im-a-villain",
+      "name": "Eleanor Frost",
+      "aliases": [],
+      "role": "World Rank 12 · Cryokinetic heroine · Age 29",
+      "summary": "A disciplined heroine assigned to investigate Victoria. She approaches the assignment as a professional responsibility, even as the evidence complicates the Association's initial assumptions.",
+      "appearance": "Not yet specified.",
+      "personality": "Disciplined, focused and professional.",
+      "history": "A registered high-ranking heroine whose cryokinetic abilities make her valuable in containment and disaster response. She is assigned to the investigation of the unidentified woman.",
+      "abilities": [
+        {
+          "name": "Cryokinesis",
+          "description": "Controls ice and cold for containment, defence and combat."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Global Hero Association",
+          "description": "World Rank 12."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "id": "tshv-atlas",
+      "novelId": "superhero-association-thinks-im-a-villain",
+      "name": "Atlas",
+      "aliases": [],
+      "role": "World Rank 3 · Strength-based hero · Age 34",
+      "summary": "A powerful registered hero who repeatedly attempts to capture Victoria. His confidence in direct force makes their encounters a recurring source of conflict and comedy.",
+      "appearance": "Not yet specified.",
+      "personality": "Confident, forceful and accustomed to being treated as a decisive answer to physical threats.",
+      "history": "One of the world's highest-ranked heroes. The Association turns to him when it believes Victoria must be physically contained.",
+      "abilities": [
+        {
+          "name": "Superhuman strength",
+          "description": "Possesses extraordinary physical strength; other capabilities are not yet specified."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Global Hero Association",
+          "description": "World Rank 3."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "id": "tshv-akari-fujimoto",
+      "novelId": "superhero-association-thinks-im-a-villain",
+      "name": "Akari Fujimoto",
+      "aliases": [],
+      "role": "Japanese agency commander · Age 34",
+      "summary": "A Japanese superhero agency commander who specialises in precision energy manipulation and brings a disciplined operational perspective to international incidents.",
+      "appearance": "Not yet specified.",
+      "personality": "Disciplined, precise and command-oriented.",
+      "history": "Leads a Japanese hero agency and participates in international coordination when incidents involving Victoria cross national boundaries.",
+      "abilities": [
+        {
+          "name": "Precision energy manipulation",
+          "description": "Manipulates energy with a high degree of control and accuracy."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Japanese superhero agency",
+          "description": "Agency commander."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "id": "tshv-amara-okonkwo",
+      "novelId": "superhero-association-thinks-im-a-villain",
+      "name": "Amara Okonkwo",
+      "aliases": [],
+      "role": "International rescue specialist · Age 37",
+      "summary": "An internationally respected rescue heroine whose gravity manipulation and extraordinary durability make her particularly effective during large-scale disasters.",
+      "appearance": "Not yet specified.",
+      "personality": "Steady, compassionate, decisive and focused on civilian safety.",
+      "history": "Works across national borders in disaster response and rescue operations. She evaluates Victoria's actions through their consequences for civilians.",
+      "abilities": [
+        {
+          "name": "Gravity manipulation",
+          "description": "Manipulates gravitational forces for rescue, movement and defensive operations."
+        },
+        {
+          "name": "Extraordinary durability",
+          "description": "Can withstand severe physical forces."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "International rescue network",
+          "description": "Specialist in cross-border disaster response."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "id": "tshv-isabelle-laurent",
+      "novelId": "superhero-association-thinks-im-a-villain",
+      "name": "Isabelle Laurent",
+      "aliases": [],
+      "role": "European hero representative · Age 41",
+      "summary": "A European representative with electromagnetic abilities and diplomatic intelligence. She understands that superhero incidents can quickly become international political disputes.",
+      "appearance": "Not yet specified.",
+      "personality": "Diplomatic, perceptive and politically astute.",
+      "history": "Represents European hero interests in international discussions and helps navigate the diplomatic consequences of the Victoria investigation.",
+      "abilities": [
+        {
+          "name": "Electromagnetic manipulation",
+          "description": "Controls electromagnetic phenomena; operational limits remain to be established."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "European hero representation",
+          "description": "International representative."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "id": "tshv-ananya-rao",
+      "novelId": "superhero-association-thinks-im-a-villain",
+      "name": "Ananya Rao",
+      "aliases": [],
+      "role": "South Asian disaster-response heroine · Age 35",
+      "summary": "A disaster-response specialist whose thermal control and protective barriers make her valuable in dangerous rescue environments.",
+      "appearance": "Not yet specified.",
+      "personality": "Practical, composed and protective of civilians.",
+      "history": "Works in regional and international disaster response. Her priorities are the safety of affected communities and the reliability of emergency coordination.",
+      "abilities": [
+        {
+          "name": "Thermal control",
+          "description": "Controls heat and temperature for rescue and defensive purposes."
+        },
+        {
+          "name": "Protective barriers",
+          "description": "Creates barriers to shield people and structures from danger."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "South Asian disaster-response network",
+          "description": "Regional disaster-response heroine."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "id": "tshv-eleanor-whitmore",
+      "novelId": "superhero-association-thinks-im-a-villain",
+      "name": "Eleanor Whitmore",
+      "aliases": [],
+      "role": "Minister of Superhuman Affairs · Age 52",
+      "summary": "A senior government minister responsible for superhuman policy, licensing frameworks and the political relationship between national authorities and the GHA.",
+      "appearance": "Not yet specified.",
+      "personality": "Politically experienced, cautious and focused on national responsibility.",
+      "history": "Oversees government policy affecting superhuman activity. Victoria's unregistered interventions raise questions about public safety, legal authority and institutional jurisdiction.",
+      "abilities": [],
+      "affiliations": [
+        {
+          "name": "Government",
+          "description": "Minister of Superhuman Affairs."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "id": "tshv-nadia-mercer",
+      "novelId": "superhero-association-thinks-im-a-villain",
+      "name": "Nadia Mercer",
+      "aliases": [],
+      "role": "National Intelligence Director · Age 46",
+      "summary": "The head of national intelligence, responsible for evaluating security threats and coordinating sensitive investigations involving superhuman activity.",
+      "appearance": "Not yet specified.",
+      "personality": "Discreet, analytical and security-minded.",
+      "history": "Leads intelligence assessments connected to superhuman threats. The Prime Anomaly investigation may expose information that her department has kept compartmentalised.",
+      "abilities": [
+        {
+          "name": "Intelligence leadership",
+          "description": "Directs national intelligence operations and threat assessment."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "National intelligence service",
+          "description": "National Intelligence Director."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "id": "tshv-vivienne-hart",
+      "novelId": "superhero-association-thinks-im-a-villain",
+      "name": "Vivienne Hart",
+      "aliases": [],
+      "role": "Chairwoman of Hart Global Technologies · Age 43",
+      "summary": "A corporate leader whose company is a major supplier of superhero equipment. She understands the commercial value and political influence of the superhuman industry.",
+      "appearance": "Not yet specified.",
+      "personality": "Strategic, commercially sophisticated and attentive to institutional power.",
+      "history": "Leads Hart Global Technologies, a major supplier of superhero equipment. The changing balance between the GHA, government and independent superhumans affects her business interests.",
+      "abilities": [],
+      "affiliations": [
+        {
+          "name": "Hart Global Technologies",
+          "description": "Chairwoman."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "id": "tshv-puppeteer",
+      "novelId": "superhero-association-thinks-im-a-villain",
+      "name": "The Puppeteer",
+      "aliases": [],
+      "role": "Criminal mastermind · Age 44",
+      "summary": "A criminal strategist who manipulates political, corporate and underworld networks. The Puppeteer prefers indirect control to public confrontation.",
+      "appearance": "Identity and appearance are not yet specified.",
+      "personality": "Patient, manipulative, calculating and difficult to read.",
+      "history": "Operates through layered networks and intermediaries. Their influence reaches beyond conventional criminal activity into political and corporate systems.",
+      "abilities": [
+        {
+          "name": "Network manipulation",
+          "description": "Uses influence, leverage and intermediaries to manipulate organisations and individuals; supernatural abilities are not yet established."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "International criminal networks",
+          "description": "Strategic influence across multiple organisations."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "id": "tshv-morgana-vex",
+      "novelId": "superhero-association-thinks-im-a-villain",
+      "name": "Morgana Vex",
+      "aliases": [],
+      "role": "Commander of an underground weapons network · Age 38",
+      "summary": "A dangerous criminal commander whose organisation specialises in anti-superhuman technology and equipment.",
+      "appearance": "Not yet specified.",
+      "personality": "Commanding, pragmatic and ruthless in pursuit of operational goals.",
+      "history": "Leads an underground weapons network that develops, acquires or distributes technology designed to counter superhuman abilities.",
+      "abilities": [
+        {
+          "name": "Anti-superhuman technology expertise",
+          "description": "Understands and deploys specialised equipment intended to counter superhuman abilities."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Underground weapons network",
+          "description": "Commander."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "id": "tshv-lady-voltage",
+      "novelId": "superhero-association-thinks-im-a-villain",
+      "name": "Lady Voltage",
+      "aliases": [],
+      "role": "Energy-based criminal · Age 33",
+      "summary": "A dangerous and theatrical criminal whose energy-based abilities make her a conspicuous threat and a recurring source of unpredictable incidents.",
+      "appearance": "Not yet specified.",
+      "personality": "Theatrical, dangerous and attention-seeking.",
+      "history": "Known in criminal circles for energy-based offences and dramatic public appearances.",
+      "abilities": [
+        {
+          "name": "Energy manipulation",
+          "description": "Uses energy-based abilities in criminal operations; precise limits remain to be established."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Criminal underworld",
+          "description": "Independent criminal operator."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "id": "tshv-seraphine-blackwood",
+      "novelId": "superhero-association-thinks-im-a-villain",
+      "name": "Seraphine Blackwood",
+      "aliases": [],
+      "role": "Leader of an international criminal financial network · Age 47",
+      "summary": "A sophisticated criminal leader who controls an international financial network and understands how money, shell organisations and influence can move events without visible force.",
+      "appearance": "Not yet specified.",
+      "personality": "Sophisticated, patient, calculating and financially astute.",
+      "history": "Leads an international criminal financial network whose operations intersect with corporate, political and superhuman interests.",
+      "abilities": [
+        {
+          "name": "Financial network operations",
+          "description": "Uses financial structures and criminal intermediaries to conceal and move resources."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "International criminal financial network",
+          "description": "Leader."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "id": "tshv-evelyn-frost",
+      "novelId": "superhero-association-thinks-im-a-villain",
+      "name": "Dr. Evelyn Frost",
+      "aliases": [],
+      "role": "Independent anomalous-phenomena researcher · Age 40",
+      "summary": "A former government scientist who now independently researches anomalous phenomena. She knows important secrets about the origin of superpowers and may hold evidence connected to the Prime Anomaly.",
+      "appearance": "Not yet specified.",
+      "personality": "Analytical, independent and cautious about institutional control of sensitive research.",
+      "history": "Previously worked as a government scientist before becoming an independent researcher. Her knowledge links the present-day investigation to the earliest studies of superhuman phenomena.",
+      "abilities": [
+        {
+          "name": "Anomalous-phenomena research",
+          "description": "Specialises in investigating unexplained phenomena and the origins of superhuman abilities."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Independent research",
+          "description": "Former government scientist."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
     }
-  ]
+  ],
+  "updatedAt": "2026-11-30"
 }
