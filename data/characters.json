@@ -1136,6 +1136,342 @@
       "personality": "Socially perceptive and competitive.",
       "history": "Moves within the noble society of Yongjing.",
       "appearances": []
+    },
+    {
+      "id": "victoria-vale",
+      "novelId": "red-verdict",
+      "name": "Victoria Vale",
+      "role": "Protagonist · Red Verdict",
+      "summary": "25-year-old protagonist and newly revealed superheroine. After casually stopping a catastrophic attack, she becomes the focus of the hero industry and the GHA. She wants an ordinary, comfortable life and refuses to become a government-controlled weapon.",
+      "appearance": "Tall adult woman with long black hair, red eyes and a futuristic black-and-red superhero costume.",
+      "personality": "Sarcastic, confident, practical and independent. Values personal freedom and dislikes bureaucracy, celebrity attention and unnecessary obligations.",
+      "history": "Her public emergence begins when she stops a major supervillain attack in New Avalon's financial district. Her ability is classified as Special Threat Class because conventional rankings cannot adequately measure it.",
+      "abilities": [
+        {
+          "name": "Absolute Authority",
+          "description": "Victoria's exceptionally powerful Gift; its exact operating limits and demonstrated applications are revealed through the story."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Independent; later in contact with the GHA and multiple hero agencies.",
+          "description": "Primary professional or organizational association."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "id": "seraphina-frost",
+      "novelId": "red-verdict",
+      "name": "Seraphina Frost",
+      "role": "Major heroine · Ice Empress",
+      "summary": "A 44-year-old Rank A heroine and one of the world's most powerful established superheroes. She is competitive and disciplined, and takes a particular interest in the newcomer who may exceed the accepted limits of hero rankings.",
+      "appearance": "Elegant mature woman with a refined ice-themed superhero design.",
+      "personality": "Elegant, disciplined, competitive and composed.",
+      "history": "An internationally respected heroine whose position is challenged by Victoria's sudden arrival.",
+      "abilities": [
+        {
+          "name": "Ice-based superhuman abilities",
+          "description": "Ice-based superhuman abilities"
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Registered international heroine; GHA.",
+          "description": "Primary professional or organizational association."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "id": "helena-crimson",
+      "novelId": "red-verdict",
+      "name": "Helena Crimson",
+      "role": "Major heroine · Fire Queen",
+      "summary": "A 41-year-old former Rank A heroine and owner of Crimson Vanguard Corporation, a company handling hero management, sponsorships, contracts and equipment.",
+      "appearance": "Glamorous adult woman with a bold fire-themed style.",
+      "personality": "Outspoken, confident, commercially savvy and fiercely independent.",
+      "history": "After leaving active top-rank hero work, she built a powerful hero-management business and remains influential in the industry.",
+      "abilities": [
+        {
+          "name": "Fire manipulation",
+          "description": "Fire manipulation"
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Crimson Vanguard Corporation.",
+          "description": "Primary professional or organizational association."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "id": "evelyn-hart",
+      "novelId": "red-verdict",
+      "name": "Evelyn Hart",
+      "role": "GHA Director",
+      "summary": "A 46-year-old director of the Global Hero Administration. She has no superpowers but commands influence through regulation, emergency coordination, policy and political experience.",
+      "appearance": "Authoritative mature woman with a polished executive appearance.",
+      "personality": "Intelligent, controlled, politically experienced and highly competent.",
+      "history": "Responsible for an institution that must regulate extraordinary individuals while maintaining public safety and legitimacy.",
+      "abilities": [
+        {
+          "name": "No Gift",
+          "description": "No Gift"
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Global Hero Administration.",
+          "description": "Primary professional or organizational association."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "id": "celeste-morgan",
+      "novelId": "red-verdict",
+      "name": "Dr. Celeste Morgan",
+      "role": "Chief Gift Researcher",
+      "summary": "A 39-year-old scientist leading research into Gifts and investigating the unusual nature of Victoria's ability.",
+      "appearance": "Adult scientist with a laboratory coat, glasses and a tablet.",
+      "personality": "Brilliant, eccentric, curious and analytical.",
+      "history": "Her research connects the scientific study of Gifts with the questions raised by Project Aegis and the Crown Engine.",
+      "abilities": [
+        {
+          "name": "Gift research and scientific expertise; no confirmed combat Gift.",
+          "description": "Gift research and scientific expertise; no confirmed combat Gift."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Morgan Research Institute; GHA research division.",
+          "description": "Primary professional or organizational association."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "id": "morgana-blackwell",
+      "novelId": "red-verdict",
+      "name": "Morgana Blackwell",
+      "role": "Supervillainess",
+      "summary": "A 48-year-old independent criminal mastermind whose sophistication and theatricality conceal a separate agenda. She is not simply an agent of the Meridian Board.",
+      "appearance": "Sophisticated mature woman with an elegant dark wardrobe.",
+      "personality": "Calculating, theatrical, patient and strategic.",
+      "history": "Operates independently in the villain world and pursues objectives that may put her at odds with both heroes and the Meridian Board.",
+      "abilities": [
+        {
+          "name": "Not publicly established.",
+          "description": "Not publicly established."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Independent Villain Network; Blackwell Manor.",
+          "description": "Primary professional or organizational association."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "id": "diana-cross",
+      "novelId": "red-verdict",
+      "name": "Diana Cross",
+      "role": "Supporting heroine · Rescue specialist",
+      "summary": "A 38-year-old heroine specializing in water manipulation and rescue operations.",
+      "appearance": "Adult heroine in a practical aquatic rescue suit.",
+      "personality": "Calm, capable and rescue-focused.",
+      "history": "Works in disaster response, where precision and civilian safety matter more than publicity.",
+      "abilities": [
+        {
+          "name": "Water manipulation",
+          "description": "Water manipulation"
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "GHA emergency response.",
+          "description": "Primary professional or organizational association."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "id": "raven-black",
+      "novelId": "red-verdict",
+      "name": "Raven Black",
+      "role": "Supporting heroine · Stealth operative",
+      "summary": "A 35-year-old stealth specialist who undertakes covert operations and intelligence-gathering assignments.",
+      "appearance": "Adult woman with a dark, low-profile tactical hero outfit.",
+      "personality": "Observant, quiet, disciplined and cautious.",
+      "history": "Her work places her between conventional hero operations and investigations into clandestine organizations.",
+      "abilities": [
+        {
+          "name": "Stealth-oriented Gift and fieldcraft.",
+          "description": "Stealth-oriented Gift and fieldcraft."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "GHA specialist operations.",
+          "description": "Primary professional or organizational association."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "id": "monica-sterling",
+      "novelId": "red-verdict",
+      "name": "Monica Sterling",
+      "role": "Supporting heroine · Barrier specialist",
+      "summary": "A 42-year-old heroine known for electromagnetic barriers and defensive support.",
+      "appearance": "Mature heroine in a technical protective suit.",
+      "personality": "Methodical, dependable and protective.",
+      "history": "Provides defensive support during large-scale incidents and protects evacuation corridors.",
+      "abilities": [
+        {
+          "name": "Electromagnetic barrier generation",
+          "description": "Electromagnetic barrier generation"
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "GHA emergency response.",
+          "description": "Primary professional or organizational association."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "id": "isabella-grant",
+      "novelId": "red-verdict",
+      "name": "Isabella Grant",
+      "role": "Supporting heroine · International speedster",
+      "summary": "A 37-year-old internationally recognized speedster who participates in cross-border hero operations.",
+      "appearance": "Adult athletic heroine in a streamlined speedster suit.",
+      "personality": "Energetic, competitive and direct.",
+      "history": "Her international assignments expose her to different hero systems and the politics surrounding global rankings.",
+      "abilities": [
+        {
+          "name": "Superhuman speed",
+          "description": "Superhuman speed"
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "International hero network.",
+          "description": "Primary professional or organizational association."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "id": "catherine-moore",
+      "novelId": "red-verdict",
+      "name": "Catherine Moore",
+      "role": "Veteran disaster-response coordinator",
+      "summary": "A 51-year-old veteran coordinator who organizes rescue teams, evacuation logistics and cooperation between powered heroes and ordinary emergency services.",
+      "appearance": "Mature professional with a practical command presence.",
+      "personality": "Steady, experienced, pragmatic and compassionate.",
+      "history": "Her career demonstrates that effective disaster response depends on coordination, preparation and ordinary professionals as much as raw power.",
+      "abilities": [
+        {
+          "name": "No confirmed Gift.",
+          "description": "No confirmed Gift."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "GHA disaster-response division.",
+          "description": "Primary professional or organizational association."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "id": "maya-sterling",
+      "novelId": "red-verdict",
+      "name": "Maya Sterling",
+      "role": "Regional heroine and investigator",
+      "summary": "A 26-year-old regional superheroine who also investigates incidents and suspicious activity.",
+      "appearance": "Young adult heroine with a practical field-investigation look.",
+      "personality": "Curious, determined and resourceful.",
+      "history": "Her regional work brings her into investigations connected to the wider conspiracy.",
+      "abilities": [
+        {
+          "name": "Not yet established.",
+          "description": "Not yet established."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Regional hero network.",
+          "description": "Primary professional or organizational association."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "id": "gideon-rook",
+      "novelId": "red-verdict",
+      "name": "Gideon Rook",
+      "role": "Main antagonist · Project Aegis architect",
+      "summary": "A 54-year-old former architect of Project Aegis who seeks centralized control over all superhuman abilities.",
+      "appearance": "Older man with a severe, controlled professional appearance.",
+      "personality": "Ideological, calculating and convinced that centralized control is necessary.",
+      "history": "His past work on Project Aegis informs the Meridian Board's effort to rebuild the Crown Engine.",
+      "abilities": [
+        {
+          "name": "No confirmed Gift; relies on institutional and technological power.",
+          "description": "No confirmed Gift; relies on institutional and technological power."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Former Project Aegis; Meridian Board.",
+          "description": "Primary professional or organizational association."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "id": "professor-catastrophe",
+      "novelId": "red-verdict",
+      "name": "Professor Catastrophe",
+      "role": "Recurring supervillain",
+      "summary": "A 61-year-old eccentric recurring supervillain whose elaborate schemes repeatedly create spectacular public emergencies.",
+      "appearance": "Eccentric older inventor with theatrical villain attire.",
+      "personality": "Dramatic, inventive, vain and unpredictable.",
+      "history": "A recurring source of absurd crises in a world where villainy has become a public-facing industry.",
+      "abilities": [
+        {
+          "name": "Technology-based schemes; exact capabilities vary by invention.",
+          "description": "Technology-based schemes; exact capabilities vary by invention."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Independent Villain Network.",
+          "description": "Primary professional or organizational association."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
     }
   ]
 }
