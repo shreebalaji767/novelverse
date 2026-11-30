@@ -3628,6 +3628,15 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-05.md",
       "publishedAt": "2026-11-30",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-06",
+      "number": "06",
+      "order": 6,
+      "title": "The First Official Warning",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-06.md",
+      "publishedAt": "2026-11-30",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
   "updatedAt": "2026-11-30"
