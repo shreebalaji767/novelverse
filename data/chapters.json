@@ -3781,6 +3781,15 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-22.md",
       "publishedAt": "2026-12-01",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-23",
+      "number": "23",
+      "order": 23,
+      "title": "The Patient Without a Name",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-23.md",
+      "publishedAt": "2026-12-01",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
   "updatedAt": "2026-12-01"
