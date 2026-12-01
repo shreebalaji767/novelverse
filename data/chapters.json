@@ -3745,6 +3745,15 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-18.md",
       "publishedAt": "2026-12-01",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-19",
+      "number": "19",
+      "order": 19,
+      "title": "The Chamber That Was Never Meant to Open",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-19.md",
+      "publishedAt": "2026-12-01",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
   "updatedAt": "2026-12-01"
