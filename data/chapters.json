@@ -3871,6 +3871,15 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-32.md",
       "publishedAt": "2026-12-01",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-33",
+      "number": "33",
+      "order": 33,
+      "title": "The Office That Closed Before the Evidence Disappeared",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-33.md",
+      "publishedAt": "2026-12-01",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
   "updatedAt": "2026-12-01"
