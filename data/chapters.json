@@ -3853,6 +3853,15 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-30.md",
       "publishedAt": "2026-12-01",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-31",
+      "number": "31",
+      "order": 31,
+      "title": "The Baseline That Should Not Exist",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-31.md",
+      "publishedAt": "2026-12-01",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
   "updatedAt": "2026-12-01"
