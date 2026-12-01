@@ -3880,6 +3880,15 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-33.md",
       "publishedAt": "2026-12-01",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-34",
+      "number": "34",
+      "order": 34,
+      "title": "The Signature of a Closed Office",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-34.md",
+      "publishedAt": "2026-12-01",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
   "updatedAt": "2026-12-01"
