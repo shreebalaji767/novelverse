@@ -3790,6 +3790,15 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-23.md",
       "publishedAt": "2026-12-01",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-24",
+      "number": "24",
+      "order": 24,
+      "title": "The Archive That Remembered Too Much",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-24.md",
+      "publishedAt": "2026-12-01",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
   "updatedAt": "2026-12-01"
