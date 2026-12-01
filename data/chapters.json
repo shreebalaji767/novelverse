@@ -3655,7 +3655,16 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-08.md",
       "publishedAt": "2026-12-01",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-09",
+      "number": "09",
+      "order": 9,
+      "title": "The Mystery of the Crimson Phantom",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-09.md",
+      "publishedAt": "2026-12-01",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
-  "updatedAt": "2026-11-30"
+  "updatedAt": "2026-12-01"
 }
