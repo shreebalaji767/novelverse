@@ -3673,6 +3673,15 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-10.md",
       "publishedAt": "2026-12-01",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-11",
+      "number": "11",
+      "order": 11,
+      "title": "The Association's Most Difficult Recruitment",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-11.md",
+      "publishedAt": "2026-12-01",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
   "updatedAt": "2026-12-01"
