@@ -3718,6 +3718,15 @@
       "title": "The Records Nobody Was Allowed to Read",
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-15.md",
       "publishedAt": "2026-12-01"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-16",
+      "novelId": "superhero-association-thinks-im-a-villain",
+      "number": "16",
+      "order": 16,
+      "title": "The Truth Before the First Superhero",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-16.md",
+      "publishedAt": "2026-12-01"
     }
   ],
   "updatedAt": "2026-12-01"
