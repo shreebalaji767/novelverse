@@ -3862,6 +3862,15 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-31.md",
       "publishedAt": "2026-12-01",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-32",
+      "number": "32",
+      "order": 32,
+      "title": "The Archive Beneath the Demolition Record",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-32.md",
+      "publishedAt": "2026-12-01",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
   "updatedAt": "2026-12-01"
