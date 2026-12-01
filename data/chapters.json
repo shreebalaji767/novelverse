@@ -3727,6 +3727,15 @@
       "title": "The Truth Before the First Superhero",
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-16.md",
       "publishedAt": "2026-12-01"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-17",
+      "number": "17",
+      "order": 17,
+      "title": "Beneath the City That Forgot",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-17.md",
+      "publishedAt": "2026-12-01",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
   "updatedAt": "2026-12-01"
