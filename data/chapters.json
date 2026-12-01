@@ -3646,6 +3646,15 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-07.md",
       "publishedAt": "2026-12-01",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-08",
+      "number": "08",
+      "order": 8,
+      "title": "An Extremely Unsuccessful Arrest",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-08.md",
+      "publishedAt": "2026-12-01",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
   "updatedAt": "2026-11-30"
