@@ -3808,6 +3808,15 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-25.md",
       "publishedAt": "2026-12-01",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-26",
+      "number": "26",
+      "order": 26,
+      "title": "The Hospital Room That Was Never Empty",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-26.md",
+      "publishedAt": "2026-12-01",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
   "updatedAt": "2026-12-01"
