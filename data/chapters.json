@@ -3835,6 +3835,15 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-28.md",
       "publishedAt": "2026-12-01",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-29",
+      "number": "29",
+      "order": 29,
+      "title": "The Place That Was Never Recorded",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-29.md",
+      "publishedAt": "2026-12-01",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
   "updatedAt": "2026-12-01"
