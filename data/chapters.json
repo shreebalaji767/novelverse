@@ -3691,6 +3691,15 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-12.md",
       "publishedAt": "2026-12-01",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-13",
+      "number": "13",
+      "order": 13,
+      "title": "The Forty-Five-Year-Old Secret",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-13.md",
+      "publishedAt": "2026-12-01",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
   "updatedAt": "2026-12-01"
