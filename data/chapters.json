@@ -3889,6 +3889,15 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-34.md",
       "publishedAt": "2026-12-01",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-35",
+      "number": "35",
+      "order": 35,
+      "title": "The Storage Bay That Had Two Owners",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-35.md",
+      "publishedAt": "2026-12-01",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
   "updatedAt": "2026-12-01"
