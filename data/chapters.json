@@ -3898,6 +3898,15 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-35.md",
       "publishedAt": "2026-12-01",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-36",
+      "number": "36",
+      "order": 36,
+      "title": "The Claimant Who Had No Name",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-36.md",
+      "publishedAt": "2026-12-01",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
   "updatedAt": "2026-12-01"
