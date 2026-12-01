@@ -3709,6 +3709,15 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-14.md",
       "publishedAt": "2026-12-01",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-15",
+      "novelId": "superhero-association-thinks-im-a-villain",
+      "number": "15",
+      "order": 15,
+      "title": "The Records Nobody Was Allowed to Read",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-15.md",
+      "publishedAt": "2026-12-01"
     }
   ],
   "updatedAt": "2026-12-01"
