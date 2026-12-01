@@ -3754,6 +3754,15 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-19.md",
       "publishedAt": "2026-12-01",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-20",
+      "number": "20",
+      "order": 20,
+      "title": "The Night New Avalon Went Silent",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-20.md",
+      "publishedAt": "2026-12-01",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
   "updatedAt": "2026-12-01"
