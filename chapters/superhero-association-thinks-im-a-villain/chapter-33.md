@@ -1,623 +1,691 @@
-# **Chapter 33: The Office That Closed Before the Evidence Disappeared**
+# **Chapter 33: The Office That Closed Before the Evidence Arrived**
 
-*Recovery Lot 1147 had survived a demolition, a disposal yard, and seventeen years of municipal closure.*
+*The original baseline had survived.*
 
-*The original baseline document might still exist.*
+*It had been removed from a demolished building, transported to a disposal yard, and placed in temporary storage.*
 
-*But the office responsible for confirming its origin had been closed in 1981.*
+*Its final destination had never been recorded.*
 
-*The Global Hero Association had finally found a trail that could be followed through ordinary records.*
+*The archive knew where it had been.*
 
-*Unfortunately, ordinary records were not always honest about what had happened to them.*
+*But the institution responsible for confirming its origin had closed fourteen years before the container was recovered.*
 
-### **1. The Office of Historical Verification**
+*And the surviving records suggested that someone had continued using its authority long after its doors had shut.*
 
-**Tuesday, 8:30 AM — Global Hero Association Headquarters**
+### **1. An Institution Without Employees**
 
-Marcus Reed stood before the archive display.
+**Tuesday, 8:14 AM — Global Hero Association Headquarters**
 
-The record was short.
+Marcus Reed placed the recovered inventory on the conference table.
 
-**OFFICE OF HISTORICAL VERIFICATION**
+Helena Cross read the final entry.
 
-**Established:** 1968  
-**Closed:** 1981  
-**Final administrative transfer:** Unconfirmed
+**ORIGINATING OFFICE — FINAL AUTHORITY**
 
-Helena Cross read the entry.
+**OFFICE CLOSED: 1981**
 
-"Was this a government office?"
+She looked up.
 
-"Yes. It operated independently of the municipal records department."
+"Which office?"
 
-"Purpose?"
+"The Office of Historical Research," Marcus replied. "It was established under the Founding Scientific Council."
 
-"Verification of historical scientific and administrative documents. It was created after several government departments discovered that their archives contained conflicting versions of the same records."
+Miranda Sterling opened the institutional record.
 
-Rebecca Shaw looked up.
+"The office handled experimental records, archival verification, and transfers between research facilities."
 
-"So it was an office for correcting paperwork."
+"Was it responsible for Project Prime?"
 
-Marcus nodded.
-
-"Among other things."
-
-Rebecca leaned back.
-
-"That sounds familiar."
-
-Miranda Sterling examined the final transfer entry.
-
-"The office closed fourteen years before the annex was demolished. If its records were transferred properly, the originating-office confirmation should have been preserved."
-
-"Was it?" Helena asked.
-
-"No."
-
-"Then where did it go?"
+"Not officially."
 
 Marcus displayed another document.
 
-**FINAL TRANSFER REGISTER — OFFICE OF HISTORICAL VERIFICATION**
+"However, its authorization appears on several original transfer records."
 
-The register contained hundreds of entries.
+Rebecca Shaw frowned.
 
-Most had a destination.
+"So the office was responsible for verifying the documents, but it wasn't officially responsible for the project."
 
-Some had a disposal certificate.
+"That appears to be the arrangement."
 
-A small number were marked:
+Rebecca leaned back.
 
-**TRANSFER ACCEPTED — ORIGIN CONFIRMATION REQUIRED**
+"I have encountered less complicated tax systems."
 
-Recovery Lot 1147 appeared among them.
+Helena continued reading.
 
-Helena looked at the date.
+"Who closed the office?"
 
-"Who accepted the transfer?"
+Marcus opened the closure report.
 
-"The recipient office is not named."
+"The council dissolved it during a restructuring. Its staff were reassigned, and its remaining records were supposed to be transferred to the central archive."
 
-"Then the transfer wasn't complete."
-
-"Correct."
-
-Miranda pointed to a second line.
-
-"There's something else. The lot number was assigned after the office closed."
-
-Marcus turned toward her.
-
-"How much later?"
-
-"Four years."
-
-The room fell silent.
-
-Rebecca closed her notebook.
-
-"So someone was still processing records from a closed office in 1985."
-
-Marcus nodded.
-
-"Apparently."
-
-Helena stood.
-
-"Find the person who processed the transfer."
-
-### **2. A Retired Clerk**
-
-**Tuesday, 10:14 AM — New Avalon, North Administrative District**
-
-The GHA's records team located a former clerk named Arthur Bell.
-
-He was eighty-one years old.
-
-He had worked in the Office of Historical Verification during its final years and later served as a temporary consultant for the municipal records department.
-
-Marcus visited him with a local records officer.
-
-Arthur sat in a small living room, surrounded by books and carefully labelled storage boxes.
-
-He examined the recovered transfer register.
-
-"That handwriting isn't mine."
-
-Marcus placed a second document beside it.
-
-"Do you recognize the format?"
-
-Arthur adjusted his glasses.
-
-"Yes. This was the old verification format."
-
-"Who used it?"
-
-"Senior clerks. Usually when a document couldn't be confirmed through the ordinary chain of custody."
-
-"Was that common?"
-
-"Not particularly."
-
-Arthur turned the page.
-
-His finger stopped at Recovery Lot 1147.
-
-"That's unusual."
-
-Marcus waited.
-
-Arthur looked toward the window.
-
-"I remember a sealed container."
-
-"What was inside?"
-
-"I never opened it."
-
-"Why?"
-
-"Because it had a restriction."
-
-Marcus placed the restriction note on the table.
-
-**DO NOT RELEASE TO MUNICIPAL ARCHIVE WITHOUT ORIGINATING-OFFICE CONFIRMATION.**
-
-Arthur nodded slowly.
-
-"Yes. That's the one."
-
-"Who issued the restriction?"
-
-Arthur examined the bottom of the page.
-
-"The signature is missing."
-
-"Was the container ever transferred?"
-
-Arthur thought for a moment.
-
-"I remember a storage request."
-
-"From whom?"
-
-"An office that wasn't listed in our directory."
-
-Marcus leaned forward.
-
-"Do you remember its name?"
-
-Arthur shook his head.
-
-"No. But I remember the instructions."
-
-"What instructions?"
-
-Arthur looked at the document again.
-
-"Keep it separate from the ordinary records."
-
-### **3. The Storage Request**
-
-Arthur opened one of his boxes.
-
-Inside were old appointment books, staff directories, and personal notes.
-
-He searched through them slowly.
-
-After several minutes, he found a thin envelope.
-
-The paper was fragile.
-
-He placed it on the table.
-
-"This was a temporary assignment."
-
-Marcus read the heading.
-
-**ARCHIVAL PRESERVATION — SPECIAL HOLD**
-
-The request had been issued in 1985.
-
-It referred to a sealed container recovered from the former Office of Historical Verification.
-
-The container was to be placed in temporary storage.
-
-No destruction order was attached.
-
-No transfer authorization was included.
-
-Only one instruction:
-
-*Retain until originating-office confirmation is received.*
-
-Marcus looked at Arthur.
-
-"Did confirmation ever arrive?"
-
-Arthur shook his head.
-
-"Not while I was there."
-
-"How long did you work on the case?"
-
-"Six months."
-
-"And afterward?"
-
-"I returned to the municipal department."
-
-"Did you follow up?"
-
-Arthur gave him a tired smile.
-
-"I was a clerk, Mr. Reed. I followed instructions. I didn't investigate them."
-
-Marcus nodded.
-
-He understood.
-
-Arthur had not hidden the container.
-
-He had not stolen it.
-
-He had simply placed it in storage because an official document told him to.
-
-And then the office that issued the instruction had disappeared from the records.
-
-### **4. A Familiar Signature**
-
-**Tuesday, 1:36 PM — GHA Records Investigation Unit**
-
-Miranda examined the storage request.
-
-The signature field was blank.
-
-But the authorization code was visible.
-
-**FV-04**
-
-She enlarged it.
-
-Marcus entered the laboratory.
-
-"Anything?"
-
-Miranda pointed to the code.
-
-"Have you seen this before?"
-
-Marcus looked at it.
-
-"Not in the Project Prime records."
-
-"Search the original archive."
-
-He did.
-
-After several minutes, he found a matching code in a document from the old municipal hospital.
-
-**FIELD VERIFICATION — FV-04**
-
-The same code appeared on a record associated with the observation period.
-
-Marcus looked at Miranda.
-
-"Could this be the originating office?"
-
-"Possibly."
-
-She opened the historical directory.
-
-The code had been assigned to a verification officer.
-
-**FIELD VERIFIER 04 — POSITION VACANT**
-
-No name.
-
-No photograph.
-
-No personnel number.
-
-The position had been listed as vacant in the year the office closed.
-
-Marcus stared at the entry.
-
-"How can a vacant position issue an authorization?"
-
-Miranda examined the dates.
-
-"The authorization was issued four years later."
-
-"Then someone used the old code."
-
-"Or the code was never deactivated."
-
-Marcus leaned back.
-
-The office had closed.
-
-The position had been vacant.
-
-Yet the authorization remained active.
-
-### **5. The Unregistered Rescue**
-
-**Tuesday, 3:02 PM — Westbridge Residential District**
-
-A delivery truck lost control near the intersection.
-
-Its brakes had failed.
-
-The vehicle struck a parked car and continued toward a pedestrian crossing.
-
-Several people shouted.
-
-A woman pulled a child away from the road.
-
-The truck's front wheels climbed the pavement.
-
-Victoria saw it from the opposite side of the street.
-
-She dropped the shopping bag she was carrying.
-
-The truck was moving too quickly to stop safely.
-
-She ran.
-
-Her hand struck the side of the vehicle.
-
-The impact slowed it, but the truck continued forward.
-
-Victoria redirected the remaining momentum toward the empty section of road.
-
-The vehicle scraped against a concrete barrier and stopped.
-
-The driver was conscious.
-
-The pedestrians were safe.
-
-A man approached the truck.
-
-"Are you hurt?"
-
-The driver shook his head.
-
-Victoria stepped away.
-
-Her shoulder ached.
-
-She had absorbed more force than she intended.
-
-A few people had begun recording.
-
-She turned before anyone could approach.
-
-By the time the emergency services arrived, she was several streets away.
-
-Her shopping bag had been left behind.
-
-Inside it were groceries and a receipt.
-
-She looked at the time.
-
-"Wonderful."
-
-She returned to the supermarket.
-
-The bag was still there.
-
-The cashier handed it over.
-
-"Someone said a woman stopped a truck."
-
-Victoria took the bag.
-
-"That's good."
-
-The cashier smiled.
-
-"People are calling her the Crimson Phantom again."
-
-Victoria looked at the groceries.
-
-"People should buy their own groceries."
-
-She left.
-
-### **6. The Storage Bay**
-
-**Tuesday, 6:40 PM — GHA Records Investigation Unit**
-
-The storage request had finally produced a location.
-
-**EAST YARD — BAY 04**
-
-Marcus examined the old property map.
-
-The storage bay had been part of a temporary municipal depot.
-
-It was demolished in 2009.
-
-But the site had not been redeveloped.
-
-The land was now used as an equipment parking area.
-
-Helena reviewed the report.
-
-"Can we search it?"
-
-"With municipal permission," Marcus replied.
-
-"Obtain it."
-
-Miranda looked at the map.
-
-"The container may have been moved before demolition."
-
-"Where?"
-
-"Unknown."
-
-Rebecca placed a new document on the table.
-
-"I found a final inventory."
-
-Marcus turned.
-
-The inventory listed the contents of Bay 04.
-
-Most entries were ordinary.
-
-Shelving.
-
-Electrical equipment.
-
-Old office furniture.
-
-Then, near the bottom:
-
-**SEALED ARCHIVAL CONTAINER — LOT 1147**
-
-**STATUS: RETAINED**
-
-**FINAL LOCATION: NOT ENTERED**
-
-Helena stared at the final line.
-
-"Someone deliberately left the location blank."
-
-Marcus nodded.
-
-"Or the transfer was never completed."
-
-Miranda examined the record.
-
-"The container may still exist."
-
-Helena closed the file.
-
-"Then we find it."
-
-### **7. The Last Instruction**
-
-**Tuesday, 11:57 PM — Undisclosed Location**
-
-The woman opened the old preservation request.
-
-She had known about Recovery Lot 1147.
-
-She had not known the container had reached Bay 04.
-
-The transfer was real.
-
-The storage was real.
-
-The missing location was real.
-
-She opened the final instruction.
-
-**RETAIN UNTIL ORIGINATING-OFFICE CONFIRMATION IS RECEIVED.**
-
-Beneath it was a handwritten note.
-
-*If the office cannot confirm, do not destroy the record.*
-
-She read it slowly.
-
-The original baseline had not been preserved because someone believed it would solve the observation.
-
-It had been preserved because someone believed destroying it would make the problem worse.
-
-A new message appeared on the terminal.
-
-RECOVERY LOT 1147
-
-STATUS: RETAINED
-
-ORIGINATING OFFICE:
-UNAVAILABLE
-
-VALIDATION:
-NOT COMPLETED
-
-The woman looked at the screen.
-
-Then she opened the original Project Prime directive.
-
-One sentence had been marked in red.
-
-*The baseline must not be substituted by an unverified source.*
-
-She whispered:
-
-"Who authorized the alternative?"
-
-The archive did not answer.
-
-Instead, a final line appeared.
-
-ALTERNATIVE BASELINE:
-SOURCE CONFIRMED
-
-AUTHORIZATION:
-FV-04
-
-The woman stood abruptly.
-
-The old verification code had been used again.
-
-But the office had closed in 1981.
-
-And the position had been vacant.
-
-Someone had continued issuing authorizations under a code that should no longer have existed.
-
-Someone had preserved the original baseline.
-
-Someone had also made an alternative available.
-
-The two actions might have been connected.
-
-Or they might have been carried out by different people, decades apart.
-
-The woman opened the secure channel to Elias Vane.
-
-This time, he answered immediately.
-
-"Did you see the authorization?" she asked.
+"Supposed to be?"
 
 "Yes."
 
-"Who is FV-04?"
+Miranda examined the transfer list.
 
-Elias stared at the screen.
+"Several collections were never assigned a receiving department."
 
-For a long time, he said nothing.
+Helena looked at her.
 
-Then he answered.
+"How many?"
 
-"That code belonged to the person responsible for verifying the original observation."
+"Twenty-seven."
 
-The woman waited.
+Rebecca lowered her tablet.
 
-Elias continued.
+"Twenty-seven collections?"
 
-"Not the researchers."
+"Twenty-seven archival groups."
 
-"Who, then?"
+"That is not better."
 
-"The fourth position."
+Marcus displayed the list.
 
-The connection remained open.
+Most entries concerned routine government research.
 
-Neither of them spoke.
+One was different.
 
-For forty-five years, the missing reference had been treated as a location, a measurement, or a condition.
+**COLLECTION 114 — ORIGINAL OBSERVATION MATERIALS**
 
-Now the archive had linked it to an authorization code.
+The receiving department was blank.
 
-And the person who once held that code had never been entered into the official personnel records.
+The transfer status was marked:
+
+**PENDING ORIGIN CONFIRMATION**
+
+Helena looked at the screen.
+
+"Find the personnel responsible for the closure."
+
+Marcus nodded.
+
+"Already underway."
+
+Miranda pointed to the final line.
+
+"There's another issue."
+
+Helena waited.
+
+"The office closed in 1981. The recovered container was transferred into temporary storage in 2005."
+
+"Twenty-four years later."
+
+"Yes."
+
+Miranda looked at the record.
+
+"Someone preserved the material after the institution responsible for it had ceased to exist."
+
+### **2. The Last Clerk**
+
+**Tuesday, 10:26 AM — New Avalon Municipal Archive**
+
+The archive technician brought out a personnel directory.
+
+Marcus examined the names.
+
+"Who handled the final transfer?"
+
+The technician pointed to an entry.
+
+**Administrative Clerk: Helen Ward**
+
+"Is she alive?"
+
+The technician checked the available records.
+
+"She retired in 1980. Her address is no longer current."
+
+Marcus took a copy.
+
+"Any other staff members?"
+
+"One."
+
+The name appeared beneath Helen Ward's.
+
+**Records Supervisor: Arthur Bell**
+
+Marcus stopped.
+
+"Arthur Bell?"
+
+"Yes."
+
+"Was he related to Thomas Bell, the demolition inspector?"
+
+The technician checked.
+
+"Father and son."
+
+Marcus looked at the directory again.
+
+Arthur Bell had been responsible for the archival transfer.
+
+Thomas Bell had later inspected the demolition of Unit 6.
+
+The connection was interesting.
+
+It was not proof of anything.
+
+Marcus made a note.
+
+"Do you have Arthur Bell's retirement file?"
+
+The technician opened another cabinet.
+
+A folder appeared.
+
+The final page contained a short handwritten statement.
+
+*All originating records have been transferred or retained under approved custody.*
+
+No list was attached.
+
+No receiving institution was identified.
+
+Marcus read the sentence carefully.
+
+"Approved custody by whom?"
+
+The technician examined the page.
+
+"The signature is missing."
+
+"Was it removed?"
+
+"No. The field was left blank."
+
+Marcus closed the folder.
+
+Another missing authorization.
+
+Another incomplete transfer.
+
+And another record that claimed the material had been preserved without saying where.
+
+### **3. A Name in an Old Directory**
+
+**Tuesday, 12:03 PM — GHA Intelligence Division**
+
+Marcus returned to headquarters with the personnel file.
+
+Miranda was waiting.
+
+"Anything useful?"
+
+"Arthur Bell was the final records supervisor at the Office of Historical Research."
+
+Miranda looked at the page.
+
+"Does he appear in the Project Prime records?"
+
+"Not directly."
+
+Marcus opened a second file.
+
+"But his initials appear on the recovered inventory."
+
+Miranda examined the notation.
+
+**A.B. — CUSTODY VERIFIED**
+
+She frowned.
+
+"That could mean he handled the container."
+
+"Or that he verified its custody."
+
+"Did he have authority to approve the baseline?"
+
+"No."
+
+Marcus displayed the original authorization structure.
+
+Arthur Bell's position was administrative.
+
+He could confirm receipt.
+
+He could confirm storage.
+
+He could not validate the scientific origin of the document.
+
+Miranda looked at the recovered record.
+
+"Then the container was preserved, but never accepted."
+
+"Correct."
+
+"Why would someone keep it?"
+
+Marcus paused.
+
+"Perhaps they believed the originating office would reopen."
+
+Miranda shook her head.
+
+"That would be an unreasonable assumption."
+
+"Government institutions have made worse assumptions."
+
+She gave him a tired look.
+
+Marcus continued.
+
+"The final custody note was written in 2005. The office had been closed for twenty-four years."
+
+Miranda examined the handwriting.
+
+"Someone knew the old authority was no longer active."
+
+"Yes."
+
+"Then why preserve the original authorization?"
+
+Marcus looked at the document.
+
+"Because they may have believed the authority still mattered."
+
+### **4. The Woman Who Had Kept the File**
+
+**Tuesday, 1:41 PM — Undisclosed Location**
+
+The woman opened a drawer.
+
+Inside were several old folders.
+
+One contained the closure report from the Office of Historical Research.
+
+She had not examined it in years.
+
+The final page was marked:
+
+**ARCHIVAL RESPONSIBILITY TRANSFER**
+
+Three names had been listed.
+
+Two were crossed out.
+
+The third remained.
+
+**H. WARD — TEMPORARY CUSTODY**
+
+The woman read the note beneath it.
+
+*The originating office is not to be treated as permanently dissolved until all unresolved observations have been closed.*
+
+She stared at the sentence.
+
+The office had closed.
+
+But its responsibilities had not.
+
+She opened another file.
+
+A letter from Helen Ward, dated 1982.
+
+*The records remain incomplete. I have not received authorization to destroy or transfer them. Until the originating office confirms its position, I will retain the materials under temporary custody.*
+
+The woman placed the letter on the desk.
+
+Helen Ward had preserved the records.
+
+Not because she understood the phenomenon.
+
+Not because she knew the baseline could terminate the observation.
+
+She had simply followed the instruction.
+
+The woman looked at the old document.
+
+"Who gave it to you?"
+
+No answer.
+
+She searched the folder.
+
+The letter had no sender.
+
+Only a handwritten reference:
+
+**AUTHORITY 01**
+
+The woman closed her eyes.
+
+The same authority.
+
+The same incomplete transfer.
+
+The same institution that had supposedly ceased to exist.
+
+### **5. A Hero's Afternoon**
+
+**Tuesday, 3:18 PM — New Avalon, Riverside District**
+
+Vanessa Blaze stood beside a damaged emergency vehicle.
+
+A routine training exercise had gone wrong.
+
+A heat-control system malfunctioned, causing the vehicle's rear compartment to overheat.
+
+Vanessa had contained the fire, but the equipment was damaged.
+
+She was speaking to a technician when Victoria walked past with a paper bag.
+
+Vanessa noticed her.
+
+"Victoria."
+
+Victoria stopped.
+
+"Hello."
+
+"Do you have a minute?"
+
+Victoria looked at the damaged vehicle.
+
+"Is something on fire?"
+
+"Not anymore."
+
+"Good."
+
+Vanessa smiled.
+
+"Would you like coffee?"
+
+Victoria considered the offer.
+
+"Is there a meeting?"
+
+"No."
+
+"Paperwork?"
+
+"No."
+
+"Registration?"
+
+Vanessa raised both hands.
+
+"None."
+
+Victoria nodded.
+
+"Then coffee is acceptable."
+
+They entered a small café nearby.
+
+Vanessa ordered an espresso.
+
+Victoria ordered tea.
+
+For several minutes, they discussed ordinary things.
+
+The price of groceries.
+
+The inconvenience of public transport.
+
+The fact that Vanessa's training schedule had become unreasonable.
+
+Then Vanessa asked, "Have you noticed the Association changing its procedures?"
+
+Victoria stirred her tea.
+
+"Somewhat."
+
+"We're trying to improve emergency records."
+
+"That sounds useful."
+
+Vanessa looked pleased.
+
+"It is."
+
+Victoria took a sip.
+
+"Provided nobody turns it into a ranking contest."
+
+Vanessa laughed.
+
+"You're not wrong."
+
+They finished their drinks.
+
+No recruitment.
+
+No investigation.
+
+No unusual questions.
+
+Just two people sharing a quiet afternoon.
+
+When Victoria left, Vanessa returned to the training site.
+
+The technician was still examining the damaged vehicle.
+
+Vanessa looked at the repair estimate.
+
+"How much?"
+
+The technician showed her.
+
+She stared.
+
+"That is an unreasonable amount of money."
+
+The technician nodded.
+
+"Yes."
+
+Vanessa sighed.
+
+"Send it to procurement."
+
+### **6. The Custody Record**
+
+**Tuesday, 6:07 PM — GHA Central Archive Division**
+
+The archive technician called Marcus again.
+
+"We found the custody record."
+
+Marcus entered the room.
+
+"What does it say?"
+
+The technician displayed a scanned page.
+
+**COLLECTION 114 — TEMPORARY CUSTODY**
+
+**CUSTODIAN: H. WARD**
+
+**TRANSFER AUTHORITY: 01**
+
+**RECEIVING OFFICE: UNASSIGNED**
+
+Marcus examined the date.
+
+1982.
+
+The office had closed the previous year.
+
+The record had been created afterward.
+
+"Was the material transferred?"
+
+"Not according to the receiving-office field."
+
+"Then how was custody verified?"
+
+The technician pointed to the final line.
+
+**CUSTODY CONFIRMED BY ORIGINAL AUTHORITY**
+
+Marcus stared.
+
+The authority had not been assigned to an individual.
+
+It had not been linked to a functioning department.
+
+Yet it had confirmed custody.
+
+He called Miranda.
+
+She arrived with the original baseline inventory.
+
+The two records matched.
+
+The same collection number.
+
+The same authority.
+
+The same missing receiving office.
+
+Miranda looked at the screen.
+
+"Someone was using the authority after the office closed."
+
+Marcus nodded.
+
+"Yes."
+
+"Could the authority have remained valid?"
+
+"Administratively, perhaps."
+
+"Scientifically?"
+
+Marcus shook his head.
+
+"Not without a designated originating office."
+
+Miranda looked at the record.
+
+"Then the baseline was never validated."
+
+"No."
+
+She opened the Project Prime archive.
+
+The message remained unchanged.
+
+BASELINE DOCUMENT:
+RECOVERED
+
+ORIGIN CONFIRMATION:
+UNAVAILABLE
+
+ALTERNATIVE BASELINE:
+AVAILABLE
+
+Miranda closed the file.
+
+"The system has the document."
+
+Marcus looked at her.
+
+"But it doesn't know who is allowed to confirm it."
+
+### **7. The Authority That Never Ended**
+
+**Tuesday, 11:52 PM — Undisclosed Location**
+
+The woman sat before the old terminal.
+
+She had found the final custody record.
+
+It was not a new document.
+
+It was the same authorization that had appeared in the archive for decades.
+
+**FOUNDING AUTHORITY 01**
+
+The office had closed.
+
+The employees had retired.
+
+The building had been demolished.
+
+The records had been transferred.
+
+But the authority remained.
+
+She opened the original directive.
+
+The final paragraph was almost illegible.
+
+*The originating office may be considered closed only after the original observation has been formally terminated.*
+
+The woman read it slowly.
+
+Then again.
+
+The Office of Historical Research had not been dissolved because its work was complete.
+
+It had been dissolved because its responsibilities had been reassigned.
+
+But the observation had never been terminated.
+
+The authority had therefore remained active in the archive.
+
+Not as a living institution.
+
+As an unresolved obligation.
+
+She opened the terminal.
+
+PROJECT PRIME
+
+ORIGINATING OFFICE:
+CLOSED
+
+ORIGINATING AUTHORITY:
+ACTIVE
+
+BASELINE VALIDATION:
+PENDING
+
+The woman stared at the screen.
+
+For the first time, she understood why the archive had continued to recognize Authority 01.
+
+It was not recognizing a person.
+
+It was recognizing a task that had never been completed.
+
+She opened the final custody record.
+
+The document contained one additional line.
+
+*Custody may be transferred only to the originating authority.*
+
+The woman whispered:
+
+"But the originating authority is the one that closed."
+
+The archive responded.
+
+TRANSFER STATUS:
+IMPOSSIBLE
+
+OBSERVATION:
+CONTINUES
+
+She sat back.
+
+The original baseline had survived.
+
+Its custody had been preserved.
+
+Its authority had remained active.
+
+But the institution responsible for validating it no longer existed.
+
+And the archive had reached a conclusion that no living department could resolve.
 
 **End of Chapter.**
