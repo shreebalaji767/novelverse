@@ -3664,6 +3664,15 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-09.md",
       "publishedAt": "2026-12-01",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-10",
+      "number": "10",
+      "order": 10,
+      "title": "Classified as a Potential Threat",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-10.md",
+      "publishedAt": "2026-12-01",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
   "updatedAt": "2026-12-01"
