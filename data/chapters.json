@@ -3934,6 +3934,15 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-39.md",
       "publishedAt": "2026-12-01",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-40",
+      "number": "40",
+      "order": 40,
+      "title": "The Document Nobody Was Allowed to Own",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-40.md",
+      "publishedAt": "2026-12-01",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
   "updatedAt": "2026-12-01"
