@@ -3700,6 +3700,15 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-13.md",
       "publishedAt": "2026-12-01",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-14",
+      "number": "14",
+      "order": 14,
+      "title": "The Researcher Who Disappeared",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-14.md",
+      "publishedAt": "2026-12-01",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
   "updatedAt": "2026-12-01"
