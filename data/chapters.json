@@ -3826,6 +3826,15 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-27.md",
       "publishedAt": "2026-12-01",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-28",
+      "number": "28",
+      "order": 28,
+      "title": "The Observation That Never Ended",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-28.md",
+      "publishedAt": "2026-12-01",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
   "updatedAt": "2026-12-01"
