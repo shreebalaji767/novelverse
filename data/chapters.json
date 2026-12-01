@@ -3844,6 +3844,15 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-29.md",
       "publishedAt": "2026-12-01",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-30",
+      "number": "30",
+      "order": 30,
+      "title": "The Missing Point",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-30.md",
+      "publishedAt": "2026-12-01",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
   "updatedAt": "2026-12-01"
