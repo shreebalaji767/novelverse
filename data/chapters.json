@@ -3979,6 +3979,15 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-44.md",
       "publishedAt": "2026-12-02",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-45",
+      "number": "45",
+      "order": 45,
+      "title": "The Archive That Kept No Answers",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-45.md",
+      "publishedAt": "2026-12-02",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
   "updatedAt": "2026-12-02"
