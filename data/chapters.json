@@ -3943,7 +3943,16 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-40.md",
       "publishedAt": "2026-12-01",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-41",
+      "number": "41",
+      "order": 41,
+      "title": "The Law Firm That Inherited Nothing",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-41.md",
+      "publishedAt": "2026-12-02",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
-  "updatedAt": "2026-12-01"
+  "updatedAt": "2026-12-02"
 }
