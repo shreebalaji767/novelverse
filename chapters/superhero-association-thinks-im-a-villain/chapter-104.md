@@ -514,7 +514,7 @@ He added another line.
 
 Without that, even a successful search request might lead nowhere.
 
-###**3:45 PM — Restricted Storage Administration, Special Access Desk**
+### **3:45 PM — Restricted Storage Administration, Special Access Desk**
 
 The Special Access Desk acknowledged Marcus's request.
 
@@ -592,7 +592,7 @@ Its location was known.
 
 But the office authorized to release it had no confirmed successor.
 
-###**5:10 PM — New Avalon Café**
+### **5:10 PM — New Avalon Café**
 
 Victoria sat opposite Vanessa.
 
@@ -664,7 +664,7 @@ They finished their drinks.
 
 Then they left.
 
-###**7:20 PM — GHA Central Headquarters, Supreme Director's Office**
+### **7:20 PM — GHA Central Headquarters, Supreme Director's Office**
 
 Helena read Marcus's latest report.
 
@@ -726,7 +726,7 @@ Helena looked at the cabinet photograph.
 
 "Good. Continue."
 
-###**9:40 PM — Victoria Vale’s Apartment**
+### **9:40 PM — Victoria Vale’s Apartment**
 
 Victoria had finished reading the first chapter of her library book.
 
@@ -768,7 +768,7 @@ She decided not to measure it tonight.
 
 Tomorrow would be soon enough.
 
-###**10:25 PM — GHA Central Headquarters, Records Investigation Room**
+### **10:25 PM — GHA Central Headquarters, Records Investigation Room**
 
 Marcus saved the final update.
 
@@ -783,7 +783,7 @@ Key custody unresolved
 - E14-K/01 is listed in the former unit's asset inventory.
 - The 2024 restructuring transferred administrative responsibility to Facilities Access Administration.
 - No physical key handover receipt has been located.
-- Miriam Cole identified the discrepancy in October 2025 and refused administrative closure without physical verification.\\
+- Miriam Cole identified the discrepancy in October 2025 and refused administrative closure without physical verification.\
   **New reference**
 
 `RKA-24/06/EX-14`
