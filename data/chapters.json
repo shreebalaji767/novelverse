@@ -3952,6 +3952,15 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-41.md",
       "publishedAt": "2026-12-02",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-42",
+      "number": "42",
+      "order": 42,
+      "title": "The Register That Refused to Confirm Itself",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-42.md",
+      "publishedAt": "2026-12-02",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
   "updatedAt": "2026-12-02"
