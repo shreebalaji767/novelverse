@@ -4114,6 +4114,15 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-59.md",
       "publishedAt": "2026-12-02",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-60",
+      "number": "60",
+      "order": 60,
+      "title": "The Last Verified Location",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-60.md",
+      "publishedAt": "2026-12-02",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
   "updatedAt": "2026-12-02"
