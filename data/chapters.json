@@ -4492,6 +4492,15 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-101.md",
       "publishedAt": "2026-12-02",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-102",
+      "number": "102",
+      "order": 102,
+      "title": "The Key That Had Been Counted but Never Verified",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-102.md",
+      "publishedAt": "2026-12-02",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
   "updatedAt": "2026-12-02"
