@@ -3961,6 +3961,15 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-42.md",
       "publishedAt": "2026-12-02",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-43",
+      "number": "43",
+      "order": 43,
+      "title": "The Invitation That Never Reached Its Recipient",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-43.md",
+      "publishedAt": "2026-12-02",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
   "updatedAt": "2026-12-02"
