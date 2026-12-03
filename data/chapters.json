@@ -4690,6 +4690,15 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-123.md",
       "publishedAt": "2026-12-03",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-124",
+      "number": "124",
+      "order": 124,
+      "title": "The Rescue That Nobody Was Allowed to Take Credit For",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-124.md",
+      "publishedAt": "2026-12-03",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
   "updatedAt": "2026-12-03"
