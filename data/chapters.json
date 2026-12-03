@@ -4681,6 +4681,15 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-122.md",
       "publishedAt": "2026-12-03",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-chapter-123",
+      "number": "123",
+      "order": 123,
+      "title": "The Hero Who Refused to Sign the Responsibility Form",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-123.md",
+      "publishedAt": "2026-12-03",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
   "updatedAt": "2026-12-03"
