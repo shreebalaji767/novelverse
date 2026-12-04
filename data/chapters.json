@@ -5113,6 +5113,15 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/chapter-170.md",
       "publishedAt": "2026-12-04",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "superhero-association-thinks-im-a-villain-epilogue",
+      "number": "Epilogue",
+      "order": 171,
+      "title": "A Perfectly Ordinary Day",
+      "path": "./chapters/superhero-association-thinks-im-a-villain/epilogue.md",
+      "publishedAt": "2026-12-04",
+      "novelId": "superhero-association-thinks-im-a-villain"
     }
   ],
   "updatedAt": "2026-12-04"
