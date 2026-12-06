@@ -91,7 +91,8 @@ console.log('NovelVerse validation passed; novels:',ids.size,'; chapters:',chapt
 
 const readerPage=fs.readFileSync('reader.html','utf8');
 const readerScript=fs.readFileSync('js/core/reader.js','utf8');
-for(const control of ['chapter-meta','reader-width','reader-theme','bookmark-button','progress-fill','chapter-progress-label'])if(!readerPage.includes('id="'+control+'"'))throw new Error('Missing reader control: '+control);
+for(const control of ['chapter-meta','reader-width','bookmark-button','progress-fill','chapter-progress-label'])if(!readerPage.includes('id="'+control+'"'))throw new Error('Missing reader control: '+control);
+if(!readerPage.includes('class="reader-theme-label"'))throw new Error('Missing reader theme indicator');
 for(const feature of ['renderMarkdown','reading-status','noopener noreferrer','toLocaleString','aria-valuenow'])if(!readerScript.includes(feature))throw new Error('Missing reader enhancement: '+feature);
 if(!readerScript.includes('Math.max(280'))throw new Error('Reader width must support narrow mobile screens');
 if(!fs.readFileSync('css/reader.css','utf8').includes('max-width:min(var(--reader-width),100%)'))throw new Error('Reader chapter column must respect its adjustable width');
