@@ -27,7 +27,7 @@ The current catalogue contains **4 completed series**, with chapter totals recor
 | [The Empress Has Resigned! The Villainous Eldest Daughter Has Divided the Family Fortune and Left!](https://shreebalaji767.github.io/novelverse/series.html?id=empress-resigned-villainous-eldest-daughter) | Completed | 280 |
 | [The Superhero Association Thinks I'm a Villain](https://shreebalaji767.github.io/novelverse/series.html?id=superhero-association-thinks-im-a-villain) | Completed | 170 |
 
-Chapter totals above reflect the catalogue metadata; they are not a claim that every series uses the same volume or chapter-file layout. The catalogue and its chapter references are maintained in the repository.
+Chapter totals above reflect numbered chapters in the catalogue. The superhero series also lists its epilogue separately. The Empress series keeps its chapter records nested in its series metadata, while other series may use the central chapter index; the Reader supports both layouts.
 
 ## What the platform includes
 
@@ -104,12 +104,11 @@ Current storage keys include:
 The Reader provides:
 
 - Adjustable text size and reading-column width.
-- Light, dark and sepia themes.
 - Bookmarks and saved reading position.
 - Chapter progress and previous/next navigation.
 - Local persistence of supported reader preferences.
 
-The web app manifest and service worker enable installation where supported by the browser. The service worker caches the application shell after a successful visit/install. Individual chapter files are available offline only when they have been fetched and successfully cached; offline access to every chapter is not guaranteed.
+The web app manifest and service worker enable installation where supported by the browser. The service worker precaches the application shell, release data and the Fake Heiress series chapter files. Other chapter files are cached after they are fetched successfully. Offline access to every chapter is not guaranteed; a chapter is available offline only after its file has been cached on that device.
 
 ## Publishing with the Studio
 
