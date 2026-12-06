@@ -33,7 +33,7 @@ Chapter totals above reflect numbered chapters in the catalogue. The superhero s
 
 - **Novel discovery:** browse the public catalogue, search series and filter by publication status.
 - **Series pages:** read series descriptions and browse their volumes and chapters, with related character and world information.
-- **Reading room:** adjustable text size and reading width, light/dark/sepia themes, bookmarks, saved reading position, progress and chapter navigation.
+- **Reading room:** adjustable text size and reading width, bookmarks, saved reading position, progress and chapter navigation.
 - **My Library:** maintain a private, device-local shelf of saved series and view reading statistics.
 - **Backup and restore:** export supported personal data to JSON and import a validated backup using merge behavior.
 - **Character encyclopedia:** search character profiles and explore their details and chapter appearances.
