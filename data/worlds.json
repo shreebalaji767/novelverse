@@ -409,6 +409,153 @@
       ]
     },
     {
+      "id": "tshv-modern-earth-2035",
+      "novelId": "superhero-association-thinks-im-a-villain",
+      "name": "The Superhuman World of 2035",
+      "type": "Modern Earth · Superhero society · Science fiction and urban fantasy elements",
+      "summary": "A technologically advanced version of modern Earth. Cities, governments, businesses, transport, entertainment and everyday life remain recognisable, but superhuman abilities have reshaped public safety, international security, commerce and politics. Superheroes are licensed and ranked by the Global Hero Association, while independent superhumans, criminal organisations and governments compete over authority and access to power.",
+      "geography": "The primary setting is New Avalon, a major international metropolis where Victoria lives. The story also moves through the Global Hero Association's central headquarters, government facilities, corporate research sites, international hero agencies and classified locations such as Sector Nine. The wider world remains recognisably contemporary, with national borders, ordinary cities and functioning public institutions.",
+      "history": "Forty-five years before the main story, the first documented superhuman event occurred. Governments initially treated it as a scientific curiosity, but the appearance of more abilities transformed public safety and international relations. The Global Hero Association was established twenty-eight years ago. International rankings followed twenty years ago, and the sponsorship-driven superhero industry expanded rapidly during the last decade. Some of the earliest research records disappeared or were concealed. Victoria's abilities appear connected to a phenomenon known as the Prime Anomaly, which may link her to the origins of superhuman powers.",
+      "powerHierarchy": [
+        {
+          "level": 1,
+          "title": "National governments",
+          "description": "Governments retain legal sovereignty, intelligence services, law enforcement and authority over public policy, but must negotiate with powerful superhuman actors."
+        },
+        {
+          "level": 2,
+          "title": "Global Hero Association",
+          "description": "The GHA coordinates international hero licensing, rankings, training, disaster response and investigations. Its influence is substantial but not absolute."
+        },
+        {
+          "level": 3,
+          "title": "Top-ranked heroes and major agencies",
+          "description": "Elite registered heroes and large agencies possess significant operational capability, public influence and commercial value."
+        },
+        {
+          "level": 4,
+          "title": "Global corporations and research institutions",
+          "description": "Equipment suppliers, technology companies and research organisations shape the industry through funding, patents, data and infrastructure."
+        },
+        {
+          "level": 5,
+          "title": "Independent heroes and local organisations",
+          "description": "Unregistered superhumans, local rescue groups and smaller agencies operate with varying degrees of legal recognition."
+        },
+        {
+          "level": 6,
+          "title": "Criminal networks and ordinary communities",
+          "description": "Criminal groups exploit gaps in regulation and technology, while ordinary people remain the people most affected by hero activity and disaster response."
+        }
+      ],
+      "locations": [
+        {
+          "id": "tshv-victoria-apartment",
+          "name": "Victoria's Apartment",
+          "description": "Victoria's modest, comfortable home in New Avalon. It is her personal sanctuary, where she cooks, sleeps, pays bills and tries to maintain an ordinary life."
+        },
+        {
+          "id": "tshv-gha-headquarters",
+          "name": "GHA Central Headquarters",
+          "description": "The centre of superhero administration, intelligence operations, scientific research, investigations, international coordination and political disputes."
+        },
+        {
+          "id": "tshv-new-avalon",
+          "name": "New Avalon",
+          "description": "The primary city where Victoria lives: a major international metropolis with a large superhero presence, dense commercial districts and advanced infrastructure."
+        },
+        {
+          "id": "tshv-sector-nine",
+          "name": "Sector Nine",
+          "description": "A classified research facility connected to the earliest investigations into the Prime Anomaly and the origins of superhuman abilities."
+        }
+      ],
+      "organizations": [
+        {
+          "id": "tshv-gha",
+          "name": "Global Hero Association (GHA)",
+          "description": "The world's largest superhero regulatory organisation. It handles hero registration and licensing, international rankings, disaster coordination, criminal superhuman investigations, training and certification, superpower research, sponsorships, public relations and international security cooperation."
+        },
+        {
+          "id": "tshv-government",
+          "name": "Government and Ministry of Superhuman Affairs",
+          "description": "National authorities establish laws, supervise public safety and negotiate jurisdiction with the GHA and independent superhumans."
+        },
+        {
+          "id": "tshv-hero-agencies",
+          "name": "Registered Hero Agencies",
+          "description": "Commercial and operational organisations that recruit licensed heroes, arrange missions, manage equipment and negotiate sponsorship contracts."
+        },
+        {
+          "id": "tshv-hart-tech",
+          "name": "Hart Global Technologies",
+          "description": "A major supplier of superhero equipment, technology and support systems."
+        },
+        {
+          "id": "tshv-criminal-networks",
+          "name": "International Criminal Networks",
+          "description": "Separate criminal groups operate in finance, weapons, political manipulation and superhuman crime. They do not form one unified organisation."
+        },
+        {
+          "id": "tshv-sector-nine-org",
+          "name": "Sector Nine Research Programme",
+          "description": "A classified research programme associated with early Prime Anomaly investigations. Its records and institutional history are incomplete."
+        }
+      ],
+      "timeline": [
+        {
+          "id": "tshv-first-event",
+          "title": "First documented superhuman event",
+          "date": "45 years before the story",
+          "description": "The first recognised superhuman event is recorded, beginning decades of scientific and political uncertainty."
+        },
+        {
+          "id": "tshv-gha-founded",
+          "title": "Global Hero Association established",
+          "date": "28 years before the story",
+          "description": "The GHA is formed to coordinate hero registration, training, disaster response and international cooperation."
+        },
+        {
+          "id": "tshv-rankings",
+          "title": "International hero rankings introduced",
+          "date": "20 years before the story",
+          "description": "A formal international ranking system is introduced, combining operational performance with public and institutional factors."
+        },
+        {
+          "id": "tshv-commercial-era",
+          "title": "The modern sponsorship industry expands",
+          "date": "10 years before the story",
+          "description": "Hero sponsorships, agency contracts and media management become major parts of the superhero industry."
+        },
+        {
+          "id": "tshv-victoria-incidents",
+          "title": "The unregistered woman appears",
+          "date": "Present day · Opening arc",
+          "description": "Victoria repeatedly saves people during major incidents and disappears before the GHA can identify or question her."
+        }
+      ],
+      "socialCustoms": [
+        "Hero licences and public rankings are widely recognised.",
+        "Major hero appearances are frequently covered by news and social media.",
+        "Sponsorship contracts and agency representation influence the professional superhero industry.",
+        "Disaster zones may be managed jointly by local emergency services, registered heroes and GHA coordinators.",
+        "Public trust can rise or fall independently of a hero's actual rescue performance."
+      ],
+      "narrativeRules": [
+        "Setting: modern Earth in 2035, with recognisable cities, governments, businesses and everyday life.",
+        "The GHA is influential but not omnipotent; governments, agencies, corporations and local emergency services retain distinct powers and responsibilities.",
+        "Hero rankings consider combat capability, rescue effectiveness, mission completion, public trust, professional conduct and operational experience. Popularity, sponsorships and political influence can distort results.",
+        "Superhuman abilities vary widely. Victoria's listed abilities have limits; she can be surprised, deceived, injured and forced to make difficult decisions.",
+        "The Prime Anomaly mystery must unfold through evidence, investigation and consequences rather than convenient unexplained revelations.",
+        "Comedy should arise from character, bureaucracy, misunderstandings and situational contrast, without erasing the seriousness of civilian danger.",
+        "No romance, love interests or romance-based character development.",
+        "All major female ensemble characters are adults aged 25 or older."
+      ]
+    }
+  ],
+  "updatedAt": "2026-11-30",
+  "archivedWorlds": [
+    {
       "id": "red-verdict-world",
       "novelId": "red-verdict",
       "name": "The World of RED VERDICT",
@@ -559,151 +706,6 @@
         "Ordinary professionals and citizens have meaningful roles in emergencies.",
         "The Crown Engine conspiracy must be resolved through established evidence, capabilities and consequences."
       ]
-    },
-    {
-      "id": "tshv-modern-earth-2035",
-      "novelId": "superhero-association-thinks-im-a-villain",
-      "name": "The Superhuman World of 2035",
-      "type": "Modern Earth · Superhero society · Science fiction and urban fantasy elements",
-      "summary": "A technologically advanced version of modern Earth. Cities, governments, businesses, transport, entertainment and everyday life remain recognisable, but superhuman abilities have reshaped public safety, international security, commerce and politics. Superheroes are licensed and ranked by the Global Hero Association, while independent superhumans, criminal organisations and governments compete over authority and access to power.",
-      "geography": "The primary setting is New Avalon, a major international metropolis where Victoria lives. The story also moves through the Global Hero Association's central headquarters, government facilities, corporate research sites, international hero agencies and classified locations such as Sector Nine. The wider world remains recognisably contemporary, with national borders, ordinary cities and functioning public institutions.",
-      "history": "Forty-five years before the main story, the first documented superhuman event occurred. Governments initially treated it as a scientific curiosity, but the appearance of more abilities transformed public safety and international relations. The Global Hero Association was established twenty-eight years ago. International rankings followed twenty years ago, and the sponsorship-driven superhero industry expanded rapidly during the last decade. Some of the earliest research records disappeared or were concealed. Victoria's abilities appear connected to a phenomenon known as the Prime Anomaly, which may link her to the origins of superhuman powers.",
-      "powerHierarchy": [
-        {
-          "level": 1,
-          "title": "National governments",
-          "description": "Governments retain legal sovereignty, intelligence services, law enforcement and authority over public policy, but must negotiate with powerful superhuman actors."
-        },
-        {
-          "level": 2,
-          "title": "Global Hero Association",
-          "description": "The GHA coordinates international hero licensing, rankings, training, disaster response and investigations. Its influence is substantial but not absolute."
-        },
-        {
-          "level": 3,
-          "title": "Top-ranked heroes and major agencies",
-          "description": "Elite registered heroes and large agencies possess significant operational capability, public influence and commercial value."
-        },
-        {
-          "level": 4,
-          "title": "Global corporations and research institutions",
-          "description": "Equipment suppliers, technology companies and research organisations shape the industry through funding, patents, data and infrastructure."
-        },
-        {
-          "level": 5,
-          "title": "Independent heroes and local organisations",
-          "description": "Unregistered superhumans, local rescue groups and smaller agencies operate with varying degrees of legal recognition."
-        },
-        {
-          "level": 6,
-          "title": "Criminal networks and ordinary communities",
-          "description": "Criminal groups exploit gaps in regulation and technology, while ordinary people remain the people most affected by hero activity and disaster response."
-        }
-      ],
-      "locations": [
-        {
-          "id": "tshv-victoria-apartment",
-          "name": "Victoria's Apartment",
-          "description": "Victoria's modest, comfortable home in New Avalon. It is her personal sanctuary, where she cooks, sleeps, pays bills and tries to maintain an ordinary life."
-        },
-        {
-          "id": "tshv-gha-headquarters",
-          "name": "GHA Central Headquarters",
-          "description": "The centre of superhero administration, intelligence operations, scientific research, investigations, international coordination and political disputes."
-        },
-        {
-          "id": "tshv-new-avalon",
-          "name": "New Avalon",
-          "description": "The primary city where Victoria lives: a major international metropolis with a large superhero presence, dense commercial districts and advanced infrastructure."
-        },
-        {
-          "id": "tshv-sector-nine",
-          "name": "Sector Nine",
-          "description": "A classified research facility connected to the earliest investigations into the Prime Anomaly and the origins of superhuman abilities."
-        }
-      ],
-      "organizations": [
-        {
-          "id": "tshv-gha",
-          "name": "Global Hero Association (GHA)",
-          "description": "The world's largest superhero regulatory organisation. It handles hero registration and licensing, international rankings, disaster coordination, criminal superhuman investigations, training and certification, superpower research, sponsorships, public relations and international security cooperation."
-        },
-        {
-          "id": "tshv-government",
-          "name": "Government and Ministry of Superhuman Affairs",
-          "description": "National authorities establish laws, supervise public safety and negotiate jurisdiction with the GHA and independent superhumans."
-        },
-        {
-          "id": "tshv-hero-agencies",
-          "name": "Registered Hero Agencies",
-          "description": "Commercial and operational organisations that recruit licensed heroes, arrange missions, manage equipment and negotiate sponsorship contracts."
-        },
-        {
-          "id": "tshv-hart-tech",
-          "name": "Hart Global Technologies",
-          "description": "A major supplier of superhero equipment, technology and support systems."
-        },
-        {
-          "id": "tshv-criminal-networks",
-          "name": "International Criminal Networks",
-          "description": "Separate criminal groups operate in finance, weapons, political manipulation and superhuman crime. They do not form one unified organisation."
-        },
-        {
-          "id": "tshv-sector-nine-org",
-          "name": "Sector Nine Research Programme",
-          "description": "A classified research programme associated with early Prime Anomaly investigations. Its records and institutional history are incomplete."
-        }
-      ],
-      "timeline": [
-        {
-          "id": "tshv-first-event",
-          "title": "First documented superhuman event",
-          "date": "45 years before the story",
-          "description": "The first recognised superhuman event is recorded, beginning decades of scientific and political uncertainty."
-        },
-        {
-          "id": "tshv-gha-founded",
-          "title": "Global Hero Association established",
-          "date": "28 years before the story",
-          "description": "The GHA is formed to coordinate hero registration, training, disaster response and international cooperation."
-        },
-        {
-          "id": "tshv-rankings",
-          "title": "International hero rankings introduced",
-          "date": "20 years before the story",
-          "description": "A formal international ranking system is introduced, combining operational performance with public and institutional factors."
-        },
-        {
-          "id": "tshv-commercial-era",
-          "title": "The modern sponsorship industry expands",
-          "date": "10 years before the story",
-          "description": "Hero sponsorships, agency contracts and media management become major parts of the superhero industry."
-        },
-        {
-          "id": "tshv-victoria-incidents",
-          "title": "The unregistered woman appears",
-          "date": "Present day · Opening arc",
-          "description": "Victoria repeatedly saves people during major incidents and disappears before the GHA can identify or question her."
-        }
-      ],
-      "socialCustoms": [
-        "Hero licences and public rankings are widely recognised.",
-        "Major hero appearances are frequently covered by news and social media.",
-        "Sponsorship contracts and agency representation influence the professional superhero industry.",
-        "Disaster zones may be managed jointly by local emergency services, registered heroes and GHA coordinators.",
-        "Public trust can rise or fall independently of a hero's actual rescue performance."
-      ],
-      "narrativeRules": [
-        "Setting: modern Earth in 2035, with recognisable cities, governments, businesses and everyday life.",
-        "The GHA is influential but not omnipotent; governments, agencies, corporations and local emergency services retain distinct powers and responsibilities.",
-        "Hero rankings consider combat capability, rescue effectiveness, mission completion, public trust, professional conduct and operational experience. Popularity, sponsorships and political influence can distort results.",
-        "Superhuman abilities vary widely. Victoria's listed abilities have limits; she can be surprised, deceived, injured and forced to make difficult decisions.",
-        "The Prime Anomaly mystery must unfold through evidence, investigation and consequences rather than convenient unexplained revelations.",
-        "Comedy should arise from character, bureaucracy, misunderstandings and situational contrast, without erasing the seriousness of civilian danger.",
-        "No romance, love interests or romance-based character development.",
-        "All major female ensemble characters are adults aged 25 or older."
-      ]
     }
-  ],
-  "updatedAt": "2026-11-30"
+  ]
 }
