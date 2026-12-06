@@ -27,7 +27,7 @@ The current catalogue contains **4 completed series**, with chapter totals recor
 | [The Empress Has Resigned! The Villainous Eldest Daughter Has Divided the Family Fortune and Left!](https://shreebalaji767.github.io/novelverse/series.html?id=empress-resigned-villainous-eldest-daughter) | Completed | 280 |
 | [The Superhero Association Thinks I'm a Villain](https://shreebalaji767.github.io/novelverse/series.html?id=superhero-association-thinks-im-a-villain) | Completed | 170 |
 
-Chapter totals above reflect numbered chapters in the catalogue. The superhero series also lists its epilogue separately. The Empress series keeps its chapter records nested in its series metadata, while other series may use the central chapter index; the Reader supports both layouts.
+Chapter totals above follow each series' published metadata; separately listed epilogues may be included or excluded from a series' count. The Empress series keeps chapter records nested in its series metadata, while other series may use the central chapter index; the Reader supports both layouts.
 
 ## What the platform includes
 
