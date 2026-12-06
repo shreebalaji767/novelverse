@@ -47,7 +47,7 @@ for(const novel of catalogue.novels){
   }
   const published=source.length?source:indexed;
   if(Number.isInteger(novel.chapterCount)){
-    const numbered=published.filter(chapter=>/^\\d+$/.test(String(chapter.number??''))).length;
+    const numbered=published.filter(chapter=>/^\d+$/.test(String(chapter.number??''))).length;
     if(numbered!==novel.chapterCount)throw new Error('Chapter count metadata does not match numbered chapters for '+novel.id+': '+novel.chapterCount+' vs '+numbered);
   }
 }
@@ -161,7 +161,7 @@ if(!aboutPage.includes('Skip to content'))throw new Error('About page skip link 
 
 const superhero=catalogue.novels.find(n=>n.id==='superhero-association-thinks-im-a-villain');
 const superheroEntries=chapterIndex.chapters.filter(chapter=>chapter.novelId===superhero?.id);
-if(!superhero||superheroEntries.filter(chapter=>/^\\d+$/.test(String(chapter.number))).length!==superhero.chapterCount||!superheroEntries.some(chapter=>chapter.number==='Epilogue'))throw new Error('Superhero series must expose all numbered chapters and its separate epilogue through the central index');
+if(!superhero||superheroEntries.filter(chapter=>/^\d+$/.test(String(chapter.number))).length!==superhero.chapterCount||!superheroEntries.some(chapter=>chapter.number==='Epilogue'))throw new Error('Superhero series must expose all numbered chapters and its separate epilogue through the central index');
 const fakeHeiress=catalogue.novels.find(n=>n.id==='fake-heiress-aurelius-dynasty');
 const publishedChapters=(fakeHeiress?.volumes||[]).flatMap(volume=>volume.chapters||[]);
 const chapter30=publishedChapters.find(chapter=>chapter.id==='fake-heiress-v1-ch30');
