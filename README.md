@@ -108,7 +108,7 @@ The Reader provides:
 - Chapter progress and previous/next navigation.
 - Local persistence of supported reader preferences.
 
-The web app manifest and service worker enable installation where supported by the browser. The service worker precaches the application shell, release data and the Fake Heiress series chapter files. Other chapter files are cached after they are fetched successfully. Offline access to every chapter is not guaranteed; a chapter is available offline only after its file has been cached on that device.
+The web app manifest and service worker enable installation where supported by the browser. The service worker precaches the application shell, release and announcement data, and the Fake Heiress series chapter files. Other chapter files are cached after they are fetched successfully. Offline access to every chapter is not guaranteed; a chapter is available offline only after its file has been cached on that device.
 
 ## Publishing with the Studio
 
