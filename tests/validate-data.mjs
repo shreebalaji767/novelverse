@@ -29,6 +29,28 @@ const characters=json('data/characters.json');
 const worlds=json('data/worlds.json');
 if(!Array.isArray(characters.characters))throw new Error('characters.json must contain a characters array');
 if(!Array.isArray(worlds.worlds))throw new Error('worlds.json must contain a worlds array');
+const indexedChapterIds=new Set();
+for(const chapter of chapterIndex.chapters){
+  if(!chapter.id||!chapter.novelId||!chapter.path)throw new Error('Every indexed chapter requires id, novelId and path');
+  if(!ids.has(chapter.novelId))throw new Error('Indexed chapter references unknown novel: '+chapter.novelId);
+  if(indexedChapterIds.has(chapter.id))throw new Error('Duplicate indexed chapter ID: '+chapter.id);
+  indexedChapterIds.add(chapter.id);
+  if(path.isAbsolute(chapter.path)||chapter.path.split('/').includes('..'))throw new Error('Unsafe indexed chapter path: '+chapter.path);
+  if(!fs.existsSync(chapter.path))throw new Error('Missing indexed chapter file: '+chapter.path);
+}
+for(const novel of catalogue.novels){
+  const source=Array.isArray(novel.chapters)&&novel.chapters.length?novel.chapters:(novel.volumes||[]).flatMap(volume=>volume.chapters||[]);
+  const indexed=chapterIndex.chapters.filter(chapter=>chapter.novelId===novel.id);
+  if(source.length&&indexed.length){
+    const sourceIds=new Set(source.map(chapter=>chapter.id));
+    if(indexed.length!==sourceIds.size||indexed.some(chapter=>!sourceIds.has(chapter.id)))throw new Error('Chapter catalogue and central index disagree for '+novel.id);
+  }
+  const published=source.length?source:indexed;
+  if(Number.isInteger(novel.chapterCount)){
+    const numbered=published.filter(chapter=>/^\\d+$/.test(String(chapter.number??''))).length;
+    if(numbered!==novel.chapterCount)throw new Error('Chapter count metadata does not match numbered chapters for '+novel.id+': '+novel.chapterCount+' vs '+numbered);
+  }
+}
 const characterKeys=new Set();
 for(const character of characters.characters){
   if(!character.id||!character.novelId||!character.name)throw new Error('Every character requires id, novelId and name');
@@ -87,13 +109,13 @@ for(const control of ['export-backup','import-backup','clear-shelf','shelf-searc
 if(!shelfPage.includes('Import merges with existing data'))throw new Error('Missing merge behavior explanation');
 for(const feature of ['novelverse-local-backup','MAX_BACKUP','validBackup','mergeReader'])if(!shelfScript.includes(feature))throw new Error('Missing local backup safeguard: '+feature);
 if(!shelfScript.includes('novelverse.reader.v1'))throw new Error('Local backup must preserve reader data');
-console.log('NovelVerse validation passed; novels:',ids.size,'; chapters:',chapterIndex.chapters.length,'; characters:',characters.characters.length,'; worlds:',worlds.worlds.length,'; encyclopedia and backup controls: verified');
-
+if(!shelfScript.includes('Math.max(280,incoming.width)'))throw new Error('Restored reader width must preserve the supported 280px minimum');
 const readerPage=fs.readFileSync('reader.html','utf8');
 const readerScript=fs.readFileSync('js/core/reader.js','utf8');
 for(const control of ['chapter-meta','reader-width','bookmark-button','progress-fill','chapter-progress-label'])if(!readerPage.includes('id="'+control+'"'))throw new Error('Missing reader control: '+control);
 if(!readerPage.includes('class="reader-theme-label"'))throw new Error('Missing reader theme indicator');
 for(const feature of ['renderMarkdown','reading-status','noopener noreferrer','toLocaleString','aria-valuenow'])if(!readerScript.includes(feature))throw new Error('Missing reader enhancement: '+feature);
+if(!readerScript.includes("fetch('./data/chapters.json')")||!readerScript.includes('chapterData.chapters'))throw new Error('Reader must resolve chapters from the central chapter index as well as nested series data');
 if(!readerScript.includes('Math.max(280'))throw new Error('Reader width must support narrow mobile screens');
 if(!fs.readFileSync('css/reader.css','utf8').includes('max-width:min(var(--reader-width),100%)'))throw new Error('Reader chapter column must respect its adjustable width');
 if(readerScript.includes('NovelVerseShelf.add')||readerScript.includes('novelverse.myLibrary.v1'))throw new Error('Reading chapters must never automatically add novels to My Library');
@@ -101,6 +123,7 @@ if(!readerPage.includes('Reading never adds a series to My Library automatically
 const offlineShell=fs.readFileSync('sw.js','utf8');
 if(!/const VERSION='novelverse-shell-v[0-9]+'/.test(offlineShell))throw new Error('Offline shell cache must use a versioned cache key');
 for(const asset of ['./assets/logo/novelverse-mark.svg','./assets/icons/download.png','./assets/vendor/jspdf.umd.min.js'])if(!offlineShell.includes(asset))throw new Error('Offline shell cache missing required asset: '+asset);
+if(!offlineShell.includes('./data/releases.json'))throw new Error('Release data must be cached for offline calendar access');
 if(!seriesPage.includes('series-download-all')||!seriesPage.includes('./assets/icons/download.png'))throw new Error('Complete-novel PNG download button missing from series page');
 if(!seriesPage.includes('./assets/vendor/jspdf.umd.min.js'))throw new Error('Local PDF generator script missing from series page');
 if(!seriesScript.includes('new window.jspdf.jsPDF')||!seriesScript.includes('doc.save(filename)')||!seriesScript.includes("+'.pdf'"))throw new Error('Series downloads must generate and save PDF files locally');
@@ -136,6 +159,9 @@ if(!aboutPage.includes('./css/about.css'))throw new Error('About page stylesheet
 if(!fs.readFileSync('sw.js','utf8').includes('./css/about.css'))throw new Error('About stylesheet missing from offline app shell');
 if(!aboutPage.includes('Skip to content'))throw new Error('About page skip link missing');
 
+const superhero=catalogue.novels.find(n=>n.id==='superhero-association-thinks-im-a-villain');
+const superheroEntries=chapterIndex.chapters.filter(chapter=>chapter.novelId===superhero?.id);
+if(!superhero||superheroEntries.filter(chapter=>/^\\d+$/.test(String(chapter.number))).length!==superhero.chapterCount||!superheroEntries.some(chapter=>chapter.number==='Epilogue'))throw new Error('Superhero series must expose all numbered chapters and its separate epilogue through the central index');
 const fakeHeiress=catalogue.novels.find(n=>n.id==='fake-heiress-aurelius-dynasty');
 const publishedChapters=(fakeHeiress?.volumes||[]).flatMap(volume=>volume.chapters||[]);
 const chapter30=publishedChapters.find(chapter=>chapter.id==='fake-heiress-v1-ch30');
@@ -143,3 +169,5 @@ if(!chapter30||chapter30.number!=='30'||chapter30.title!=='Received on Behalf of
 if(!chapterIndex.chapters.some(chapter=>chapter.id==='fake-heiress-v1-ch30'))throw new Error('Chapter 30 must be present in the chapter catalogue');
 if(!fs.existsSync('chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-30.md'))throw new Error('Chapter 30 content file is missing');
 if(!fs.readFileSync('sw.js','utf8').includes('./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-30.md'))throw new Error('Chapter 30 missing from offline precache');
+
+console.log('NovelVerse validation passed; novels:',ids.size,'; indexed chapters:',chapterIndex.chapters.length,'; characters:',characters.characters.length,'; worlds:',worlds.worlds.length,'; chapter paths, index consistency, Reader, offline data and backup controls verified');
