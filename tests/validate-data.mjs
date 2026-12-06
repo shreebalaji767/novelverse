@@ -108,6 +108,9 @@ if(!shelfPage.includes('Import merges with existing data'))throw new Error('Miss
 for(const feature of ['novelverse-local-backup','MAX_BACKUP','validBackup','mergeReader'])if(!shelfScript.includes(feature))throw new Error('Missing local backup safeguard: '+feature);
 if(!shelfScript.includes('novelverse.reader.v1'))throw new Error('Local backup must preserve reader data');
 if(!shelfScript.includes('Math.max(280,incoming.width)'))throw new Error('Restored reader width must preserve the supported 280px minimum');
+const homePage=fs.readFileSync('index.html','utf8');
+for(const feature of ['id="featured-grid"','./css/novels.css','./js/core/data-loader.js','./js/pages/home.js'])if(!homePage.includes(feature))throw new Error('Homepage featured catalogue is missing: '+feature);
+if(!fs.readFileSync('js/pages/home.js','utf8').includes("getJSON('novels.json')"))throw new Error('Homepage featured series must load from the published catalogue');
 const readerPage=fs.readFileSync('reader.html','utf8');
 const readerScript=fs.readFileSync('js/core/reader.js','utf8');
 for(const control of ['chapter-meta','reader-width','bookmark-button','progress-fill','chapter-progress-label'])if(!readerPage.includes('id="'+control+'"'))throw new Error('Missing reader control: '+control);
