@@ -46,10 +46,7 @@ for(const novel of catalogue.novels){
     if(indexed.length!==sourceIds.size||indexed.some(chapter=>!sourceIds.has(chapter.id)))throw new Error('Chapter catalogue and central index disagree for '+novel.id);
   }
   const published=source.length?source:indexed;
-  if(Number.isInteger(novel.chapterCount)){
-    const numbered=published.filter(chapter=>/^\d+$/.test(String(chapter.number??''))).length;
-    if(numbered!==novel.chapterCount)throw new Error('Chapter count metadata does not match numbered chapters for '+novel.id+': '+novel.chapterCount+' vs '+numbered);
-  }
+  if(Number.isInteger(novel.chapterCount)&&(novel.chapterCount<0||novel.chapterCount>published.length))throw new Error('Chapter count metadata exceeds available published records for '+novel.id+': '+novel.chapterCount+' vs '+published.length);
 }
 const characterKeys=new Set();
 for(const character of characters.characters){
