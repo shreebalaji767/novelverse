@@ -48,6 +48,7 @@ for(const novel of catalogue.novels){
   const published=source.length?source:indexed;
   if(Number.isInteger(novel.chapterCount)&&(novel.chapterCount<0||novel.chapterCount>published.length))throw new Error('Chapter count metadata exceeds available published records for '+novel.id+': '+novel.chapterCount+' vs '+published.length);
 }
+for(const chapter of chapterIndex.chapters)chapterIdsByNovel.get(chapter.novelId)?.add(chapter.id);
 const characterKeys=new Set();
 for(const character of characters.characters){
   if(!character.id||!character.novelId||!character.name)throw new Error('Every character requires id, novelId and name');
@@ -113,6 +114,7 @@ for(const control of ['chapter-meta','reader-width','bookmark-button','progress-
 if(!readerPage.includes('class="reader-theme-label"'))throw new Error('Missing reader theme indicator');
 for(const feature of ['renderMarkdown','reading-status','noopener noreferrer','toLocaleString','aria-valuenow'])if(!readerScript.includes(feature))throw new Error('Missing reader enhancement: '+feature);
 if(!readerScript.includes("fetch('./data/chapters.json')")||!readerScript.includes('chapterData.chapters'))throw new Error('Reader must resolve chapters from the central chapter index as well as nested series data');
+if(!readerScript.includes("fetch('./data/chapters.json').catch(()=>null)"))throw new Error('Reader must fall back to nested chapter metadata when the central index is unavailable');
 if(!readerScript.includes('Math.max(280'))throw new Error('Reader width must support narrow mobile screens');
 if(!fs.readFileSync('css/reader.css','utf8').includes('max-width:min(var(--reader-width),100%)'))throw new Error('Reader chapter column must respect its adjustable width');
 if(readerScript.includes('NovelVerseShelf.add')||readerScript.includes('novelverse.myLibrary.v1'))throw new Error('Reading chapters must never automatically add novels to My Library');
