@@ -124,6 +124,7 @@ const offlineShell=fs.readFileSync('sw.js','utf8');
 if(!/const VERSION='novelverse-shell-v[0-9]+'/.test(offlineShell))throw new Error('Offline shell cache must use a versioned cache key');
 for(const asset of ['./assets/logo/novelverse-mark.svg','./assets/icons/download.png','./assets/vendor/jspdf.umd.min.js'])if(!offlineShell.includes(asset))throw new Error('Offline shell cache missing required asset: '+asset);
 if(!offlineShell.includes('./data/releases.json'))throw new Error('Release data must be cached for offline calendar access');
+if(!offlineShell.includes('./data/announcements.json')||!fs.readFileSync('js/pages/calendar.js','utf8').includes("getJSON('announcements.json')"))throw new Error('Calendar announcements must load and be cached for offline access');
 if(!seriesPage.includes('series-download-all')||!seriesPage.includes('./assets/icons/download.png'))throw new Error('Complete-novel PNG download button missing from series page');
 if(!seriesPage.includes('./assets/vendor/jspdf.umd.min.js'))throw new Error('Local PDF generator script missing from series page');
 if(!seriesScript.includes('new window.jspdf.jsPDF')||!seriesScript.includes('doc.save(filename)')||!seriesScript.includes("+'.pdf'"))throw new Error('Series downloads must generate and save PDF files locally');
