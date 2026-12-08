@@ -2184,37 +2184,6 @@
       ],
       "relationships": [],
       "appearances": []
-    },
-    {
-      "novelId": "the-frozen-worlds-last-survivor",
-      "appearance": "Not yet specified.",
-      "history": "Secretly Elena Voss from the distant future. She created the mysterious system to help her younger self change the original timeline and reach a better ending. This truth is reserved for the later mystery arcs.",
-      "id": "frozen-future-elena",
-      "name": "Future Elena",
-      "role": "Hidden character · Spoiler-sensitive identity",
-      "summary": "A concealed figure connected to the system and the possibility of changing the original timeline. Her identity and intentions must not be revealed during the early story.",
-      "personality": "Unknown to the reader during the early arcs.",
-      "abilities": [
-        {
-          "name": "Time-related phenomena",
-          "description": "Possesses extraordinary control over time-related phenomena; the scope and limitations are revealed only when the story reaches the appropriate point."
-        }
-      ],
-      "affiliations": [
-        {
-          "name": "Unknown",
-          "description": "Her true affiliations are concealed."
-        }
-      ],
-      "relationships": [
-        {
-          "characterId": "frozen-elena-voss",
-          "type": "Future self",
-          "description": "This connection is a major hidden truth and must remain spoiler-protected."
-        }
-      ],
-      "spoiler": true,
-      "appearances": []
     }
   ],
   "updatedAt": "2026-11-30",
