@@ -99,5 +99,30 @@ if(header){
   });
  }
 }
+
+/* Safe same-origin page transitions without the experimental View Transitions API. */
+if(!window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+ document.addEventListener('click',event=>{
+  const link=event.target.closest('a[href]');
+  if(!link||event.defaultPrevented||event.button!==0||event.metaKey||event.ctrlKey||event.shiftKey||event.altKey||link.target||link.hasAttribute('download'))return;
+  const destination=new URL(link.href,location.href);
+  if(destination.origin!==location.origin||(destination.pathname===location.pathname&&destination.search===location.search))return;
+  event.preventDefault();
+  document.documentElement.classList.add('nv-leaving');
+  window.setTimeout(()=>location.assign(destination.href),150);
+ },true);
+}
+/* Register the shared service worker from every real site page. */
+if('serviceWorker' in navigator&&location.protocol!=='file:'){
+ window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js',{updateViaCache:'none'}).catch(error=>console.warn('NovelVerse offline support unavailable:',error)));
+}
+/* Keep the committed landing-page video; fall back to CSS artwork if playback fails. */
+const heroVideo=document.querySelector('.hero-book-video');
+if(heroVideo){
+ heroVideo.addEventListener('error',()=>{heroVideo.hidden=true;},{once:true});
+ const play=heroVideo.play();
+ if(play&&typeof play.catch==='function')play.catch(()=>{heroVideo.hidden=true;});
+}
+
 const y=document.getElementById('year');if(y)y.textContent=String(new Date().getFullYear());
 })();
