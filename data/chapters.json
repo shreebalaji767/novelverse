@@ -5122,6 +5122,19 @@
       "path": "./chapters/superhero-association-thinks-im-a-villain/epilogue.md",
       "publishedAt": "2026-12-04",
       "novelId": "superhero-association-thinks-im-a-villain"
+    },
+    {
+      "id": "frozen-world-v1-ch01",
+      "number": "01",
+      "order": 1,
+      "title": "The Furnace Must Not Die",
+      "subtitle": "The First Winter",
+      "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-01.md",
+      "publishedAt": "2026-12-08",
+      "novelId": "the-frozen-worlds-last-survivor",
+      "volumeId": "volume-01",
+      "volumeTitle": "Arc 1 — The First Winter",
+      "volumeOrder": 1
     }
   ],
   "updatedAt": "2026-12-04"
