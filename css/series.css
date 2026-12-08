@@ -117,3 +117,17 @@
   #characters .lore-card,
   #world .world-details article{padding:15px 14px}
 }
+
+
+/* Spoiler-safe cards: reveal only on explicit reader action */
+.spoiler-card{position:relative;overflow:hidden}
+.spoiler-card-content{transition:filter .2s ease,opacity .2s ease}
+.spoiler-card-content.is-blurred:not(.is-revealed){filter:blur(7px);opacity:.58;user-select:none;pointer-events:none}
+.spoiler-card-content.is-blurred:not(.is-revealed)::after{content:"";position:absolute;inset:0;background:linear-gradient(135deg,rgba(18,19,16,.12),rgba(18,19,16,.52));pointer-events:none}
+.spoiler-reveal,.card-open-link{display:inline-flex;align-items:center;justify-content:center;width:max-content;max-width:100%;margin-top:10px;padding:8px 12px;border:1px solid var(--line);background:transparent;color:var(--gold-light);font:600 10px var(--sans);text-decoration:none;cursor:pointer}
+.spoiler-reveal:hover,.card-open-link:hover{border-color:var(--gold);color:var(--gold)}
+.spoiler-reveal:focus-visible,.card-open-link:focus-visible{outline:2px solid var(--gold-light);outline-offset:3px}
+.spoiler-card-content.is-revealed{filter:none;opacity:1;user-select:text;pointer-events:auto}
+.spoiler-card-content.is-revealed::after{display:none}
+.world-intro-card{padding:14px 0}
+.world-intro-card.spoiler-card{padding:16px;border:1px solid var(--line);background:var(--soft)}
