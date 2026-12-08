@@ -5338,6 +5338,121 @@
         "All major female ensemble characters are adults aged 25 or older and have independent motivations, careers, abilities, rivalries and storylines."
       ],
       "updatedAt": "2026-12-04"
+    },
+    {
+      "id": "the-frozen-worlds-last-survivor",
+      "title": "The Frozen World's Last Survivor",
+      "subtitle": "A woman who repeatedly loses everything must build a civilization from nothing—one furnace upgrade, one resource shipment, and one difficult decision at a time.",
+      "author": "Original NovelVerse Story",
+      "status": "ongoing",
+      "featured": true,
+      "coverMark": "FW",
+      "genres": [
+        "Survival Comedy",
+        "Post-Apocalyptic",
+        "City Building",
+        "Fantasy",
+        "Adventure",
+        "Mystery",
+        "Action",
+        "Drama",
+        "Resource Management",
+        "Military Strategy"
+      ],
+      "tags": [
+        "Female Protagonist",
+        "No Romance",
+        "Infinite Restart",
+        "Settlement Building",
+        "Furnace Management",
+        "Resource Gathering",
+        "Hero Recruitment",
+        "Exploration",
+        "Alliances",
+        "200 Chapters"
+      ],
+      "synopsis": "The world ended beneath an endless winter. Temperatures fell beyond anything humanity had ever known, snow buried cities, transportation networks collapsed, and the remaining survivors gathered around enormous industrial furnaces—the last reliable sources of warmth in a dying world. Elena Voss, a practical twenty-four-year-old with no ambition to become humanity's savior, finds herself responsible for a small settlement struggling through its first winter. The furnace needs fuel, the population needs food, workers need shelter, buildings need repairs, and every department insists its request is the most urgent. Then Elena discovers that whenever she dies, she returns to the very beginning. She remembers every mistake, discovery, victory and failure, while the world and its people remember nothing. A mysterious survival-management system appears, offering information about construction, resources, research, population, commanders and exploration. Its records are sometimes incomplete, and a few notifications contain information that should not exist. As Elena rebuilds her settlement across repeated lifetimes, she encounters rival communities, powerful commanders, dangerous wildlife, abandoned cities, ancient research facilities and the politics of a civilization struggling to survive. What begins as a desperate effort to keep one furnace burning gradually becomes a mission to rebuild humanity. The frozen world has a history, however, and the mystery behind Elena's deaths and the system may be connected to an ending that has not happened yet. She only wanted to survive another day. Unfortunately, humanity has made that her full-time responsibility—and the settlement's monthly resource expenditure may be her most persistent enemy.",
+      "plannedChapterCount": 200,
+      "chapterCount": 0,
+      "storyArcs": [
+        {
+          "number": 1,
+          "title": "The First Winter",
+          "chapters": "1–20",
+          "focus": "Elena awakens in the frozen catastrophe, discovers the restart ability, takes responsibility for a struggling settlement and fights to keep its first furnace running."
+        },
+        {
+          "number": 2,
+          "title": "The Furnace Must Survive",
+          "chapters": "21–40",
+          "focus": "The settlement establishes dependable fuel, food, shelter, storage and repair systems. Construction choices and resource shortages have lasting consequences."
+        },
+        {
+          "number": 3,
+          "title": "The People of the Snow",
+          "chapters": "41–60",
+          "focus": "New survivors arrive, specialists are recruited, work assignments and public welfare become more complex, and Elena learns that a settlement is more than its buildings."
+        },
+        {
+          "number": 4,
+          "title": "The Commanders",
+          "chapters": "61–80",
+          "focus": "Military training, troop composition, equipment, defensive planning and the recruitment of capable commanders prepare the settlement for threats beyond its walls."
+        },
+        {
+          "number": 5,
+          "title": "Beyond the Frozen Walls",
+          "chapters": "81–100",
+          "focus": "Scouting parties explore abandoned cities, resource deposits, research facilities and dangerous wilderness while uncovering evidence about the world's collapse."
+        },
+        {
+          "number": 6,
+          "title": "The Alliance Problem",
+          "chapters": "101–120",
+          "focus": "Rival settlement leaders negotiate trade, borders, mutual defence and shared discoveries. Diplomacy becomes as important as fuel and ammunition."
+        },
+        {
+          "number": 7,
+          "title": "The Forgotten Winter",
+          "chapters": "121–140",
+          "focus": "Old records, lost expeditions and scientific evidence reveal that the frozen catastrophe has a deeper history than survivors were taught."
+        },
+        {
+          "number": 8,
+          "title": "The World's Breaking Point",
+          "chapters": "141–160",
+          "focus": "A civilization-wide crisis threatens the furnace network, supply routes and fragile alliances. Elena must coordinate people and resources on an unprecedented scale."
+        },
+        {
+          "number": 9,
+          "title": "The Unwritten Timeline",
+          "chapters": "161–180",
+          "focus": "The system's irregularities, Elena's repeated deaths and contradictions in historical records begin to connect. The truth is approached carefully without prematurely exposing the hidden observer."
+        },
+        {
+          "number": 10,
+          "title": "The Last Winter",
+          "chapters": "181–200",
+          "focus": "The central mystery and final existential threat converge. Elena's accumulated experience, the settlements' cooperation and the possibility of a changed timeline lead to a complete alternate good ending."
+        }
+      ],
+      "narrativeNotes": [
+        "A female-led survival comedy with serious action, settlement building, resource management, exploration, military strategy and gradual mystery.",
+        "Absolutely no romance: no love interests, flirting, romantic subplots, triangles or romantic character development.",
+        "No fourth-wall breaks and no self-aware characters.",
+        "The story is planned for 200 chapters across 10 arcs; the plan is not a claim that chapters have already been published.",
+        "Restart rules remain consistent: every genuine death returns Elena to the first day; she retains memories and learned skills, her physical condition resets, settlement progress resets, and other characters remember no previous timeline.",
+        "There is no fixed restart limit. Restarts do not create arbitrary resources or automatically solve problems.",
+        "Construction, research, recruitment and upgrades require established resources, labour, time, capacity and prerequisites.",
+        "Population needs, production rates, storage, fuel consumption, weather and travel time must remain internally consistent.",
+        "Character knowledge must be limited to what each person has experienced, learned or been told in the current timeline.",
+        "Future Elena's identity, motives and connection to the system remain concealed in the early story; clues must be subtle and meaningful in retrospect.",
+        "The system is a tool with limits and occasional irregularities, not an unlimited solution generator.",
+        "Comedy comes from character, logistics and absurd survival emergencies without erasing serious consequences.",
+        "No unexplained time skips, abandoned plotlines, forgotten characters, arbitrary personality changes or convenient solutions without setup.",
+        "The main novel must have a complete, satisfying ending and must not require a sequel or prequel."
+      ],
+      "updatedAt": "2026-12-08"
     }
   ],
   "updatedAt": "2026-12-04"
