@@ -66,3 +66,24 @@
     transition-duration: .01ms !important;
   }
 }
+
+/* Cross-page transitions: progressive enhancement for browsers with the View Transitions API. */
+@media (prefers-reduced-motion: no-preference) {
+  @view-transition {
+    navigation: auto;
+  }
+  ::view-transition-group(root) {
+    animation-duration: .38s;
+    animation-timing-function: cubic-bezier(.2,.7,.2,1);
+  }
+  ::view-transition-old(root) {
+    animation: nv-page-out .18s ease-in both;
+  }
+  ::view-transition-new(root) {
+    animation: nv-page-in .38s cubic-bezier(.2,.7,.2,1) both;
+  }
+  @keyframes nv-page-out {
+    from { opacity: 1; }
+    to { opacity: 0; }
+  }
+}
