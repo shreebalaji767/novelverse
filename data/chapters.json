@@ -5239,6 +5239,19 @@
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter",
       "volumeOrder": 1
+    },
+    {
+      "id": "frozen-world-v1-ch10",
+      "number": "10",
+      "order": 10,
+      "title": "A Better Filter and a Worse Discovery",
+      "subtitle": "The First Winter",
+      "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-10.md",
+      "publishedAt": "2026-12-08",
+      "novelId": "the-frozen-worlds-last-survivor",
+      "volumeId": "volume-01",
+      "volumeTitle": "Arc 1 — The First Winter",
+      "volumeOrder": 1
     }
   ],
   "updatedAt": "2026-12-04"
