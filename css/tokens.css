@@ -1,1 +1,68 @@
 :root{color-scheme:dark;--bg:#11120f;--soft:#1b1c18;--paper:#22231e;--text:#f2eee4;--muted:#aaa596;--gold:#c7a45e;--gold-light:#e5ca8b;--line:rgba(224,196,137,.16);--serif:Georgia,'Times New Roman',serif;--sans:Inter,ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;--content:1120px;--shadow:0 16px 42px rgba(0,0,0,.28)}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:var(--sans);line-height:1.7;-webkit-font-smoothing:antialiased}a{color:inherit}::selection{background:rgba(199,164,94,.35);color:#fff8e8}
+
+/* Site-wide motion system: restrained entrances, responsive hover feedback, and accessible motion preferences. */
+@media (prefers-reduced-motion: no-preference) {
+  @keyframes nv-page-in {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes nv-header-in {
+    from { opacity: 0; transform: translateY(-8px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+  @keyframes nv-float {
+    0%, 100% { transform: translateY(0) rotate(-8deg); }
+    50% { transform: translateY(-7px) rotate(-6deg); }
+  }
+  body { animation: nv-page-in .55s cubic-bezier(.2,.7,.2,1) both; }
+  .site-header { animation: nv-header-in .45s ease-out both; }
+  main > section, main > .page-shell, main > .novels-page {
+    animation: nv-page-in .65s cubic-bezier(.2,.7,.2,1) both;
+  }
+  main > :nth-child(2) { animation-delay: .06s; }
+  main > :nth-child(3) { animation-delay: .12s; }
+  main > :nth-child(4) { animation-delay: .18s; }
+  .hero-art .art-book { animation: nv-float 7s ease-in-out 1s infinite; }
+  .novel-card, .ency-card, .lore-card, .about-panel, .world-panel,
+  .volume-card, .profile-section, .calendar-item, .publish-panel {
+    transition: transform .24s ease, border-color .24s ease, box-shadow .24s ease, background-color .24s ease;
+  }
+  .novel-card:hover, .ency-card:hover, .lore-card:hover, .about-panel:hover,
+  .world-panel:hover, .volume-card:hover, .profile-section:hover,
+  .calendar-item:hover, .publish-panel:hover {
+    transform: translateY(-4px);
+    border-color: rgba(229,202,139,.48);
+    box-shadow: 0 14px 32px rgba(0,0,0,.2);
+  }
+  .button, .button-quiet, .install-button, .header-cta, .text-link,
+  .primary-nav a, .footer-links a, button {
+    transition: color .2s ease, background-color .2s ease, border-color .2s ease,
+      box-shadow .2s ease, transform .2s ease;
+  }
+  .button:hover, .header-cta:hover, .install-button:hover { transform: translateY(-2px); }
+  .text-link:hover, .footer-links a:hover { color: var(--text); }
+  .primary-nav a { position: relative; }
+  .primary-nav a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 100%;
+    bottom: -5px;
+    height: 1px;
+    background: var(--gold-light);
+    transition: right .22s ease;
+  }
+  .primary-nav a:hover::after, .primary-nav a.active::after { right: 0; }
+  .art-orbit { transition: transform .8s ease; }
+  .hero-art:hover .orbit-one { transform: rotate(-18deg) scale(1.04); }
+  .hero-art:hover .orbit-two { transform: rotate(8deg) scale(1.03); }
+  a:focus-visible, button:focus-visible { transition: outline-offset .15s ease; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
