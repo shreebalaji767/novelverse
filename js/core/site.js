@@ -85,14 +85,13 @@ if(header){
  cta.innerHTML='Start reading <span aria-hidden="true">↗</span>';
  if(!header.querySelector('.install-button')){
   const install=document.createElement('button');install.className='install-button';install.type='button';install.textContent='Install app';install.setAttribute('aria-label','Install NovelVerse app');header.append(install);
-  let promptEvent=null;
   const standalone=()=>window.matchMedia('(display-mode: standalone)').matches||window.navigator.standalone===true;
   install.hidden=standalone();
-  window.addEventListener('appinstalled',()=>{promptEvent=null;install.hidden=true;});
-  window.addEventListener('beforeinstallprompt',event=>{event.preventDefault();promptEvent=event;install.dataset.ready='true';install.hidden=standalone();});
-  install.addEventListener('click',async()=>{
+  window.addEventListener('appinstalled',()=>{install.hidden=true;});
+  // Do not cancel beforeinstallprompt: let the browser show its native install UI.
+  // The in-page button provides platform-specific instructions without creating a stale prompt event.
+  install.addEventListener('click',()=>{
    if(standalone()){install.hidden=true;return;}
-   if(promptEvent){promptEvent.prompt();try{await promptEvent.userChoice;}catch(_){}promptEvent=null;return;}
    const ios=/iphone|ipad|ipod/i.test(navigator.userAgent);
    let help=header.querySelector('.install-help');
    if(!help){help=document.createElement('p');help.className='install-help';help.setAttribute('role','status');header.append(help);}

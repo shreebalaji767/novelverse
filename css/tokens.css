@@ -67,11 +67,13 @@
   }
 }
 
-/* Cross-page transitions: progressive enhancement for browsers with the View Transitions API. */
+/* Cross-document transitions require a top-level opt-in. Unsupported browsers ignore this rule. */
+@view-transition {
+  navigation: auto;
+}
+
+/* Keep the visual effect subtle and respect reduced-motion preferences. */
 @media (prefers-reduced-motion: no-preference) {
-  @view-transition {
-    navigation: auto;
-  }
   ::view-transition-group(root) {
     animation-duration: .38s;
     animation-timing-function: cubic-bezier(.2,.7,.2,1);
