@@ -551,6 +551,204 @@
         "No romance, love interests or romance-based character development.",
         "All major female ensemble characters are adults aged 25 or older."
       ]
+    },
+    {
+      "id": "frozen-world-eryndor",
+      "novelId": "the-frozen-worlds-last-survivor",
+      "name": "Eryndor — The Frozen World",
+      "type": "Post-apocalyptic frozen world · Survival fantasy · Industrial settlement civilization",
+      "summary": "Eryndor is a world undergoing an unprecedented frozen catastrophe. Temperatures continue to fall, extreme blizzards threaten settlements, and much of the planet has become uninhabitable. Human civilization has fragmented into isolated communities clustered around enormous industrial furnaces, the last dependable sources of warmth. Survival depends on heat, food, fuel, shelter, medicine, engineering, cooperation and the ability to learn from failure.",
+      "geography": "The known world consists of isolated heated settlements separated by frozen wilderness, buried cities, abandoned transport corridors, mountain passes, resource fields and research sites. Travel is constrained by weather, visibility, equipment, available fuel and the time a team can safely remain outside heated zones. The wider geography is revealed gradually through scouting and expeditions.",
+      "history": "A sudden and unprecedented climate catastrophe began driving temperatures downward beyond known historical limits. Snow and ice overwhelmed cities and transport networks, populations collapsed, and survivors converged around industrial heating installations. The cause and full history of the catastrophe remain central mysteries. Records recovered from abandoned facilities gradually challenge what the surviving communities believe about the world's past.",
+      "powerHierarchy": [
+        {
+          "level": 1,
+          "title": "Settlement leadership",
+          "description": "Chiefs and councils control local policy, labour, resource allocation, security and the priorities that determine whether a community survives."
+        },
+        {
+          "level": 2,
+          "title": "Department heads and commanders",
+          "description": "Engineers, medical officers, quartermasters, researchers, hunters and military commanders control essential systems and advise settlement leadership."
+        },
+        {
+          "level": 3,
+          "title": "Specialists and trained workers",
+          "description": "Skilled technicians, builders, scouts, medics, hunters and soldiers keep infrastructure and essential services operating."
+        },
+        {
+          "level": 4,
+          "title": "General population",
+          "description": "Families, workers, apprentices and other residents whose health, morale and labour sustain the settlement."
+        },
+        {
+          "level": 5,
+          "title": "Inter-settlement coalitions",
+          "description": "Trade networks, alliances and regional coalitions can exert influence beyond any single settlement, especially when resources or security are shared."
+        }
+      ],
+      "locations": [
+        {
+          "id": "eryndor-first-settlement",
+          "name": "Elena's First Settlement",
+          "description": "A small, vulnerable community built around a central industrial furnace. It begins with limited population, incomplete infrastructure and urgent shortages of fuel, food, shelter and tools."
+        },
+        {
+          "id": "eryndor-central-furnace",
+          "name": "The Central Furnace",
+          "description": "The heart of the settlement. It generates heat, maintains habitable zones and supports essential infrastructure. Upgrades require engineering materials, fuel, labour, research and construction time."
+        },
+        {
+          "id": "eryndor-frozen-cities",
+          "name": "The Buried Cities",
+          "description": "Ruined urban centres swallowed by snow and ice. They may contain machinery, supplies, historical records and evidence about the catastrophe, but expeditions face severe environmental and structural hazards."
+        },
+        {
+          "id": "eryndor-research-sites",
+          "name": "Abandoned Research Facilities",
+          "description": "Isolated scientific installations holding fragments of pre-collapse research. Their records are incomplete, and some discoveries raise questions about the origins and progression of the frozen catastrophe."
+        },
+        {
+          "id": "eryndor-frontier",
+          "name": "The Frozen Frontier",
+          "description": "The dangerous territory between settlements, containing resource deposits, wildlife, abandoned routes and locations not yet mapped by surviving communities."
+        }
+      ],
+      "organizations": [
+        {
+          "id": "eryndor-first-settlement-council",
+          "name": "First Settlement Council",
+          "description": "The administrative structure led by Elena and supported by department heads and civilian representation."
+        },
+        {
+          "id": "eryndor-northern-settlement",
+          "name": "Northern Settlement",
+          "description": "A resource-conscious and militarily ambitious settlement led by Victor Rane."
+        },
+        {
+          "id": "eryndor-white-valley",
+          "name": "White Valley",
+          "description": "A diplomatically minded settlement led by Catherine Welles, known for negotiation and trade."
+        },
+        {
+          "id": "eryndor-iron-ridge",
+          "name": "Iron Ridge",
+          "description": "A heavily disciplined settlement led by Nikolai Draven, prioritising security and territorial control."
+        },
+        {
+          "id": "eryndor-frontier-coalition",
+          "name": "Frontier Coalition",
+          "description": "A pragmatic alliance of frontier communities coordinated by Arthur Greaves."
+        },
+        {
+          "id": "eryndor-research-settlement",
+          "name": "Research Settlement",
+          "description": "A science-focused community led by Selene Marwick, dedicated to recovering and evaluating knowledge from the old world."
+        }
+      ],
+      "resources": [
+        {
+          "name": "Wood",
+          "description": "Used for basic construction, repairs, fuel processing and everyday settlement infrastructure."
+        },
+        {
+          "name": "Coal",
+          "description": "Primary furnace fuel and an essential input for industrial operations."
+        },
+        {
+          "name": "Iron",
+          "description": "Used for tools, machinery, structural components and military equipment."
+        },
+        {
+          "name": "Food and meat",
+          "description": "Essential for population survival, ration planning, preservation and morale."
+        },
+        {
+          "name": "Construction materials",
+          "description": "Specialised components required for advanced buildings, upgrades and infrastructure."
+        },
+        {
+          "name": "Medical supplies",
+          "description": "Required for treatment, disease prevention and recovery."
+        },
+        {
+          "name": "Research materials",
+          "description": "Recovered or produced materials used to develop technology and improve settlement systems."
+        }
+      ],
+      "buildings": [
+        {
+          "name": "Furnace",
+          "description": "Central heating and survival infrastructure."
+        },
+        {
+          "name": "Hunter's Hut",
+          "description": "Food gathering, hunting operations and field preparation."
+        },
+        {
+          "name": "Sawmill",
+          "description": "Wood production and timber processing."
+        },
+        {
+          "name": "Coal Mine",
+          "description": "Fuel extraction and processing."
+        },
+        {
+          "name": "Infirmary",
+          "description": "Medical treatment, triage and recovery."
+        },
+        {
+          "name": "Research Center",
+          "description": "Scientific investigation and technological development."
+        },
+        {
+          "name": "Shelters and residences",
+          "description": "Protected living spaces whose capacity, warmth and condition affect residents."
+        },
+        {
+          "name": "Workshop and warehouse",
+          "description": "Equipment production, repairs, storage and inventory management."
+        },
+        {
+          "name": "Barracks and training grounds",
+          "description": "Troop organisation, recruitment, equipment and training."
+        },
+        {
+          "name": "Expedition facilities",
+          "description": "Preparation, dispatch and coordination of scouting and exploration teams."
+        }
+      ],
+      "militarySystem": [
+        {
+          "name": "Infantry",
+          "description": "Frontline defence, protection of key positions and holding territory."
+        },
+        {
+          "name": "Marksmen",
+          "description": "Ranged support, precision attacks and observation."
+        },
+        {
+          "name": "Lancers",
+          "description": "Mobile assault, rapid manoeuvres and offensive operations."
+        }
+      ],
+      "survivalRules": [
+        "The central furnace must remain operational; heat coverage and fuel consumption are tracked.",
+        "Resources have quantities, production rates, storage limits, consumption rates and transport costs.",
+        "Buildings require prerequisites, materials, labour and time; upgrades are never instantaneous.",
+        "Population health, food, shelter, sanitation, morale and work capacity have consequences.",
+        "Expeditions account for weather, travel time, supplies, equipment, injuries and safe return routes.",
+        "Military outcomes depend on troop composition, commanders, training, equipment, terrain, weather, intelligence and logistics.",
+        "Alliances and trade require negotiation, enforceable terms, supply capacity and mutual incentives.",
+        "The system can display information and recommendations but cannot create resources or bypass established constraints."
+      ],
+      "narrativeRules": [
+        "The frozen catastrophe and its cause are revealed gradually through evidence, not exposition dumps.",
+        "The setting is harsh, but ordinary settlement life, cooperation and character-based comedy remain important.",
+        "No romance. Character relationships are platonic, familial, professional, rivalrous or based on friendship and duty.",
+        "The restart mechanic must remain consistent across every timeline.",
+        "The hidden Future Elena mystery must not be exposed prematurely."
+      ]
     }
   ],
   "updatedAt": "2026-11-30",
