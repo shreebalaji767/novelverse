@@ -1682,6 +1682,539 @@
       ],
       "relationships": [],
       "appearances": []
+    },
+    {
+      "novelId": "the-frozen-worlds-last-survivor",
+      "appearance": "Not yet specified.",
+      "history": "To be developed through the main story.",
+      "id": "frozen-elena-voss",
+      "name": "Elena Voss",
+      "role": "Protagonist · Settlement Chief · Age 24",
+      "summary": "An intelligent, practical and stubborn survivor who values warmth, reliable supplies, proper meals and a stable life. Elena is not naturally eager for power, but accepts responsibility when people depend on her. Her infinite death-and-restart ability lets her retain the lessons of every failed timeline.",
+      "personality": "Observant, dry-witted, adaptable and decisive under pressure. Her greatest frustration is that solving one emergency seems to create three more.",
+      "abilities": [
+        {
+          "name": "Infinite death-and-restart",
+          "description": "After every genuine death, Elena returns to the first day with her memories and learned skills intact. Her body and the settlement reset."
+        },
+        {
+          "name": "Accumulated experience",
+          "description": "She carries practical knowledge, planning experience and hard-earned lessons across timelines."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "First settlement",
+          "description": "The community she is responsible for leading and rebuilding."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "the-frozen-worlds-last-survivor",
+      "appearance": "Not yet specified.",
+      "history": "To be developed through the main story.",
+      "id": "frozen-mara-veyne",
+      "name": "Mara Veyne",
+      "role": "Deputy Chief · Age 31",
+      "summary": "Disciplined, blunt and exceptionally organised, Mara manages administration, work assignments and settlement operations. She expects plans to be realistic and reports to be accurate.",
+      "personality": "Direct, methodical, dependable and protective of the settlement's operational stability.",
+      "abilities": [
+        {
+          "name": "Administration",
+          "description": "Coordinates departments, schedules, labour assignments and settlement records."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "First settlement",
+          "description": "Deputy Chief and senior administrator."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "the-frozen-worlds-last-survivor",
+      "appearance": "Not yet specified.",
+      "history": "To be developed through the main story.",
+      "id": "frozen-dorian-hale",
+      "name": "Dorian Hale",
+      "role": "Chief Engineer · Age 46",
+      "summary": "A stubborn and inventive engineer responsible for the central furnace, machinery, heating infrastructure and major construction projects. He refuses to approve an upgrade without checking its engineering requirements.",
+      "personality": "Inventive, exacting, persistent and impatient with unsafe shortcuts.",
+      "abilities": [
+        {
+          "name": "Engineering",
+          "description": "Designs, maintains and improves furnaces, machinery and heating networks."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "First settlement",
+          "description": "Leads engineering and infrastructure."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "the-frozen-worlds-last-survivor",
+      "appearance": "Not yet specified.",
+      "history": "To be developed through the main story.",
+      "id": "frozen-iris-bell",
+      "name": "Dr. Iris Bell",
+      "role": "Chief Medical Officer · Age 29",
+      "summary": "Calm and compassionate, Iris oversees healthcare, sanitation, medicine, disease prevention and emergency treatment. She insists that survival includes preventing avoidable illness.",
+      "personality": "Patient, observant, compassionate and firm about medical priorities.",
+      "abilities": [
+        {
+          "name": "Medicine",
+          "description": "Organises clinical care, triage, sanitation and public-health measures."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "First settlement",
+          "description": "Leads the medical department."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "the-frozen-worlds-last-survivor",
+      "appearance": "Not yet specified.",
+      "history": "To be developed through the main story.",
+      "id": "frozen-rhea-thorn",
+      "name": "Rhea Thorn",
+      "role": "Chief Hunter · Age 27",
+      "summary": "An independent and competitive wilderness specialist who oversees hunting, tracking, fieldcraft and dangerous expeditions. She understands the risks of leaving the settlement's heated perimeter.",
+      "personality": "Self-reliant, alert, competitive and candid.",
+      "abilities": [
+        {
+          "name": "Wilderness tracking",
+          "description": "Tracks wildlife, identifies hazards and leads hunting parties."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "First settlement",
+          "description": "Leads hunting and field operations."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "the-frozen-worlds-last-survivor",
+      "appearance": "Not yet specified.",
+      "history": "To be developed through the main story.",
+      "id": "frozen-felix-arden",
+      "name": "Felix Arden",
+      "role": "Quartermaster · Age 25",
+      "summary": "Clever, talkative and obsessed with accurate accounting, Felix controls inventories, food distribution, fuel storage and supplies. He is quick to notice when a resource forecast does not add up.",
+      "personality": "Sociable, sharp, meticulous and surprisingly stubborn about records.",
+      "abilities": [
+        {
+          "name": "Logistics and accounting",
+          "description": "Maintains stock records, forecasts consumption and coordinates distribution."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "First settlement",
+          "description": "Quartermaster and supply manager."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "the-frozen-worlds-last-survivor",
+      "appearance": "Not yet specified.",
+      "history": "To be developed through the main story.",
+      "id": "frozen-nika-frost",
+      "name": "Nika Frost",
+      "role": "Chief Scout · Age 21",
+      "summary": "Energetic and adventurous, Nika handles exploration, navigation, reconnaissance and wilderness intelligence. She is eager to discover what lies beyond the known routes.",
+      "personality": "Curious, energetic, brave and occasionally impulsive.",
+      "abilities": [
+        {
+          "name": "Reconnaissance",
+          "description": "Maps routes, surveys terrain and gathers intelligence beyond settlement boundaries."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "First settlement",
+          "description": "Leads scouting and exploration."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "the-frozen-worlds-last-survivor",
+      "appearance": "Not yet specified.",
+      "history": "To be developed through the main story.",
+      "id": "frozen-garrick-stone",
+      "name": "Garrick Stone",
+      "role": "Infantry Commander · Age 38",
+      "summary": "A defensive warfare specialist who trains frontline troops, organises fortifications and plans how to protect civilians when the settlement comes under threat.",
+      "personality": "Steady, disciplined, cautious and protective of his troops.",
+      "abilities": [
+        {
+          "name": "Defensive command",
+          "description": "Specialises in infantry formations, fortifications and holding ground."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "First settlement",
+          "description": "Senior military commander."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "the-frozen-worlds-last-survivor",
+      "appearance": "Not yet specified.",
+      "history": "To be developed through the main story.",
+      "id": "frozen-sylvie-cross",
+      "name": "Sylvie Cross",
+      "role": "Marksman Commander · Age 28",
+      "summary": "A precise and patient marksman commander who trains ranged units and plans controlled engagements in difficult terrain and weather.",
+      "personality": "Quiet, analytical, focused and highly competitive with herself.",
+      "abilities": [
+        {
+          "name": "Precision tactics",
+          "description": "Specialises in ranged attacks, observation and target prioritisation."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "First settlement",
+          "description": "Commands marksman units."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "the-frozen-worlds-last-survivor",
+      "appearance": "Not yet specified.",
+      "history": "To be developed through the main story.",
+      "id": "frozen-bram-keller",
+      "name": "Bram Keller",
+      "role": "Lancer Commander · Age 34",
+      "summary": "A mobile-assault specialist who values speed, initiative and decisive manoeuvres. He develops tactics for striking exposed threats without losing the supply line.",
+      "personality": "Bold, energetic, pragmatic and impatient with indecision.",
+      "abilities": [
+        {
+          "name": "Mobile assault",
+          "description": "Specialises in rapid manoeuvres, flanking and mobile formations."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "First settlement",
+          "description": "Commands lancer units."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "the-frozen-worlds-last-survivor",
+      "appearance": "Not yet specified.",
+      "history": "To be developed through the main story.",
+      "id": "frozen-tessa-ward",
+      "name": "Tessa Ward",
+      "role": "Training Officer · Age 26",
+      "summary": "Responsible for troop development, training schedules and basic readiness. Tessa believes discipline is built through consistent practice rather than speeches.",
+      "personality": "Organised, demanding, fair and encouraging.",
+      "abilities": [
+        {
+          "name": "Training and doctrine",
+          "description": "Builds training programmes and evaluates unit readiness."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "First settlement",
+          "description": "Military training officer."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "the-frozen-worlds-last-survivor",
+      "appearance": "Not yet specified.",
+      "history": "To be developed through the main story.",
+      "id": "frozen-leon-mercer",
+      "name": "Leon Mercer",
+      "role": "Expedition Commander · Age 32",
+      "summary": "A tactical operations specialist who plans long-range expeditions, manages field teams and weighs mission objectives against weather, equipment and return routes.",
+      "personality": "Measured, resourceful, observant and risk-aware.",
+      "abilities": [
+        {
+          "name": "Expedition planning",
+          "description": "Coordinates field operations, route security and mission logistics."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "First settlement",
+          "description": "Leads major expeditions."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "the-frozen-worlds-last-survivor",
+      "appearance": "Not yet specified.",
+      "history": "To be developed through the main story.",
+      "id": "frozen-pippa-reed",
+      "name": "Pippa Reed",
+      "role": "Furnace Assistant · Age 19",
+      "summary": "A hardworking young technician who assists with furnace monitoring, fuel handling and routine maintenance. She is learning the engineering trade under close supervision.",
+      "personality": "Eager, conscientious, nervous around major failures but quick to learn.",
+      "abilities": [
+        {
+          "name": "Furnace operations",
+          "description": "Assists with monitoring, inspection and routine furnace maintenance."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "First settlement",
+          "description": "Engineering apprentice."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "the-frozen-worlds-last-survivor",
+      "appearance": "Not yet specified.",
+      "history": "To be developed through the main story.",
+      "id": "frozen-otto-grimsby",
+      "name": "Otto Grimsby",
+      "role": "Master Carpenter · Age 55",
+      "summary": "An experienced carpenter who oversees shelter construction, repairs, timber use and practical building methods. He knows how to make limited materials last.",
+      "personality": "Gruff, patient, resourceful and quietly generous.",
+      "abilities": [
+        {
+          "name": "Carpentry",
+          "description": "Builds and repairs shelters, furniture, storage and structural components."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "First settlement",
+          "description": "Senior construction specialist."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "the-frozen-worlds-last-survivor",
+      "appearance": "Not yet specified.",
+      "history": "To be developed through the main story.",
+      "id": "frozen-vivian-locke",
+      "name": "Vivian Locke",
+      "role": "Research Director · Age 36",
+      "summary": "An intellectual and careful researcher who directs scientific investigation, technology development and the evaluation of discoveries from the frozen wilderness.",
+      "personality": "Analytical, curious, exacting and cautious about unsupported conclusions.",
+      "abilities": [
+        {
+          "name": "Scientific research",
+          "description": "Organises experiments, research priorities and technology assessment."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "First settlement",
+          "description": "Leads research and development."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "the-frozen-worlds-last-survivor",
+      "appearance": "Not yet specified.",
+      "history": "To be developed through the main story.",
+      "id": "frozen-samuel-pike",
+      "name": "Samuel Pike",
+      "role": "Head Cook · Age 43",
+      "summary": "Responsible for the communal kitchens, food preparation, ration planning and preservation. He understands that morale can collapse as quickly as a poorly managed pantry.",
+      "personality": "Practical, warm, outspoken and protective of kitchen standards.",
+      "abilities": [
+        {
+          "name": "Food management",
+          "description": "Plans meals, preserves food and reduces waste."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "First settlement",
+          "description": "Leads food services."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "the-frozen-worlds-last-survivor",
+      "appearance": "Not yet specified.",
+      "history": "To be developed through the main story.",
+      "id": "frozen-edith-rowan",
+      "name": "Edith Rowan",
+      "role": "Senior Civilian Representative · Age 62",
+      "summary": "An experienced community representative who voices civilian concerns, helps mediate disputes and reminds the leadership that every policy affects real households.",
+      "personality": "Wise, perceptive, diplomatic and not easily intimidated.",
+      "abilities": [
+        {
+          "name": "Community mediation",
+          "description": "Represents civilian needs and helps resolve settlement disputes."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "First settlement",
+          "description": "Senior civilian representative."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "the-frozen-worlds-last-survivor",
+      "appearance": "Not yet specified.",
+      "history": "To be developed through the main story.",
+      "id": "frozen-victor-rane",
+      "name": "Victor Rane",
+      "role": "Northern Settlement Chief",
+      "summary": "An ambitious leader who believes long-term survival requires military strength, strategic control of resources and expansion into defensible territory.",
+      "personality": "Driven, calculating, competitive and politically alert.",
+      "affiliations": [
+        {
+          "name": "Northern Settlement",
+          "description": "Settlement chief."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "the-frozen-worlds-last-survivor",
+      "appearance": "Not yet specified.",
+      "history": "To be developed through the main story.",
+      "id": "frozen-catherine-welles",
+      "name": "Catherine Welles",
+      "role": "White Valley Settlement Chief",
+      "summary": "A diplomatic leader who prioritises negotiation, trade agreements and shared survival arrangements, while remaining firm about her community's independence.",
+      "personality": "Measured, persuasive, patient and strategically minded.",
+      "affiliations": [
+        {
+          "name": "White Valley",
+          "description": "Settlement chief."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "the-frozen-worlds-last-survivor",
+      "appearance": "Not yet specified.",
+      "history": "To be developed through the main story.",
+      "id": "frozen-nikolai-draven",
+      "name": "Nikolai Draven",
+      "role": "Iron Ridge Settlement Chief",
+      "summary": "A militaristic leader who places security, discipline and territorial control above most other priorities. His decisions make him a formidable negotiating partner and rival.",
+      "personality": "Authoritative, severe, disciplined and uncompromising.",
+      "affiliations": [
+        {
+          "name": "Iron Ridge",
+          "description": "Settlement chief."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "the-frozen-worlds-last-survivor",
+      "appearance": "Not yet specified.",
+      "history": "To be developed through the main story.",
+      "id": "frozen-arthur-greaves",
+      "name": "Arthur Greaves",
+      "role": "Frontier Coalition Leader",
+      "summary": "A pragmatic coalition leader who balances the competing needs of several frontier communities and understands the value of reliable supply routes.",
+      "personality": "Practical, patient, politically experienced and difficult to surprise.",
+      "affiliations": [
+        {
+          "name": "Frontier Coalition",
+          "description": "Coalition leader."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "the-frozen-worlds-last-survivor",
+      "appearance": "Not yet specified.",
+      "history": "To be developed through the main story.",
+      "id": "frozen-selene-marwick",
+      "name": "Selene Marwick",
+      "role": "Research Settlement Director",
+      "summary": "An intellectual leader whose settlement prioritises scientific investigation and the recovery of knowledge from abandoned facilities. She is willing to cooperate when evidence and mutual benefit support it.",
+      "personality": "Curious, strategic, precise and guarded.",
+      "affiliations": [
+        {
+          "name": "Research Settlement",
+          "description": "Research settlement director."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "the-frozen-worlds-last-survivor",
+      "appearance": "Not yet specified.",
+      "history": "Secretly Elena Voss from the distant future. She created the mysterious system to help her younger self change the original timeline and reach a better ending. This truth is reserved for the later mystery arcs.",
+      "id": "frozen-future-elena",
+      "name": "Future Elena",
+      "role": "Hidden character · Spoiler-sensitive identity",
+      "summary": "A concealed figure connected to the system and the possibility of changing the original timeline. Her identity and intentions must not be revealed during the early story.",
+      "personality": "Unknown to the reader during the early arcs.",
+      "abilities": [
+        {
+          "name": "Time-related phenomena",
+          "description": "Possesses extraordinary control over time-related phenomena; the scope and limitations are revealed only when the story reaches the appropriate point."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Unknown",
+          "description": "Her true affiliations are concealed."
+        }
+      ],
+      "relationships": [
+        {
+          "characterId": "frozen-elena-voss",
+          "type": "Future self",
+          "description": "This connection is a major hidden truth and must remain spoiler-protected."
+        }
+      ],
+      "spoiler": true,
+      "appearances": []
     }
   ],
   "updatedAt": "2026-11-30",
