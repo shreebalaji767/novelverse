@@ -67,25 +67,12 @@
   }
 }
 
-/* Cross-document transitions require a top-level opt-in. Unsupported browsers ignore this rule. */
-@view-transition {
-  navigation: auto;
-}
 
-/* Keep the visual effect subtle and respect reduced-motion preferences. */
+/* Reliable page fade for normal same-origin navigation. */
 @media (prefers-reduced-motion: no-preference) {
-  ::view-transition-group(root) {
-    animation-duration: .38s;
-    animation-timing-function: cubic-bezier(.2,.7,.2,1);
-  }
-  ::view-transition-old(root) {
-    animation: nv-page-out .18s ease-in both;
-  }
-  ::view-transition-new(root) {
-    animation: nv-page-in .38s cubic-bezier(.2,.7,.2,1) both;
-  }
-  @keyframes nv-page-out {
-    from { opacity: 1; }
-    to { opacity: 0; }
+  html.nv-leaving body {
+    opacity: 0;
+    transform: translateY(-4px);
+    transition: opacity .15s ease, transform .15s ease;
   }
 }
