@@ -5187,6 +5187,19 @@
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter",
       "volumeOrder": 1
+    },
+    {
+      "id": "frozen-world-v1-ch06",
+      "number": "06",
+      "order": 6,
+      "title": "Three More Survivors and One Less Problem",
+      "subtitle": "The First Winter",
+      "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-06.md",
+      "publishedAt": "2026-12-08",
+      "novelId": "the-frozen-worlds-last-survivor",
+      "volumeId": "volume-01",
+      "volumeTitle": "Arc 1 — The First Winter",
+      "volumeOrder": 1
     }
   ],
   "updatedAt": "2026-12-04"
