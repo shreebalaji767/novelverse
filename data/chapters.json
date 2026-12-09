@@ -4366,6 +4366,19 @@
       "volumeOrder": 1
     },
     {
+      "id": "frozen-world-v1-ch14",
+      "number": "14",
+      "order": 14,
+      "title": "The Water Is Frozen, and So Is Everyone's Patience",
+      "subtitle": "The First Winter",
+      "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-14.md",
+      "publishedAt": "2026-12-09",
+      "novelId": "the-frozen-worlds-last-survivor",
+      "volumeId": "volume-01",
+      "volumeTitle": "Arc 1 — The First Winter",
+      "volumeOrder": 1
+    },
+    {
       "id": "villainess-lazy-ch01",
       "number": "01",
       "order": 1,
