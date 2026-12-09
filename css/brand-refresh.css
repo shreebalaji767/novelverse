@@ -15,3 +15,84 @@
 @media (prefers-reduced-motion: reduce) {
   .hero-book-video { display: none; }
 }
+
+
+/* Cinematic presentation for the committed book-opening animation. */
+.hero-art {
+  overflow: hidden;
+  perspective: 1100px;
+  background:
+    radial-gradient(ellipse at 50% 48%, rgba(199,164,94,.10), transparent 58%),
+    radial-gradient(ellipse at 50% 100%, rgba(0,0,0,.35), transparent 62%);
+}
+.hero-art::before,
+.hero-art::after {
+  content: "";
+  position: absolute;
+  pointer-events: none;
+}
+.hero-art::before {
+  z-index: 1;
+  inset: 9% 7%;
+  border-radius: 50%;
+  background:
+    radial-gradient(circle at 18% 25%, rgba(229,202,139,.78) 0 1px, transparent 2px),
+    radial-gradient(circle at 82% 22%, rgba(229,202,139,.55) 0 1px, transparent 2px),
+    radial-gradient(circle at 15% 76%, rgba(229,202,139,.48) 0 1px, transparent 2px),
+    radial-gradient(circle at 88% 72%, rgba(229,202,139,.65) 0 1px, transparent 2px),
+    radial-gradient(ellipse at center, rgba(199,164,94,.16), transparent 67%);
+  filter: drop-shadow(0 0 12px rgba(199,164,94,.28));
+  animation: nv-page-dust 8s ease-in-out infinite alternate;
+}
+.hero-art::after {
+  z-index: 3;
+  top: 50%;
+  left: 50%;
+  width: min(100%, 500px);
+  aspect-ratio: 16 / 9;
+  transform: translate(-50%, -50%);
+  border-radius: 12px;
+  background: linear-gradient(112deg, transparent 24%, rgba(255,244,211,.14) 46%, transparent 61%);
+  background-size: 230% 100%;
+  mix-blend-mode: screen;
+  animation: nv-book-sheen 7s ease-in-out 1.2s infinite;
+}
+.hero-art .art-orbit { z-index: 0; }
+.hero-art .art-sun { z-index: 0; box-shadow: 0 0 70px rgba(199,164,94,.20); }
+.hero-art .art-book { z-index: 1; }
+.hero-book-video {
+  inset: auto;
+  top: 50%;
+  left: 50%;
+  width: min(100%, 500px);
+  height: auto;
+  aspect-ratio: 16 / 9;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+  border: 1px solid rgba(229,202,139,.48);
+  border-radius: 12px;
+  background: #11120f;
+  box-shadow:
+    0 26px 65px rgba(0,0,0,.52),
+    0 0 0 7px rgba(199,164,94,.045),
+    0 0 42px rgba(199,164,94,.20);
+  filter: saturate(1.12) contrast(1.06);
+}
+.hero-art .art-caption { z-index: 4; }
+@keyframes nv-page-dust {
+  from { transform: scale(.94) rotate(-4deg); opacity: .55; }
+  to { transform: scale(1.04) rotate(4deg); opacity: 1; }
+}
+@keyframes nv-book-sheen {
+  0%, 18% { background-position: 130% 0; opacity: 0; }
+  35% { opacity: .85; }
+  58%, 100% { background-position: -130% 0; opacity: 0; }
+}
+@media (max-width: 640px) {
+  .hero-art { height: 260px; }
+  .hero-book-video, .hero-art::after { width: min(100%, 420px); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-art::before, .hero-art::after { animation: none; }
+  .hero-book-video { display: none; }
+}
