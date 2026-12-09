@@ -5590,6 +5590,19 @@
       "path": "./chapters/villainess-lazy-to-destroy-world/chapter-103.md",
       "publishedAt": "2026-11-27",
       "novelId": "villainess-lazy-to-destroy-world"
+    },
+    {
+      "id": "frozen-world-v1-ch37",
+      "number": "37",
+      "order": 37,
+      "title": "The Empty Warehouse, the Uncooperative Deer, and a Proposal from Greyhaven",
+      "subtitle": "The First Winter",
+      "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-37.md",
+      "publishedAt": "2026-12-09",
+      "novelId": "the-frozen-worlds-last-survivor",
+      "volumeId": "volume-01",
+      "volumeTitle": "Arc 1 — The First Winter",
+      "volumeOrder": 1
     }
   ],
   "updatedAt": "2026-12-09"
