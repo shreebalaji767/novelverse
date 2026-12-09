@@ -5460,6 +5460,19 @@
       "path": "./chapters/villainess-lazy-to-destroy-world/chapter-103.md",
       "publishedAt": "2026-11-27",
       "novelId": "villainess-lazy-to-destroy-world"
+    },
+    {
+      "id": "frozen-world-v1-ch27",
+      "number": "27",
+      "order": 27,
+      "title": "The Metal Fragment, the Missing Arrowheads, and a Very Expensive Mistake",
+      "subtitle": "The First Winter",
+      "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-27.md",
+      "publishedAt": "2026-12-09",
+      "novelId": "the-frozen-worlds-last-survivor",
+      "volumeId": "volume-01",
+      "volumeTitle": "Arc 1 — The First Winter",
+      "volumeOrder": 1
     }
   ],
   "updatedAt": "2026-12-09"
