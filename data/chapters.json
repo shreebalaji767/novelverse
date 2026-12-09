@@ -4496,6 +4496,19 @@
       "volumeOrder": 1
     },
     {
+      "id": "frozen-world-v1-ch24",
+      "number": "24",
+      "order": 24,
+      "title": "The Cold Front, the Empty Pantry, and an Extremely Unpopular Decision",
+      "subtitle": "The First Winter",
+      "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-24.md",
+      "publishedAt": "2026-12-09",
+      "novelId": "the-frozen-worlds-last-survivor",
+      "volumeId": "volume-01",
+      "volumeTitle": "Arc 1 — The First Winter",
+      "volumeOrder": 1
+    },
+    {
       "id": "villainess-lazy-ch01",
       "number": "01",
       "order": 1,
