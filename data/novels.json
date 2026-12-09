@@ -5373,7 +5373,7 @@
       ],
       "synopsis": "The world ended beneath an endless winter. Temperatures fell beyond anything humanity had ever known, snow buried cities, transportation networks collapsed, and the remaining survivors gathered around enormous industrial furnaces—the last reliable sources of warmth in a dying world. Elena Voss, a practical twenty-four-year-old with no ambition to become humanity's savior, finds herself responsible for a small settlement struggling through its first winter. The furnace needs fuel, the population needs food, workers need shelter, buildings need repairs, and every department insists its request is the most urgent. Then Elena discovers that whenever she dies, she returns to the very beginning. She remembers every mistake, discovery, victory and failure, while the world and its people remember nothing. A mysterious survival-management system appears, offering information about construction, resources, research, population, commanders and exploration. Its records are sometimes incomplete, and a few notifications contain information that should not exist. As Elena rebuilds her settlement across repeated lifetimes, she encounters rival communities, powerful commanders, dangerous wildlife, abandoned cities, ancient research facilities and the politics of a civilization struggling to survive. What begins as a desperate effort to keep one furnace burning gradually becomes a mission to rebuild humanity. The frozen world has a history, however, and the mystery behind Elena's deaths and the system may be connected to an ending that has not happened yet. She only wanted to survive another day. Unfortunately, humanity has made that her full-time responsibility—and the settlement's monthly resource expenditure may be her most persistent enemy.",
       "plannedChapterCount": 200,
-      "chapterCount": 30,
+      "chapterCount": 31,
       "storyArcs": [
         {
           "number": 1,
@@ -5725,6 +5725,15 @@
               "title": "The Hunting Expedition, the Empty Pantry, and a Very Long Walk",
               "subtitle": "The First Winter",
               "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-30.md",
+              "publishedAt": "2026-12-09"
+            },
+            {
+              "id": "frozen-world-v1-ch31",
+              "number": "31",
+              "order": 31,
+              "title": "The Carrying Frame, the Missing Timber, and an Unexpected Proposal",
+              "subtitle": "The First Winter",
+              "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-31.md",
               "publishedAt": "2026-12-09"
             }
           ]
