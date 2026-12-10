@@ -4769,6 +4769,19 @@
       "volumeOrder": 1
     },
     {
+      "id": "frozen-world-v1-ch45",
+      "number": "45",
+      "order": 45,
+      "title": "The Pipe That Finally Worked, the Meat That Might Survive, and the Man Who Knew the Roads",
+      "subtitle": "The First Winter",
+      "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-45.md",
+      "publishedAt": "2026-12-10",
+      "novelId": "the-frozen-worlds-last-survivor",
+      "volumeId": "volume-01",
+      "volumeTitle": "Arc 1 — The First Winter",
+      "volumeOrder": 1
+    },
+    {
       "id": "villainess-lazy-ch01",
       "number": "01",
       "order": 1,
@@ -5696,5 +5709,5 @@
       "novelId": "villainess-lazy-to-destroy-world"
     }
   ],
-  "updatedAt": "2026-12-09"
+  "updatedAt": "2026-12-10"
 }
