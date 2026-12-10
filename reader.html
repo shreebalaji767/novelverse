@@ -8,7 +8,14 @@
   <link rel="stylesheet" href="./css/brand-refresh.css">
 </head><body class="reader-page">
 <a class="skip-link" href="#reader-main">Skip to chapter</a>
-<header class="site-header reader-header"><a class="brand" href="./"><img class="brand-logo" src="./assets/logo/novelverse-mark.svg" alt="" width="38" height="38"><span class="brand-name">NOVEL<span>VERSE</span></span></a><nav class="primary-nav reader-nav" aria-label="Reader navigation"><a href="./novels.html">Novels</a><a href="./characters.html">Characters</a><a href="./worlds.html">Worlds</a><a href="./my-library.html">My Library</a><a href="./calendar.html">Release calendar</a></nav><a class="header-cta" href="./novels.html">Explore novels ↗</a></header>
+<header class="site-header">
+<a class="brand" href="./"><img class="brand-logo" src="./assets/logo/novelverse-mark.svg" alt="" width="38" height="38"><span class="brand-name">NOVEL<span>VERSE</span></span></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu</button>
+<nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+<a href="./">Home</a><a href="./novels.html">Novels</a><a class="active" href="./reader.html" aria-current="page">Reader</a><a href="./characters.html">Characters</a><a href="./worlds.html">Worlds</a><a href="./my-library.html">My Library</a><a href="./calendar.html">Release calendar</a><a href="./about.html">About</a>
+</nav>
+<a class="header-cta" href="./novels.html">Start reading ↗</a>
+</header>
 <main id="reader-main" class="reader-shell">
 <div class="reader-topline"><a id="reader-series-back" class="text-link" href="./novels.html">← Back to Novels</a><span id="reading-status" role="status" aria-live="polite">Reading room</span></div>
 <section id="reader-empty" class="reader-empty"><p class="eyebrow">THE READING ROOM</p><h1>A quieter place<br><em>to get lost.</em></h1><p>Choose a published story from Novels to begin reading. Reading never adds a series to My Library automatically. Your preferences, bookmarks and reading position are kept privately in this browser.</p><a class="button button-primary" href="./novels.html">Explore published novels →</a></section>
@@ -18,6 +25,11 @@
 <div class="reader-progress" role="progressbar" aria-label="Chapter reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="progress-fill"></div></div><article id="chapter-body" class="chapter-body" tabindex="-1"></article>
 <div class="reader-bottom"><button id="previous-chapter" type="button" class="button button-outline" disabled>← Previous</button><span id="chapter-progress-label" aria-live="polite">Not started</span><button id="next-chapter" type="button" class="button button-primary" disabled>Next →</button></div>
 </section></main>
-<footer class="site-footer"><a class="brand" href="./"><img class="brand-logo" src="./assets/logo/novelverse-mark.svg" alt="" width="38" height="38"><span class="brand-name">NOVEL<span>VERSE</span></span></a><p>Your reading settings stay on this device.</p><div class="footer-links"><a href="./novels.html">Novels</a><a href="./my-library.html">My Library</a></div></footer>
+<footer class="site-footer">
+<a class="brand" href="./"><img class="brand-logo" src="./assets/logo/novelverse-mark.svg" alt="" width="38" height="38"><span class="brand-name">NOVEL<span>VERSE</span></span></a>
+<p>Independent stories. Free public reading.</p>
+<div class="footer-links"><a href="./">Home</a><a href="./calendar.html">Calendar</a><a href="./about.html">About</a></div>
+<small>© <span id="year"></span> NovelVerse.</small>
+</footer>
 <script src="./js/core/site.js" defer></script><script src="./js/core/data-loader.js" defer></script><script src="./js/core/reader.js" defer></script>
 </body></html>
