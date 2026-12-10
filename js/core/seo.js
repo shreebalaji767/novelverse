@@ -1,0 +1,11 @@
+(()=>{'use strict';
+const SITE='https://shreebalaji767.github.io/novelverse/';
+function setMeta(key,value,property=false){if(!value)return;const attr=property?'property':'name';let el=document.head.querySelector('meta['+attr+'="'+key+'"]');if(!el){el=document.createElement('meta');el.setAttribute(attr,key);document.head.append(el)}el.content=String(value)}
+function setCanonical(url){let el=document.head.querySelector('link[rel="canonical"]');if(!el){el=document.createElement('link');el.rel='canonical';document.head.append(el)}el.href=url}
+function setSchema(data){let el=document.getElementById('novelverse-structured-data');if(!el){el=document.createElement('script');el.type='application/ld+json';el.id='novelverse-structured-data';document.head.append(el)}el.textContent=JSON.stringify(data).replace(/</g,'\\u003c')}
+function update(data={}){const title=data.title||document.title,description=data.description||document.querySelector('meta[name="description"]')?.content||'Read original light novels for free on NovelVerse.',url=data.url||location.href;document.title=title;setMeta('description',description);setMeta('robots','index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1');setCanonical(url);setMeta('og:type',data.type||'website',true);setMeta('og:site_name','NovelVerse',true);setMeta('og:title',title,true);setMeta('og:description',description,true);setMeta('og:url',url,true);setMeta('twitter:card','summary');setMeta('twitter:title',title);setMeta('twitter:description',description);if(data.schema)setSchema(data.schema)}
+window.NovelVerseSEO={update,setSchema};
+const url=location.href.split('#')[0];const title=document.title;const description=document.querySelector('meta[name="description"]')?.content||'Read original light novels for free on NovelVerse.';
+if(!document.querySelector('link[rel="canonical"]'))setCanonical(location.origin+location.pathname);
+if(!document.getElementById('novelverse-site-schema')){const el=document.createElement('script');el.type='application/ld+json';el.id='novelverse-site-schema';el.textContent=JSON.stringify({'@context':'https://schema.org','@type':'WebSite','name':'NovelVerse','url':SITE,'description':'Discover and read original light novels for free.','publisher':{'@type':'Organization','name':'NovelVerse','url':SITE}});document.head.append(el)}
+})();
