@@ -5879,6 +5879,15 @@
               "subtitle": "The First Winter",
               "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-47.md",
               "publishedAt": "2026-12-10"
+            },
+            {
+              "id": "frozen-world-v1-ch48",
+              "number": "48",
+              "order": 48,
+              "title": "The New Arrival, the Empty Workshop Shelf, and the Trouble with Having Useful Neighbours",
+              "subtitle": "The First Winter",
+              "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-48.md",
+              "publishedAt": "2026-12-10"
             }
           ]
         }
