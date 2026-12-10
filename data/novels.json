@@ -5897,6 +5897,15 @@
               "subtitle": "The First Winter",
               "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-49.md",
               "publishedAt": "2026-12-10"
+            },
+            {
+              "id": "frozen-world-v1-ch50",
+              "number": "50",
+              "order": 50,
+              "title": "The Three Fittings, the Pump That Refused to Behave, and the Question of Who Needed a Room",
+              "subtitle": "The First Winter",
+              "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-50.md",
+              "publishedAt": "2026-12-10"
             }
           ]
         }
