@@ -5870,6 +5870,15 @@
               "subtitle": "The First Winter",
               "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-46.md",
               "publishedAt": "2026-12-10"
+            },
+            {
+              "id": "frozen-world-v1-ch47",
+              "number": "47",
+              "order": 47,
+              "title": "The Ridge That Wasn't on the Map, the Road Marker, and the Trouble with Looking Down",
+              "subtitle": "The First Winter",
+              "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-47.md",
+              "publishedAt": "2026-12-10"
             }
           ]
         }
