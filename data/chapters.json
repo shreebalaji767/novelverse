@@ -5746,6 +5746,18 @@
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter",
       "volumeOrder": 1
+    },
+    {
+      "id": "frozen-world-v1-ch49",
+      "number": "49",
+      "order": 49,
+      "title": "The Missing Retaining Clip, the Shelter That Needed Building, and the Trouble with Fixing Everything",
+      "subtitle": "The First Winter",
+      "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-49.md",
+      "publishedAt": "2026-12-10",
+      "novelId": "the-frozen-worlds-last-survivor",
+      "volumeId": "volume-01",
+      "volumeTitle": "Arc 1 — The First Winter"
     }
   ],
   "updatedAt": "2026-12-10"
