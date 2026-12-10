@@ -1,0 +1,7 @@
+User-agent: *
+Allow: /
+Disallow: /my-library.html
+Disallow: /library.html
+Disallow: /publish.html
+
+Sitemap: https://shreebalaji767.github.io/novelverse/sitemap.xml
