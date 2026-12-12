@@ -6058,6 +6058,18 @@
       "novelId": "the-frozen-worlds-last-survivor",
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter"
+    },
+    {
+      "id": "frozen-world-v1-ch75",
+      "number": "75",
+      "order": 75,
+      "title": "The Fifth Shelf, Greyhaven's Proposed Route, and the Trouble with Having Too Many Records",
+      "subtitle": "The First Winter",
+      "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-75.md",
+      "publishedAt": "2026-12-12",
+      "novelId": "the-frozen-worlds-last-survivor",
+      "volumeId": "volume-01",
+      "volumeTitle": "Arc 1 — The First Winter"
     }
   ],
   "updatedAt": "2026-12-12"
