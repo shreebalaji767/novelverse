@@ -6118,6 +6118,18 @@
       "novelId": "the-frozen-worlds-last-survivor",
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter"
+    },
+    {
+      "id": "frozen-world-v1-ch80",
+      "number": "80",
+      "order": 80,
+      "title": "The Road That Opened Slowly, the Shelter That Wasn't Empty, and the Difference Between Seeing and Knowing",
+      "subtitle": "The First Winter",
+      "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-80.md",
+      "publishedAt": "2026-12-12",
+      "novelId": "the-frozen-worlds-last-survivor",
+      "volumeId": "volume-01",
+      "volumeTitle": "Arc 1 — The First Winter"
     }
   ],
   "updatedAt": "2026-12-12"
