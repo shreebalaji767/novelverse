@@ -5806,6 +5806,18 @@
       "novelId": "the-frozen-worlds-last-survivor",
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter"
+    },
+    {
+      "id": "frozen-world-v1-ch54",
+      "number": "54",
+      "order": 54,
+      "title": "The Bearing That Almost Fit, the Room That Finally Had a Foundation, and the Trouble with Promising Anything",
+      "subtitle": "The First Winter",
+      "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-54.md",
+      "publishedAt": "2026-12-12",
+      "novelId": "the-frozen-worlds-last-survivor",
+      "volumeId": "volume-01",
+      "volumeTitle": "Arc 1 — The First Winter"
     }
   ],
   "updatedAt": "2026-12-10"
