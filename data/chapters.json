@@ -5770,6 +5770,18 @@
       "novelId": "the-frozen-worlds-last-survivor",
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter"
+    },
+    {
+      "id": "frozen-world-v1-ch51",
+      "number": "51",
+      "order": 51,
+      "title": "The Morning the Furnace Lost Its Patience, the List That Grew Longer, and the Problem with Planning Ahead",
+      "subtitle": "The First Winter",
+      "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-51.md",
+      "publishedAt": "2026-12-12",
+      "novelId": "the-frozen-worlds-last-survivor",
+      "volumeId": "volume-01",
+      "volumeTitle": "Arc 1 — The First Winter"
     }
   ],
   "updatedAt": "2026-12-10"
