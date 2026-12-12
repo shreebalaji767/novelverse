@@ -6022,6 +6022,18 @@
       "novelId": "the-frozen-worlds-last-survivor",
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter"
+    },
+    {
+      "id": "frozen-world-v1-ch72",
+      "number": "72",
+      "order": 72,
+      "title": "The Pump's First Movement, the Inspection Form Nobody Wanted, and the Trouble with Declaring Victory Too Early",
+      "subtitle": "The First Winter",
+      "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-72.md",
+      "publishedAt": "2026-12-12",
+      "novelId": "the-frozen-worlds-last-survivor",
+      "volumeId": "volume-01",
+      "volumeTitle": "Arc 1 — The First Winter"
     }
   ],
   "updatedAt": "2026-12-12"
