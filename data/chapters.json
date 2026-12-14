@@ -6286,6 +6286,18 @@
       "novelId": "the-frozen-worlds-last-survivor",
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter"
+    },
+    {
+      "id": "frozen-world-v1-ch94",
+      "number": "94",
+      "order": 94,
+      "title": "The Shelf That Wasn't Available, the Volunteer Who Wanted a Bigger Job, and the Trouble with Measuring Empty Space",
+      "subtitle": "The First Winter",
+      "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-94.md",
+      "publishedAt": "2026-12-14",
+      "novelId": "the-frozen-worlds-last-survivor",
+      "volumeId": "volume-01",
+      "volumeTitle": "Arc 1 — The First Winter"
     }
   ],
   "updatedAt": "2026-12-12"
