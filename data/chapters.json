@@ -6346,6 +6346,18 @@
       "novelId": "the-frozen-worlds-last-survivor",
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter"
+    },
+    {
+      "id": "frozen-world-v1-ch99",
+      "number": "99",
+      "order": 99,
+      "title": "The Second Test, the Visitor with a Metal Pin, and the Trouble with Agreeing Before Measuring",
+      "subtitle": "The First Winter",
+      "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-99.md",
+      "publishedAt": "2026-12-14",
+      "novelId": "the-frozen-worlds-last-survivor",
+      "volumeId": "volume-01",
+      "volumeTitle": "Arc 1 — The First Winter"
     }
   ],
   "updatedAt": "2026-12-12"
