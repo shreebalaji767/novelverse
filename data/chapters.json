@@ -6406,6 +6406,18 @@
       "novelId": "the-frozen-worlds-last-survivor",
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter"
+    },
+    {
+      "id": "frozen-world-v1-ch104",
+      "number": "104",
+      "order": 104,
+      "title": "The Inspection Nobody Requested, the Missing Board That Wasn't Missing, and the Trouble with Improving a Routine",
+      "subtitle": "The First Winter",
+      "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-104.md",
+      "publishedAt": "2026-12-14",
+      "novelId": "the-frozen-worlds-last-survivor",
+      "volumeId": "volume-01",
+      "volumeTitle": "Arc 1 — The First Winter"
     }
   ],
   "updatedAt": "2026-12-12"
