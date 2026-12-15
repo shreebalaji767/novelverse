@@ -6550,6 +6550,18 @@
       "novelId": "the-frozen-worlds-last-survivor",
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter"
+    },
+    {
+      "id": "frozen-world-v1-ch116",
+      "number": "116",
+      "order": 116,
+      "title": "The Inspection That Found Nothing, the Container That Found Something, and the Trouble with Empty Space",
+      "subtitle": "The First Winter",
+      "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-116.md",
+      "publishedAt": "2026-12-15",
+      "novelId": "the-frozen-worlds-last-survivor",
+      "volumeId": "volume-01",
+      "volumeTitle": "Arc 1 — The First Winter"
     }
   ],
   "updatedAt": "2026-12-12"
