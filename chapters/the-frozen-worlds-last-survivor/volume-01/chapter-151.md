@@ -100,7 +100,7 @@ Elena read the list twice.
 
 "How much fuel?"
 
-"Soren Orlan hasn't given me the final amount."
+"Orlan hasn't given me the final amount."
 
 "How much water?"
 
