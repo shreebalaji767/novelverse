@@ -7054,6 +7054,18 @@
       "novelId": "the-frozen-worlds-last-survivor",
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter"
+    },
+    {
+      "id": "frozen-world-v1-ch158",
+      "number": "158",
+      "order": 158,
+      "title": "The Bridge That Passed Its First Test, the Furnace That Wasn't Invited to Fail, and the Problem with Having Too Many Emergencies",
+      "subtitle": "The First Winter",
+      "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-158.md",
+      "publishedAt": "2026-12-16",
+      "novelId": "the-frozen-worlds-last-survivor",
+      "volumeId": "volume-01",
+      "volumeTitle": "Arc 1 — The First Winter"
     }
   ],
   "updatedAt": "2026-12-12"
