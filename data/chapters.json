@@ -9718,6 +9718,18 @@
       "novelId": "the-frozen-worlds-last-survivor",
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter"
+    },
+    {
+      "id": "frozen-world-v1-ch170",
+      "number": "170",
+      "order": 170,
+      "title": "The Workshop Door That Wouldn't Close, the Visitors Who Brought a Map, and the Trouble with Having Too Many Entrances",
+      "subtitle": "The First Winter",
+      "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-170.md",
+      "publishedAt": "2026-12-16",
+      "novelId": "the-frozen-worlds-last-survivor",
+      "volumeId": "volume-01",
+      "volumeTitle": "Arc 1 — The First Winter"
     }
   ],
   "updatedAt": "2026-12-16"
