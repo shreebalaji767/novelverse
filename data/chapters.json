@@ -6850,6 +6850,18 @@
       "novelId": "the-frozen-worlds-last-survivor",
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter"
+    },
+    {
+      "id": "frozen-world-v1-ch141",
+      "number": "141",
+      "order": 141,
+      "title": "The Weather Report That Came from Three Directions, the River That Wasn't Frozen, and the Trouble with an Early Thaw",
+      "subtitle": "The First Winter",
+      "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-141.md",
+      "publishedAt": "2026-12-16",
+      "novelId": "the-frozen-worlds-last-survivor",
+      "volumeId": "volume-01",
+      "volumeTitle": "Arc 1 — The First Winter"
     }
   ],
   "updatedAt": "2026-12-12"
