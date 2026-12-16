@@ -9706,6 +9706,18 @@
       "novelId": "the-frozen-worlds-last-survivor",
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter"
+    },
+    {
+      "id": "frozen-world-v1-ch169",
+      "number": "169",
+      "order": 169,
+      "title": "The Message from Ridgefall, the Animals on the Upper Road, and the Trouble with Sharing a Narrow Path",
+      "subtitle": "The First Winter",
+      "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-169.md",
+      "publishedAt": "2026-12-16",
+      "novelId": "the-frozen-worlds-last-survivor",
+      "volumeId": "volume-01",
+      "volumeTitle": "Arc 1 — The First Winter"
     }
   ],
   "updatedAt": "2026-12-16"
