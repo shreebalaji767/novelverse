@@ -9897,6 +9897,18 @@
       "novelId": "the-frozen-worlds-last-survivor",
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter"
+    },
+    {
+      "id": "frozen-world-v1-ch185",
+      "number": "185",
+      "order": 185,
+      "title": "Four Names, One Injured Mechanic, and the Road That Had Disappeared Behind Them",
+      "subtitle": "The First Winter",
+      "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-185.md",
+      "publishedAt": "2026-12-17",
+      "novelId": "the-frozen-worlds-last-survivor",
+      "volumeId": "volume-01",
+      "volumeTitle": "Arc 1 — The First Winter"
     }
   ],
   "updatedAt": "2026-12-16"
