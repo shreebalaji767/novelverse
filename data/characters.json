@@ -2184,6 +2184,384 @@
       ],
       "relationships": [],
       "appearances": []
+    },
+    {
+      "id": "elena-hart",
+      "novelId": "my-romance-system-only-one-keeping-me-sane",
+      "name": "Elena Hart",
+      "role": "Protagonist · 18 · The system's only user",
+      "summary": "Practical, observant, sarcastic and independent, Elena wants to graduate peacefully without being dragged into romantic disasters. She is the only person who can see and hear the Romance Support System.",
+      "appearance": "Specific physical appearance has not yet been fixed.",
+      "personality": "Practical, observant, sarcastic, independent and occasionally impatient.",
+      "history": "An ordinary student by preference, Elena's academy life changes when the invisible Romance Support System appears. Her habit of speaking aloud to it causes others to wonder whether she is all right.",
+      "abilities": [],
+      "affiliations": [
+        {
+          "name": "Rosewood Royal Academy",
+          "description": "Student, staff or family connection to the academy."
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "adrian-vale",
+      "novelId": "my-romance-system-only-one-keeping-me-sane",
+      "name": "Adrian Vale",
+      "role": "Student council president · 19 · The Cold Prince",
+      "summary": "The reserved heir to a powerful aristocratic family. His formal manner and dramatic silences make even routine student-council business feel like a royal negotiation.",
+      "appearance": "Specific physical appearance has not yet been fixed.",
+      "personality": "Reserved, intelligent, disciplined and formal.",
+      "history": "As student council president, Adrian is accustomed to responsibility and public expectations. His cold-prince presentation often obscures a more ordinary person beneath it.",
+      "abilities": [],
+      "affiliations": [
+        {
+          "name": "Rosewood Royal Academy",
+          "description": "Student, staff or family connection to the academy."
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "lucas-reed",
+      "novelId": "my-romance-system-only-one-keeping-me-sane",
+      "name": "Lucas Reed",
+      "role": "Student · 18 · The Sunshine Boy",
+      "summary": "A friendly, optimistic and sociable student whose helpful nature repeatedly creates misunderstandings that look like romantic scenes.",
+      "appearance": "Specific physical appearance has not yet been fixed.",
+      "personality": "Friendly, optimistic, helpful and sociable.",
+      "history": "One of Elena's first acquaintances at Rosewood Royal Academy, Lucas tends to help people without considering how easily his actions can be misread.",
+      "abilities": [],
+      "affiliations": [
+        {
+          "name": "Rosewood Royal Academy",
+          "description": "Student, staff or family connection to the academy."
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "sophie-miller",
+      "novelId": "my-romance-system-only-one-keeping-me-sane",
+      "name": "Sophie Miller",
+      "role": "Student · 18 · The Energetic Girl",
+      "summary": "Elena's first female friend: enthusiastic, talkative and loyal, with a talent for becoming involved in everyone's business.",
+      "appearance": "Specific physical appearance has not yet been fixed.",
+      "personality": "Talkative, enthusiastic, cheerful and loyal.",
+      "history": "Sophie quickly befriends Elena and becomes a lively presence in her academy routine.",
+      "abilities": [],
+      "affiliations": [
+        {
+          "name": "Rosewood Royal Academy",
+          "description": "Student, staff or family connection to the academy."
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "isabelle-laurent",
+      "novelId": "my-romance-system-only-one-keeping-me-sane",
+      "name": "Isabelle Laurent",
+      "role": "Aristocratic student · 18 · The Tsundere",
+      "summary": "A proud and competitive noblewoman whose sharp remarks often conceal insecurity. She treats expressing affection as an unacceptable surrender.",
+      "appearance": "Specific physical appearance has not yet been fixed.",
+      "personality": "Proud, competitive, outspoken and secretly insecure.",
+      "history": "Raised among aristocratic expectations, Isabelle has learned to defend herself with confidence and cutting remarks. Her personal growth requires learning to communicate more honestly.",
+      "abilities": [],
+      "affiliations": [
+        {
+          "name": "Rosewood Royal Academy",
+          "description": "Student, staff or family connection to the academy."
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "rosalie-vane",
+      "novelId": "my-romance-system-only-one-keeping-me-sane",
+      "name": "Rosalie Vane",
+      "role": "Popular student · 18 · The Yandere",
+      "summary": "Sweet, intelligent and observant, Rosalie can become excessively devoted. The story treats her behaviour as a character flaw to understand, not as proof that possessiveness is healthy.",
+      "appearance": "Specific physical appearance has not yet been fixed.",
+      "personality": "Sweet, intelligent, observant and possessive.",
+      "history": "Rosalie is popular and attentive to the people around her. Her intense attachment patterns create awkward situations and require boundaries, trust and self-awareness.",
+      "abilities": [],
+      "affiliations": [
+        {
+          "name": "Rosewood Royal Academy",
+          "description": "Student, staff or family connection to the academy."
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "celeste-winter",
+      "novelId": "my-romance-system-only-one-keeping-me-sane",
+      "name": "Celeste Winter",
+      "role": "Student · 18 · The Kuudere",
+      "summary": "An academically exceptional student whose calm expression and direct statements can make ordinary comments sound like devastating declarations.",
+      "appearance": "Specific physical appearance has not yet been fixed.",
+      "personality": "Calm, analytical, quiet and straightforward.",
+      "history": "Celeste values precision and academic achievement. Other students often mistake her concise communication for mysterious emotional depth.",
+      "abilities": [],
+      "affiliations": [
+        {
+          "name": "Rosewood Royal Academy",
+          "description": "Student, staff or family connection to the academy."
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "mira-bell-rosewood",
+      "novelId": "my-romance-system-only-one-keeping-me-sane",
+      "name": "Mira Bell",
+      "role": "Student · 17 · The Dandere",
+      "summary": "A gentle, shy and thoughtful classmate who can rehearse a simple greeting for an entire afternoon.",
+      "appearance": "Specific physical appearance has not yet been fixed.",
+      "personality": "Gentle, shy, thoughtful and intelligent.",
+      "history": "Mira is quiet in groups but attentive to details. Building confidence and speaking in her own time are important parts of her development.",
+      "abilities": [],
+      "affiliations": [
+        {
+          "name": "Rosewood Royal Academy",
+          "description": "Student, staff or family connection to the academy."
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "victoria-ashbourne",
+      "novelId": "my-romance-system-only-one-keeping-me-sane",
+      "name": "Victoria Ashbourne",
+      "role": "Ducal heiress · 19 · The Ojou-sama",
+      "summary": "A proud, dramatic and generous aristocrat who treats ordinary situations as though they require a royal ceremony.",
+      "appearance": "Specific physical appearance has not yet been fixed.",
+      "personality": "Proud, dramatic, generous and competitive.",
+      "history": "Victoria was raised in a powerful ducal household and is accustomed to formal attention. Her theatrical manner is both a source of comedy and a shield for her expectations.",
+      "abilities": [],
+      "affiliations": [
+        {
+          "name": "Rosewood Royal Academy",
+          "description": "Student, staff or family connection to the academy."
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "damien-cross",
+      "novelId": "my-romance-system-only-one-keeping-me-sane",
+      "name": "Damien Cross",
+      "role": "Student · The Bad Boy",
+      "summary": "A rebellious, sharp-edged student whose reputation makes ordinary interactions seem more dangerous and dramatic than they are.",
+      "appearance": "Specific physical appearance has not yet been fixed.",
+      "personality": "Rebellious, guarded and independent.",
+      "history": "Damien has cultivated a bad-boy image. His history and motivations are revealed through his choices rather than assumed from his reputation.",
+      "abilities": [],
+      "affiliations": [
+        {
+          "name": "Rosewood Royal Academy",
+          "description": "Student, staff or family connection to the academy."
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "ethan-moore",
+      "novelId": "my-romance-system-only-one-keeping-me-sane",
+      "name": "Ethan Moore",
+      "role": "Student · The Childhood Friend",
+      "summary": "The familiar childhood-friend archetype, carrying years of shared history and expectations into the academy's present.",
+      "appearance": "Specific physical appearance has not yet been fixed.",
+      "personality": "Familiar, dependable and emotionally invested in old friendships.",
+      "history": "Ethan's connection to the people he grew up with matters to him, but shared history does not entitle anyone to another person's feelings.",
+      "abilities": [],
+      "affiliations": [
+        {
+          "name": "Rosewood Royal Academy",
+          "description": "Student, staff or family connection to the academy."
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "sebastian-clarke",
+      "novelId": "my-romance-system-only-one-keeping-me-sane",
+      "name": "Sebastian Clarke",
+      "role": "Student · The Genius Gentleman",
+      "summary": "An exceptionally capable and polished student whose intelligence and manners can make even simple assistance seem staged.",
+      "appearance": "Specific physical appearance has not yet been fixed.",
+      "personality": "Intelligent, composed, courteous and exacting.",
+      "history": "Sebastian is known for academic skill and impeccable conduct. He has ambitions and interests beyond serving as a convenient source of answers.",
+      "abilities": [],
+      "affiliations": [
+        {
+          "name": "Rosewood Royal Academy",
+          "description": "Student, staff or family connection to the academy."
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "nathan-blake",
+      "novelId": "my-romance-system-only-one-keeping-me-sane",
+      "name": "Nathan Blake",
+      "role": "Senior student · The Athletic Senpai",
+      "summary": "A confident athlete whose energetic encouragement and dependable presence invite classic senpai-style misunderstandings.",
+      "appearance": "Specific physical appearance has not yet been fixed.",
+      "personality": "Energetic, disciplined, encouraging and competitive.",
+      "history": "Nathan balances training, studies and senior responsibilities. His athletic reputation is only one part of his life.",
+      "abilities": [],
+      "affiliations": [
+        {
+          "name": "Rosewood Royal Academy",
+          "description": "Student, staff or family connection to the academy."
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "evelyn-rose",
+      "novelId": "my-romance-system-only-one-keeping-me-sane",
+      "name": "Evelyn Rose",
+      "role": "Student · The Mysterious Beauty",
+      "summary": "A strikingly private student whose quiet observations and carefully chosen words invite speculation from everyone around her.",
+      "appearance": "Specific physical appearance has not yet been fixed.",
+      "personality": "Private, observant, composed and thoughtful.",
+      "history": "Evelyn prefers to keep her personal life private. Her reserve is not a puzzle that others are entitled to solve.",
+      "abilities": [],
+      "affiliations": [
+        {
+          "name": "Rosewood Royal Academy",
+          "description": "Student, staff or family connection to the academy."
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "clara-finch",
+      "novelId": "my-romance-system-only-one-keeping-me-sane",
+      "name": "Clara Finch",
+      "role": "Student · The Clumsy Girl",
+      "summary": "A well-meaning student whose frequent accidents seem timed for dramatic scenes, even when the real explanation is ordinary bad luck.",
+      "appearance": "Specific physical appearance has not yet been fixed.",
+      "personality": "Kind, earnest, nervous and accident-prone.",
+      "history": "Clara is trying to become more confident and capable. She dislikes being reduced to the accidents that other students remember.",
+      "abilities": [],
+      "affiliations": [
+        {
+          "name": "Rosewood Royal Academy",
+          "description": "Student, staff or family connection to the academy."
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "beatrice-ashford",
+      "novelId": "my-romance-system-only-one-keeping-me-sane",
+      "name": "Beatrice Ashford",
+      "role": "Aristocratic student · Female Love Rival",
+      "summary": "A socially capable and ambitious noblewoman who is often framed as a rival by academy gossip, though she has goals of her own.",
+      "appearance": "Specific physical appearance has not yet been fixed.",
+      "personality": "Ambitious, strategic, proud and socially perceptive.",
+      "history": "Beatrice understands the academy's social hierarchy and refuses to let other people's assumptions define her future.",
+      "abilities": [],
+      "affiliations": [
+        {
+          "name": "Rosewood Royal Academy",
+          "description": "Student, staff or family connection to the academy."
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "oliver-grant",
+      "novelId": "my-romance-system-only-one-keeping-me-sane",
+      "name": "Oliver Grant",
+      "role": "Student · The Hopeless Romantic",
+      "summary": "An earnest idealist who interprets life through grand romantic gestures and dramatic declarations.",
+      "appearance": "Specific physical appearance has not yet been fixed.",
+      "personality": "Earnest, expressive, idealistic and easily carried away.",
+      "history": "Oliver loves stories of devotion and sometimes expects real life to follow their scripts. Learning to listen is as important as learning to declare.",
+      "abilities": [],
+      "affiliations": [
+        {
+          "name": "Rosewood Royal Academy",
+          "description": "Student, staff or family connection to the academy."
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "lucien-blackwood",
+      "novelId": "my-romance-system-only-one-keeping-me-sane",
+      "name": "Lucien Blackwood",
+      "role": "Student · The Mysterious Dark Hero",
+      "summary": "A brooding and enigmatic student whose dramatic entrances and cryptic remarks make him appear to be hiding a tragic secret.",
+      "appearance": "Specific physical appearance has not yet been fixed.",
+      "personality": "Intense, private, perceptive and theatrical.",
+      "history": "Lucien cultivates an intimidating mystique, but his private motives are grounded in his own history and choices.",
+      "abilities": [],
+      "affiliations": [
+        {
+          "name": "Rosewood Royal Academy",
+          "description": "Student, staff or family connection to the academy."
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "amelia-hartwell",
+      "novelId": "my-romance-system-only-one-keeping-me-sane",
+      "name": "Amelia Hartwell",
+      "role": "Older sister · Overprotective Older Sister",
+      "summary": "An older sister whose concern can become excessive, especially when she believes Elena is getting into trouble.",
+      "appearance": "Specific physical appearance has not yet been fixed.",
+      "personality": "Protective, responsible, affectionate and overcautious.",
+      "history": "Amelia cares deeply about her family and sometimes mistakes protection for making decisions on someone else's behalf.",
+      "abilities": [],
+      "affiliations": [
+        {
+          "name": "Rosewood Royal Academy",
+          "description": "Student, staff or family connection to the academy."
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "margaret-wells",
+      "novelId": "my-romance-system-only-one-keeping-me-sane",
+      "name": "Professor Margaret Wells",
+      "role": "Professor · Strict Mentor",
+      "summary": "A demanding instructor who values preparation, discipline and clear reasoning over dramatic excuses.",
+      "appearance": "Specific physical appearance has not yet been fixed.",
+      "personality": "Strict, observant, fair and academically rigorous.",
+      "history": "Professor Wells expects students to take responsibility for their work and is unimpressed by romantic theatrics used to avoid deadlines.",
+      "abilities": [],
+      "affiliations": [
+        {
+          "name": "Rosewood Royal Academy",
+          "description": "Student, staff or family connection to the academy."
+        }
+      ],
+      "relationships": []
+    },
+    {
+      "id": "theodore-kingsley",
+      "novelId": "my-romance-system-only-one-keeping-me-sane",
+      "name": "Theodore Kingsley",
+      "role": "Academy director",
+      "summary": "The director of Rosewood Royal Academy, responsible for its academic standards, institutional policies and student welfare.",
+      "appearance": "Specific physical appearance has not yet been fixed.",
+      "personality": "Measured, authoritative, pragmatic and attentive to reputation.",
+      "history": "Theodore oversees an institution famous for its influential graduates and complicated social culture. He must balance tradition with the practical needs of students.",
+      "abilities": [],
+      "affiliations": [
+        {
+          "name": "Rosewood Royal Academy",
+          "description": "Student, staff or family connection to the academy."
+        }
+      ],
+      "relationships": []
     }
   ],
   "updatedAt": "2026-11-30",
