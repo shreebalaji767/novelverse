@@ -10089,6 +10089,18 @@
       "novelId": "the-frozen-worlds-last-survivor",
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter"
+    },
+    {
+      "id": "frozen-world-v1-epilogue",
+      "number": "Epilogue",
+      "order": 201,
+      "title": "The Woman Who Rewrote Winter",
+      "subtitle": "Epilogue",
+      "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/epilogue.md",
+      "publishedAt": "2026-12-17",
+      "novelId": "the-frozen-worlds-last-survivor",
+      "volumeId": "volume-01",
+      "volumeTitle": "Epilogue"
     }
   ],
   "updatedAt": "2026-12-17"
