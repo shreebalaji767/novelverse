@@ -10119,6 +10119,15 @@
       "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-02.md",
       "publishedAt": "2026-12-17",
       "novelId": "my-romance-system-only-one-keeping-me-sane"
+    },
+    {
+      "id": "my-romance-system-only-one-keeping-me-sane-chapter-03",
+      "number": "03",
+      "order": 3,
+      "title": "The Cold Prince Has a Very Annoying Clipboard",
+      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-03.md",
+      "publishedAt": "2026-12-17",
+      "novelId": "my-romance-system-only-one-keeping-me-sane"
     }
   ],
   "updatedAt": "2026-12-17"
