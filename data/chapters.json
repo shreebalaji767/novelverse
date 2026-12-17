@@ -10137,6 +10137,15 @@
       "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-04.md",
       "publishedAt": "2026-12-17",
       "novelId": "my-romance-system-only-one-keeping-me-sane"
+    },
+    {
+      "id": "my-romance-system-only-one-keeping-me-sane-chapter-05",
+      "number": "05",
+      "order": 5,
+      "title": "The Quiet Girl Has Been Hiding Something in Her Sketchbook",
+      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-05.md",
+      "publishedAt": "2026-12-17",
+      "novelId": "my-romance-system-only-one-keeping-me-sane"
     }
   ],
   "updatedAt": "2026-12-17"
