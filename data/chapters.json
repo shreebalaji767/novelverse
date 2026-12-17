@@ -10005,7 +10005,19 @@
       "novelId": "the-frozen-worlds-last-survivor",
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter"
+    },
+    {
+      "id": "frozen-world-v1-ch194",
+      "number": "194",
+      "order": 194,
+      "title": "The Records That Predicted Nothing, the Storage That Wasn't Ready, and the First Night Without Running Water",
+      "subtitle": "The First Winter",
+      "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-194.md",
+      "publishedAt": "2026-12-17",
+      "novelId": "the-frozen-worlds-last-survivor",
+      "volumeId": "volume-01",
+      "volumeTitle": "Arc 1 — The First Winter"
     }
   ],
-  "updatedAt": "2026-12-16"
+  "updatedAt": "2026-12-17"
 }
