@@ -10053,6 +10053,18 @@
       "novelId": "the-frozen-worlds-last-survivor",
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter"
+    },
+    {
+      "id": "frozen-world-v1-ch198",
+      "number": "198",
+      "order": 198,
+      "title": "The Storm That Cut the Settlement in Two, the Furnace That Refused to Fail, and the People Who Had to Move",
+      "subtitle": "The First Winter",
+      "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-198.md",
+      "publishedAt": "2026-12-17",
+      "novelId": "the-frozen-worlds-last-survivor",
+      "volumeId": "volume-01",
+      "volumeTitle": "Arc 1 — The First Winter"
     }
   ],
   "updatedAt": "2026-12-17"
