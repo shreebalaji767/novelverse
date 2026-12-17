@@ -9909,6 +9909,18 @@
       "novelId": "the-frozen-worlds-last-survivor",
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter"
+    },
+    {
+      "id": "frozen-world-v1-ch186",
+      "number": "186",
+      "order": 186,
+      "title": "The Old Service Register, the Pump with the Unusual Crank, and the Visitor Who Recognized the Mark",
+      "subtitle": "The First Winter",
+      "path": "./chapters/the-frozen-worlds-last-survivor/volume-01/chapter-186.md",
+      "publishedAt": "2026-12-17",
+      "novelId": "the-frozen-worlds-last-survivor",
+      "volumeId": "volume-01",
+      "volumeTitle": "Arc 1 — The First Winter"
     }
   ],
   "updatedAt": "2026-12-16"
