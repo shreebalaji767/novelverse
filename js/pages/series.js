@@ -24,7 +24,7 @@ function renderChapters(novel,chapters){
   heading.append(title,range);card.append(heading);
   const list=document.createElement('ol');list.className='chapter-list';
   group.forEach((chapter,index)=>{
-   const absoluteIndex=start+index,item={...chapter,index:absoluteIndex},li=document.createElement('li'),link=document.createElement('a'),number=text('span','chapter-number',item.number||String(absoluteIndex+1).padStart(2,'0')),details=document.createElement('span'),chapterTitle=text('strong','',item.title||'Chapter '+(absoluteIndex+1)),subtitleValue=String(item.subtitle||'').replace(/^Volume\s+\d+\s*[—–-]\s*/i,'').trim(),arrow=text('span','chapter-arrow','Read →'),download=document.createElement('button');
+   const absoluteIndex=start+index,item={...chapter,index:absoluteIndex},li=document.createElement('li'),link=document.createElement('a'),number=text('span','chapter-number',item.number||String(absoluteIndex+1).padStart(2,'0')),details=document.createElement('span'),chapterTitle=text('strong','',item.title||'Chapter '+(absoluteIndex+1)),subtitleValue=/^\s*Volume\s+\d+\s*[—–-]/i.test(String(item.subtitle||''))?'':String(item.subtitle||'').trim(),arrow=text('span','chapter-arrow','Read →'),download=document.createElement('button');
    link.href='./reader.html?novel='+encodeURIComponent(novel.id)+'&chapter='+encodeURIComponent(item.id);
    link.append(number,details,arrow);details.className='chapter-details';details.append(chapterTitle);
    if(subtitleValue){details.append(text('small','',subtitleValue))}
