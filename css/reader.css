@@ -71,3 +71,21 @@
  .reader-tool-group button,.reader-tool-group select{padding-inline:7px}
 }
 @media(prefers-reduced-motion:reduce){.reader-progress div{transition:none}}
+
+/* Volume and chapter navigation shared by every reader page. */
+.reader-volume-browser{max-width:760px;margin:0 auto 24px;border-bottom:1px solid var(--line)}
+.reader-volume-browser>summary{padding:13px 2px;color:var(--gold-light);font-size:11px;font-weight:600;letter-spacing:.04em;cursor:pointer;list-style:none}
+.reader-volume-browser>summary::-webkit-details-marker{display:none}
+.reader-volume-browser>summary:after{content:"＋";float:right;color:var(--muted);font-size:14px}
+.reader-volume-browser[open]>summary:after{content:"−"}
+.reader-volume-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;padding:8px 0 18px}
+.reader-volume-group{min-width:0;border-top:1px solid var(--line)}
+.reader-volume-heading{display:flex;justify-content:space-between;align-items:baseline;gap:8px;padding:10px 2px}
+.reader-volume-heading strong{font:400 17px var(--serif);color:var(--text)}
+.reader-volume-heading span{font-size:9px;color:var(--muted);text-align:right}
+.reader-volume-chapters{list-style:none;margin:0;padding:0}
+.reader-volume-chapters li{border-top:1px solid rgba(231,222,202,.08)}
+.reader-volume-chapters a{display:block;padding:7px 8px;color:var(--muted);font-size:10px;line-height:1.5;text-decoration:none}
+.reader-volume-chapters a:hover{color:var(--gold-light);background:rgba(197,166,109,.055)}
+.reader-volume-chapters a.is-current{color:var(--gold-light);background:rgba(197,166,109,.09);font-weight:650}
+@media(max-width:640px){.reader-volume-list{grid-template-columns:1fr;gap:12px}.reader-volume-heading strong{font-size:16px}}
