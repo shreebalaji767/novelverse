@@ -34,9 +34,9 @@ function cleanChapterSource(source,novelTitle,chapterTitle){
  // Remove repeated novel/chapter title headings wherever they occur in the source.
  const remaining=lines.slice(start,end).filter(line=>{
   const value=line.trim();
-  if(!/^#{1,6}\\s+/.test(value))return true;
+  if(!/^#{1,6}\s+/.test(value))return true;
   const label=normalize(value);
-  const withoutChapterPrefix=normalize(label.replace(/^(?:chapter|episode)\\s+\\d+\\s*[:—–-]\\s*/i,''));
+  const withoutChapterPrefix=normalize(label.replace(/^(?:chapter|episode)\s+\\d+\s*[:—–-]\s*/i,''));
   return !(novelKey&&label===novelKey)&&!(chapterKey&&(label===chapterKey||withoutChapterPrefix===chapterKey));
  });
  return remaining.join('\n').trim();
