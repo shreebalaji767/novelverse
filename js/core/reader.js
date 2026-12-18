@@ -31,7 +31,15 @@ function cleanChapterSource(source,novelTitle,chapterTitle){
   end--;
   while(end>start&&!lines[end-1].trim())end--;
  }
- return lines.slice(start,end).join('\n').trim();
+ // Remove repeated novel/chapter title headings wherever they occur in the source.
+ const remaining=lines.slice(start,end).filter(line=>{
+  const value=line.trim();
+  if(!/^#{1,6}\\s+/.test(value))return true;
+  const label=normalize(value);
+  const withoutChapterPrefix=normalize(label.replace(/^(?:chapter|episode)\\s+\\d+\\s*[:—–-]\\s*/i,''));
+  return !(novelKey&&label===novelKey)&&!(chapterKey&&(label===chapterKey||withoutChapterPrefix===chapterKey));
+ });
+ return remaining.join('\n').trim();
 }
 function renderMarkdown(source,target){const root=target||$('chapter-body');root.replaceChildren();const lines=source.replace(/\r/g,'').split('\n');let i=0,paragraph=[],list=null,quote=null,code=false,codeLines=[];const flushParagraph=()=>{if(!paragraph.length)return;const p=node('p');inline(p,paragraph.join(' '));root.append(p);paragraph=[]};const flushList=()=>{if(list){root.append(list);list=null}};const flushQuote=()=>{if(quote){const q=node('blockquote');quote.forEach(line=>{const p=node('p');inline(p,line);q.append(p)});root.append(q);quote=null}};while(i<lines.length){const line=lines[i],trim=line.trim();if(trim.startsWith('```')){flushParagraph();flushList();flushQuote();if(code){const pre=node('pre'),c=node('code',codeLines.join('\n'));pre.append(c);root.append(pre);codeLines=[];code=false}else code=true;i++;continue}if(code){codeLines.push(line);i++;continue}if(!trim){flushParagraph();flushList();flushQuote();i++;continue}if(/^#{1,6}\s/.test(trim)){flushParagraph();flushList();flushQuote();const level=trim.match(/^#+/)[0].length,h=node('h'+level);inline(h,trim.slice(level).trim());root.append(h);i++;continue}if(/^([-*_])\1\1+$/.test(trim)){flushParagraph();flushList();flushQuote();root.append(node('hr'));i++;continue}if(trim.startsWith('>')){flushParagraph();flushList();quote=quote||[];quote.push(trim.replace(/^>\s?/,''));i++;continue}else flushQuote();const item=trim.match(/^([-*+]\s+|\d+[.)]\s+)(.*)$/);if(item){flushParagraph();const ordered=/^\d/.test(item[1]);if(!list||list.tagName.toLowerCase()!==(ordered?'ol':'ul')){flushList();list=node(ordered?'ol':'ul')}const li=node('li');inline(li,item[2]);list.append(li);i++;continue}flushList();paragraph.push(trim);i++}if(code){const pre=node('pre'),c=node('code',codeLines.join('\n'));pre.append(c);root.append(pre)}flushParagraph();flushList();flushQuote()}
 function applyProgress(){const max=Math.max(0,document.documentElement.scrollHeight-innerHeight),record=state.progress[$('chapter-body').dataset.key],pct=typeof record==='number'?Math.min(100,Math.max(0,record)):0;if(pct>0&&max>0)window.scrollTo(0,max*pct/100);updateProgress()}
