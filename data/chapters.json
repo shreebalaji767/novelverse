@@ -10317,7 +10317,16 @@
       "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-24.md",
       "publishedAt": "2026-12-17",
       "novelId": "my-romance-system-only-one-keeping-me-sane"
+    },
+    {
+      "id": "my-romance-system-only-one-keeping-me-sane-chapter-25",
+      "number": "25",
+      "order": 25,
+      "title": "The Friendship Team Challenge Has Begun, and I Refuse to Let a Wooden Puzzle Defeat Me",
+      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-25.md",
+      "publishedAt": "2026-12-18",
+      "novelId": "my-romance-system-only-one-keeping-me-sane"
     }
   ],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-18"
 }
