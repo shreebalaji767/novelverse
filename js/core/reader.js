@@ -36,7 +36,7 @@ function cleanChapterSource(source,novelTitle,chapterTitle){
   const value=line.trim();
   if(!/^#{1,6}\s+/.test(value))return true;
   const label=normalize(value);
-  const withoutChapterPrefix=normalize(label.replace(/^(?:chapter|episode)\s+\\d+\s*[:—–-]\s*/i,''));
+  const withoutChapterPrefix=normalize(label.replace(/^(?:chapter|episode)\s+\d+\s*[:—–-]\s*/i,''));
   return !(novelKey&&label===novelKey)&&!(chapterKey&&(label===chapterKey||withoutChapterPrefix===chapterKey));
  });
  return remaining.join('\n').trim();
