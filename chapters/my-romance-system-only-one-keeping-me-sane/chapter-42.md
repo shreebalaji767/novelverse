@@ -346,7 +346,7 @@ Celeste's was almost perfectly uniform.
 
 Lucas's was bright but slightly uneven.
 
-Sophie's light-orb accidentally made hers pulse like a tiny lantern.
+Sophie accidentally made hers pulse like a tiny lantern.
 
 Nathan's light-orb was larger than necessary.
 
