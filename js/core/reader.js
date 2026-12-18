@@ -8,33 +8,20 @@ function apply(){const body=$('chapter-body');body.style.setProperty('--reader-s
 function node(tag,content){const el=document.createElement(tag);if(content!==undefined)el.textContent=content;return el}
 function inline(parent,value){const pattern=/(\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`|\[[^\]]+\]\(https?:\/\/[^\s)]+\))/g;let cursor=0,match;while((match=pattern.exec(value))){parent.append(document.createTextNode(value.slice(cursor,match.index)));const token=match[0];let el;if(token.startsWith('**')){el=node('strong',token.slice(2,-2))}else if(token.startsWith('*')){el=node('em',token.slice(1,-1))}else if(token.startsWith('`')){el=node('code',token.slice(1,-1))}else{const split=token.match(/^\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)$/);el=node('a',split[1]);el.href=split[2];el.rel='noopener noreferrer';el.target='_blank'}parent.append(el);cursor=pattern.lastIndex}parent.append(document.createTextNode(value.slice(cursor)))}
 function cleanChapterSource(source,novelTitle,chapterTitle){
- const lines=String(source??'').replace(/\\r/g,'').split('\\n');
- const normalize=value=>String(value??'').replace(/^\\s*#{1,6}\\s*/,'').replace(/[*_\\x60]/g,'').replace(/\\s+/g,' ').trim().toLowerCase();
+ const lines=String(source??'').replace(/\r/g,'').split('\n');
+ const normalize=value=>String(value??'').replace(/^\s*#{1,6}\s*/,'').replace(/[*_\x60]/g,'').replace(/\s+/g,' ').trim().toLowerCase();
  const novelKey=normalize(novelTitle),chapterKey=normalize(chapterTitle);
- const isTitleLine=line=>{
+ const isDuplicateTitle=line=>{
   const label=normalize(line);
   if(!label)return false;
-  const withoutChapterPrefix=normalize(label.replace(/^(?:chapter|episode)\\s+\\d+\\s*[:—–-]\\s*/i,''));
-  return Boolean((novelKey&&label===novelKey)||
-   (chapterKey&&(label===chapterKey||withoutChapterPrefix===chapterKey))||
-   /^(?:chapter|episode)\\s+\\d+\\b/i.test(label)||
-   /^volume\\s+\\d+\\b/i.test(label));
+  const withoutChapterPrefix=normalize(label.replace(/^(?:chapter|episode)\s+\d+\s*[:—–-]\s*/i,''));
+  return Boolean(
+   (novelKey&&label===novelKey)||
+   (chapterKey&&(label===chapterKey||withoutChapterPrefix===chapterKey))
+  );
  };
- let start=0;
- // Skip opening title lines whether they use Markdown headings, bold text, or plain text.
- while(start<lines.length&&!lines[start].trim())start++;
- while(start<lines.length&&isTitleLine(lines[start])){
-  start++;
-  while(start<lines.length&&!lines[start].trim())start++;
- }
- let end=lines.length;
- while(end>start&&!lines[end-1].trim())end--;
- if(end>start&&/^(?:#{1,6}\\s*)?(?:\\*\\*|__)?\\s*End of Chapter\\s+\\d+[A-Za-z]?(?:[.!])?\\s*(?:\\*\\*|__)?$/i.test(lines[end-1].trim())){
-  end--;
-  while(end>start&&!lines[end-1].trim())end--;
- }
- // Suppress repeated standalone title lines anywhere in the chapter body.
- return lines.slice(start,end).filter(line=>!isTitleLine(line)).join('\\n').trim();
+ // Remove the novel title and chapter title when repeated in the Markdown body.
+ return lines.filter(line=>!isDuplicateTitle(line)).join('\n').trim();
 }
 function renderMarkdown(source,target){const root=target||$('chapter-body');root.replaceChildren();const lines=source.replace(/\r/g,'').split('\n');let i=0,paragraph=[],list=null,quote=null,code=false,codeLines=[];const flushParagraph=()=>{if(!paragraph.length)return;const p=node('p');inline(p,paragraph.join(' '));root.append(p);paragraph=[]};const flushList=()=>{if(list){root.append(list);list=null}};const flushQuote=()=>{if(quote){const q=node('blockquote');quote.forEach(line=>{const p=node('p');inline(p,line);q.append(p)});root.append(q);quote=null}};while(i<lines.length){const line=lines[i],trim=line.trim();if(trim.startsWith('```')){flushParagraph();flushList();flushQuote();if(code){const pre=node('pre'),c=node('code',codeLines.join('\n'));pre.append(c);root.append(pre);codeLines=[];code=false}else code=true;i++;continue}if(code){codeLines.push(line);i++;continue}if(!trim){flushParagraph();flushList();flushQuote();i++;continue}if(/^#{1,6}\s/.test(trim)){flushParagraph();flushList();flushQuote();const level=trim.match(/^#+/)[0].length,h=node('h'+level);inline(h,trim.slice(level).trim());root.append(h);i++;continue}if(/^([-*_])\1\1+$/.test(trim)){flushParagraph();flushList();flushQuote();root.append(node('hr'));i++;continue}if(trim.startsWith('>')){flushParagraph();flushList();quote=quote||[];quote.push(trim.replace(/^>\s?/,''));i++;continue}else flushQuote();const item=trim.match(/^([-*+]\s+|\d+[.)]\s+)(.*)$/);if(item){flushParagraph();const ordered=/^\d/.test(item[1]);if(!list||list.tagName.toLowerCase()!==(ordered?'ol':'ul')){flushList();list=node(ordered?'ol':'ul')}const li=node('li');inline(li,item[2]);list.append(li);i++;continue}flushList();paragraph.push(trim);i++}if(code){const pre=node('pre'),c=node('code',codeLines.join('\n'));pre.append(c);root.append(pre)}flushParagraph();flushList();flushQuote()}
 function applyProgress(){const max=Math.max(0,document.documentElement.scrollHeight-innerHeight),record=state.progress[$('chapter-body').dataset.key],pct=typeof record==='number'?Math.min(100,Math.max(0,record)):0;if(pct>0&&max>0)window.scrollTo(0,max*pct/100);updateProgress()}
