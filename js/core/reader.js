@@ -11,8 +11,8 @@ function titleKey(value){
  return String(value??'')
   .replace(/^\uFEFF/,'')
   .replace(/^\s*#{1,6}\s*/,'')
-  .replace(/^\s*(?:chapter|episode)\s+\d+\s*(?:[:—–-]\s*)?/i,'')
   .replace(/[*_\x60]/g,'')
+  .replace(/^\s*(?:chapter|episode)\s+\d+\s*(?:[:—–-]\s*)?/i,'')
   .replace(/\s+/g,' ')
   .trim()
   .toLowerCase();
