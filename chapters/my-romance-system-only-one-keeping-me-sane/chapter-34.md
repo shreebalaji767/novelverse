@@ -686,20 +686,6 @@ Julian continued.
 
 “Each group will receive a set of illustrated instructions. One participant will be allowed to see the completed design. That participant must guide the rest of the group in recreating it using the materials provided.”
 
-Elena lowered her cup.
-
-“No.”
-
-Mina blinked.
-
-“What?”
-
-“Nothing.”
-
-Julian continued.
-
-“Each group will receive a set of illustrated instructions. One participant will be allowed to see the completed design. That participant must guide the rest of the group in recreating it using the materials provided.”
-
 Rafael smiled.
 
 “That sounds interesting.”
@@ -707,10 +693,6 @@ Rafael smiled.
 Elena looked at him.
 
 “Of course you would think that.”
-
-Julian raised his voice slightly.
-
-“The participant who sees the design may speak, but cannot touch the materials. The other five participants must build according to the instructions.”
 
 Tobias closed his notebook.
 
