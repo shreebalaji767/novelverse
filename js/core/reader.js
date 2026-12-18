@@ -9,10 +9,16 @@ function node(tag,content){const el=document.createElement(tag);if(content!==und
 function inline(parent,value){const pattern=/(\*\*[^*]+\*\*|\*[^*]+\*|`[^`]+`|\[[^\]]+\]\(https?:\/\/[^\s)]+\))/g;let cursor=0,match;while((match=pattern.exec(value))){parent.append(document.createTextNode(value.slice(cursor,match.index)));const token=match[0];let el;if(token.startsWith('**')){el=node('strong',token.slice(2,-2))}else if(token.startsWith('*')){el=node('em',token.slice(1,-1))}else if(token.startsWith('`')){el=node('code',token.slice(1,-1))}else{const split=token.match(/^\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)$/);el=node('a',split[1]);el.href=split[2];el.rel='noopener noreferrer';el.target='_blank'}parent.append(el);cursor=pattern.lastIndex}parent.append(document.createTextNode(value.slice(cursor)))}
 function titleKey(value){
  return String(value??'')
+  .normalize('NFKC')
   .replace(/^\uFEFF/,'')
+  .replace(/<[^>]*>/g,' ')
   .replace(/^\s*#{1,6}\s*/,'')
-  .replace(/[*_\x60]/g,'')
-  .replace(/^\s*(?:chapter|episode)\s+\d+\s*(?:[:—–-]\s*)?/i,'')
+  .replace(/^\s*(?:chapter|episode)\s+#?\s*\d+\s*(?:[:—–-]\s*)?/i,'')
+  .replace(/[*_~\x60]/g,'')
+  .replace(/[“”]/g,'"')
+  .replace(/[‘’]/g,"'")
+  .replace(/[—–]/g,'-')
+  .replace(/[^\p{L}\p{N}]+/gu,' ')
   .replace(/\s+/g,' ')
   .trim()
   .toLowerCase();
