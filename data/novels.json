@@ -7916,9 +7916,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-68.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch69",
+              "number": "69",
+              "order": 69,
+              "title": "My Monday Quest Requires a Productive Start, but Apparently the Office Chair Has Filed a Second Complaint!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-69.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 68
+          "chapterCount": 69
         }
       ]
     }
