@@ -7439,9 +7439,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-15.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch16",
+              "number": "16",
+              "order": 16,
+              "title": "My Feasibility Report Has Three Pages, and Somehow All Three Are Full of Problems!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-16.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 15
+          "chapterCount": 16
         }
       ]
     }
