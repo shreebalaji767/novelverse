@@ -7646,9 +7646,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-38.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch39",
+              "number": "39",
+              "order": 39,
+              "title": "Monday's Planning Meeting Has Returned, and Apparently the Drawing Boards Have Their Own Retirement Policy!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-39.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 38
+          "chapterCount": 39
         }
       ]
     }
