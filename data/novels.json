@@ -7601,9 +7601,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-33.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch34",
+              "number": "34",
+              "order": 34,
+              "title": "My Friends Have Organized an Art Afternoon, and Apparently I Am Not Allowed to Bring a Spreadsheet!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-34.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 33
+          "chapterCount": 34
         }
       ]
     }
