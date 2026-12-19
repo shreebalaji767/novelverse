@@ -7763,9 +7763,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-51.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch52",
+              "number": "52",
+              "order": 52,
+              "title": "My First Weekly Report Is Due Today, and Apparently Even a Successful Week Can Have an Awkward Amount of Unfinished Business!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-52.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 51
+          "chapterCount": 52
         }
       ]
     }
