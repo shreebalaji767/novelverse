@@ -7691,9 +7691,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-43.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch44",
+              "number": "44",
+              "order": 44,
+              "title": "The Final Proposal Has Arrived, and Apparently Accepting a Promotion Requires More Courage Than Fighting a Dragon!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-44.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 43
+          "chapterCount": 44
         }
       ]
     }
