@@ -748,6 +748,71 @@
         "No romance. Character relationships are platonic, familial, professional, rivalrous or based on friendship and duty.",
         "The restart mechanic must remain consistent across every timeline."
       ]
+    },
+    {
+      "id": "bellhaven-city",
+      "novelId": "my-system-says-im-the-protagonist",
+      "name": "Bellhaven City",
+      "type": "Contemporary metropolitan setting · Republic of Astoria",
+      "summary": "Bellhaven is an ordinary modern city in the fictional Republic of Astoria. It has contemporary technology, businesses, universities, shopping districts, residential neighborhoods, public transportation and familiar civic institutions. There is no magic, supernatural world, secret dungeon or actual game universe.",
+      "geography": "The story takes place in Bellhaven, a modern metropolitan city in the Republic of Astoria. Its neighborhoods range from busy commercial streets and university districts to quiet residential areas and affluent enclaves. The locations are connected by ordinary roads and public transportation.",
+      "history": "Bellhaven's institutions and neighborhoods developed as part of an ordinary contemporary city. The story does not depend on hidden supernatural history or a secret fantasy society. Its mysteries emerge through Elena's experiences, memory and interpretations of everyday events.",
+      "locations": [
+        {
+          "id": "elena-apartment",
+          "name": "Elena's Apartment",
+          "description": "Elena's personal residence and the setting for daily routines, imaginary system notifications, self-assigned objectives and many domestic disasters."
+        },
+        {
+          "id": "civic-cultural-center",
+          "name": "Bellhaven Civic Cultural Center",
+          "description": "Elena's workplace. Public events, administrative problems, meetings and community programs create believable opportunities for recurring encounters."
+        },
+        {
+          "id": "bellhaven-university",
+          "name": "Bellhaven University",
+          "description": "Catherine Beaumont's workplace and the setting for lectures, academic events, competitions and university-related storylines."
+        },
+        {
+          "id": "grand-avenue",
+          "name": "Grand Avenue",
+          "description": "A busy shopping district filled with restaurants, luxury stores, ordinary shops and occasionally absurdly expensive products."
+        },
+        {
+          "id": "cafe-lumiere",
+          "name": "Café Lumière",
+          "description": "A recurring café and meeting place where conversations, misunderstandings and supposedly legendary character encounters often begin."
+        },
+        {
+          "id": "ashford-heights",
+          "name": "Ashford Heights",
+          "description": "An affluent residential district associated with Victoria Ashford and other wealthy recurring characters."
+        },
+        {
+          "id": "silverlake-park",
+          "name": "Silverlake Park",
+          "description": "A public park used for walks, everyday interactions, quiet reflection and unexpectedly wholesome scenes."
+        }
+      ],
+      "organizations": [
+        {
+          "id": "civic-cultural-center-committee",
+          "name": "Bellhaven Civic Cultural Center",
+          "description": "A public-facing civic institution that organizes cultural programs, community events and administrative activities."
+        },
+        {
+          "id": "bellhaven-university",
+          "name": "Bellhaven University",
+          "description": "A contemporary university with lecturers, students, academic departments and public events."
+        },
+        {
+          "id": "ashford-business-network",
+          "name": "Ashford Business Network",
+          "description": "A loose professional network of businesses and executives in Bellhaven. It is an ordinary business association, not a secret organization."
+        }
+      ],
+      "timeline": [],
+      "powerHierarchy": []
     }
   ],
   "updatedAt": "2026-11-30",
