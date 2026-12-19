@@ -7484,9 +7484,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-20.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch21",
+              "number": "21",
+              "order": 21,
+              "title": "The Mystery Activity Is a Cardboard Box, and Apparently I'm Supposed to Trust My Friends!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-21.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 20
+          "chapterCount": 21
         }
       ]
     }
