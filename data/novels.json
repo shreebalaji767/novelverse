@@ -8024,9 +8024,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-80.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch81",
+              "number": "81",
+              "order": 81,
+              "title": "My Saturday Quest Requires a Relaxing Walk, but Apparently Chloe Has Prepared a Three-Photograph Treaty!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-81.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 80
+          "chapterCount": 81
         }
       ]
     }
