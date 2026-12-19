@@ -7412,9 +7412,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-12.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch13",
+              "number": "13",
+              "order": 13,
+              "title": "The Second Room Is a Trap, and the Storage Closet Is Apparently a Dungeon!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-13.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 12
+          "chapterCount": 13
         }
       ]
     }
