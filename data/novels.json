@@ -7619,9 +7619,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-35.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch36",
+              "number": "36",
+              "order": 36,
+              "title": "Natalie Has Invited Me for a Peaceful Evening Walk, and Chloe Has Somehow Turned It Into a Secret Mission!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-36.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 35
+          "chapterCount": 36
         }
       ]
     }
