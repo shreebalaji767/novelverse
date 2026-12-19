@@ -7709,9 +7709,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-45.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch46",
+              "number": "46",
+              "order": 46,
+              "title": "My Onboarding Checklist Has Been Approved, and Apparently I Need to Learn How to Say No Professionally!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-46.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 45
+          "chapterCount": 46
         }
       ]
     }
