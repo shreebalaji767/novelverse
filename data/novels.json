@@ -7952,9 +7952,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-72.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch73",
+              "number": "73",
+              "order": 73,
+              "title": "My Friday Quest Requires a Simple Weekly Review, but Apparently Marcus Has Invented a Dashboard That Needs Its Own Instruction Manual!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-73.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 72
+          "chapterCount": 73
         }
       ]
     }
