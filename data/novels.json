@@ -7421,9 +7421,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-13.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch14",
+              "number": "14",
+              "order": 14,
+              "title": "A Peaceful Weekend Has Been Declared, So Naturally Natalie Wants to Compete!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-14.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 13
+          "chapterCount": 14
         }
       ]
     }
