@@ -7592,9 +7592,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-32.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch33",
+              "number": "33",
+              "order": 33,
+              "title": "My Monday Meeting Has Introduced a Job Description, and Apparently I Need to Negotiate With My Own Future!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-33.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 32
+          "chapterCount": 33
         }
       ]
     }
