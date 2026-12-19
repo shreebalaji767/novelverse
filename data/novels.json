@@ -7520,9 +7520,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-24.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch25",
+              "number": "25",
+              "order": 25,
+              "title": "The System Wants Me to Calculate Human Capacity, and I Have Never Been More Afraid of Mathematics!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-25.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 24
+          "chapterCount": 25
         }
       ]
     }
