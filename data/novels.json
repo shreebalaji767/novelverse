@@ -7997,9 +7997,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-77.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch78",
+              "number": "78",
+              "order": 78,
+              "title": "My Wednesday Quest Requires a Calm and Organized Day, but Apparently the Reception Desk Has Declared War on Unclaimed Umbrellas!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-78.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 77
+          "chapterCount": 78
         }
       ]
     }
