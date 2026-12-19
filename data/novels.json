@@ -7790,9 +7790,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-54.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch55",
+              "number": "55",
+              "order": 55,
+              "title": "My Second Week Has Started With a Planning Meeting, and Apparently the Word “Simple” Has Become a Dangerous Suggestion!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-55.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 54
+          "chapterCount": 55
         }
       ]
     }
