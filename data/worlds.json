@@ -754,9 +754,9 @@
       "novelId": "my-system-says-im-the-protagonist",
       "name": "Bellhaven City",
       "type": "Contemporary metropolitan setting · Republic of Astoria",
-      "summary": "Bellhaven is an ordinary modern city in the fictional Republic of Astoria. It has contemporary technology, businesses, universities, shopping districts, residential neighborhoods, public transportation and familiar civic institutions. There is no magic, supernatural world, secret dungeon or actual game universe.",
-      "geography": "The story takes place in Bellhaven, a modern metropolitan city in the Republic of Astoria. Its neighborhoods range from busy commercial streets and university districts to quiet residential areas and affluent enclaves. The locations are connected by ordinary roads and public transportation.",
-      "history": "Bellhaven's institutions and neighborhoods developed as part of an ordinary contemporary city. The story does not depend on hidden supernatural history or a secret fantasy society. Its mysteries emerge through Elena's experiences, memory and interpretations of everyday events.",
+      "summary": "Bellhaven is a modern metropolitan city in the Republic of Astoria. Its businesses, universities, shopping districts, residential neighborhoods and civic institutions provide the setting for Elena's increasingly extraordinary everyday adventures.",
+      "geography": "The story takes place in Bellhaven, a contemporary metropolitan city in the Republic of Astoria. Its neighborhoods range from busy commercial streets and university districts to quiet residential areas and affluent enclaves, connected by roads and public transportation.",
+      "history": "Bellhaven is a thriving contemporary city with established neighborhoods, educational institutions, businesses and civic organizations. Its everyday public life provides the backdrop for the story's encounters, competitions and mysteries.",
       "locations": [
         {
           "id": "elena-apartment",
