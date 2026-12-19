@@ -7970,9 +7970,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-74.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch75",
+              "number": "75",
+              "order": 75,
+              "title": "My Sunday Quest Requires a Quiet Day of Reading, but Apparently Chloe Has Discovered the Dangerous World of Dessert Photography!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-75.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 74
+          "chapterCount": 75
         }
       ]
     }
