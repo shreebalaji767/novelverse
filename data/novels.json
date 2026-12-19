@@ -7538,9 +7538,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-26.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch27",
+              "number": "27",
+              "order": 27,
+              "title": "Natalie Has Selected the Board Games, and Apparently Friendship Is a Competitive Sport!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-27.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 26
+          "chapterCount": 27
         }
       ]
     }
