@@ -7898,9 +7898,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-66.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch67",
+              "number": "67",
+              "order": 67,
+              "title": "My Weekend Photography Challenge Has Begun, but Why Is Chloe Treating a Duck Like a Celebrity?!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-67.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 66
+          "chapterCount": 67
         }
       ]
     }
