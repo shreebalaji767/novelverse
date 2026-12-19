@@ -7556,9 +7556,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-28.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch29",
+              "number": "29",
+              "order": 29,
+              "title": "The Missing Drawing Boards Have Finally Received an Appointment, and I Am Not Emotionally Prepared!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-29.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 28
+          "chapterCount": 29
         }
       ]
     }
