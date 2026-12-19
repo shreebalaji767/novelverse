@@ -8042,9 +8042,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-82.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch83",
+              "number": "83",
+              "order": 83,
+              "title": "My Monday Quest Requires a Responsible Return to Work, but Apparently the Meeting Room Has Developed a Scheduling Personality!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-83.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 82
+          "chapterCount": 83
         }
       ]
     }
