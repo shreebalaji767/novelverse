@@ -7988,9 +7988,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-76.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch77",
+              "number": "77",
+              "order": 77,
+              "title": "My Tuesday Quest Requires a Productive Morning, but Apparently the System Has Classified a Missing Stapler as a Legendary Investigation!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-77.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 76
+          "chapterCount": 77
         }
       ]
     }
