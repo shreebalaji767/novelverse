@@ -7781,9 +7781,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-53.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch54",
+              "number": "54",
+              "order": 54,
+              "title": "My Sunday Is Supposed to Be a Rest Day, but Why Has My Sketchbook Developed an Entire Government?!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-54.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 53
+          "chapterCount": 54
         }
       ]
     }
