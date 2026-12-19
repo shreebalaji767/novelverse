@@ -7547,9 +7547,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-27.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch28",
+              "number": "28",
+              "order": 28,
+              "title": "The Monday Meeting Has Introduced a New Boss, and It's Called Decision Readiness!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-28.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 27
+          "chapterCount": 28
         }
       ]
     }
