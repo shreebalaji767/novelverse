@@ -7862,9 +7862,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-62.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch63",
+              "number": "63",
+              "order": 63,
+              "title": "My Tuesday Quest Requires Social Interaction, but Why Has Chloe Submitted a Challenge With No Clear Rules?!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-63.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 62
+          "chapterCount": 63
         }
       ]
     }
