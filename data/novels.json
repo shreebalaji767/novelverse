@@ -7565,9 +7565,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-29.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch30",
+              "number": "30",
+              "order": 30,
+              "title": "The Missing Drawing Boards Have Been Located, and Apparently Finding Them Is Only the Beginning!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-30.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 29
+          "chapterCount": 30
         }
       ]
     }
