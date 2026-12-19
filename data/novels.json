@@ -7889,9 +7889,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-65.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch66",
+              "number": "66",
+              "order": 66,
+              "title": "My Friday Quest Requires a Peaceful Evening, but Apparently Chloe Has Prepared an Entire Photography Production Schedule!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-66.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 65
+          "chapterCount": 66
         }
       ]
     }
