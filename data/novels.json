@@ -7835,9 +7835,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-59.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch60",
+              "number": "60",
+              "order": 60,
+              "title": "My Peaceful Saturday Shopping Trip Has Become a Three-Person Procurement War!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-60.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 59
+          "chapterCount": 60
         }
       ]
     }
