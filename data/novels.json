@@ -7610,9 +7610,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-34.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch35",
+              "number": "35",
+              "order": 35,
+              "title": "My Friends Said There Would Be No Competition, and Natalie Has Already Prepared a Scoring System!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-35.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 34
+          "chapterCount": 35
         }
       ]
     }
