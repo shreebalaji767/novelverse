@@ -36,15 +36,6 @@
       "volumeOrder": 1
     },
     {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-01",
-      "number": "01",
-      "order": 1,
-      "title": "The System Has Already Started Ruining My Academy Life",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-01.md",
-      "publishedAt": "2026-12-17",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
       "id": "superhero-association-thinks-im-a-villain-chapter-01",
       "number": "01",
       "order": 1,
@@ -95,15 +86,6 @@
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter",
       "volumeOrder": 1
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-02",
-      "number": "02",
-      "order": 2,
-      "title": "The Tsundere Has Declared War on My Lunch",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-02.md",
-      "publishedAt": "2026-12-17",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
     },
     {
       "id": "superhero-association-thinks-im-a-villain-chapter-02",
@@ -158,15 +140,6 @@
       "volumeOrder": 1
     },
     {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-03",
-      "number": "03",
-      "order": 3,
-      "title": "The Cold Prince Has a Very Annoying Clipboard",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-03.md",
-      "publishedAt": "2026-12-17",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
       "id": "superhero-association-thinks-im-a-villain-chapter-03",
       "number": "03",
       "order": 3,
@@ -217,15 +190,6 @@
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter",
       "volumeOrder": 1
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-04",
-      "number": "04",
-      "order": 4,
-      "title": "Why Is the Student Council President Inspecting Our Classroom?",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-04.md",
-      "publishedAt": "2026-12-17",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
     },
     {
       "id": "superhero-association-thinks-im-a-villain-chapter-04",
@@ -280,15 +244,6 @@
       "volumeOrder": 1
     },
     {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-05",
-      "number": "05",
-      "order": 5,
-      "title": "The Quiet Girl Has Been Hiding Something in Her Sketchbook",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-05.md",
-      "publishedAt": "2026-12-17",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
       "id": "superhero-association-thinks-im-a-villain-chapter-05",
       "number": "05",
       "order": 5,
@@ -339,15 +294,6 @@
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter",
       "volumeOrder": 1
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-06",
-      "number": "06",
-      "order": 6,
-      "title": "Someone Has Mistaken Our Group for a Couple's Club",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-06.md",
-      "publishedAt": "2026-12-17",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
     },
     {
       "id": "superhero-association-thinks-im-a-villain-chapter-06",
@@ -402,15 +348,6 @@
       "volumeOrder": 1
     },
     {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-07",
-      "number": "07",
-      "order": 7,
-      "title": "The Sunshine Boy Has a Dangerous Definition of Teamwork",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-07.md",
-      "publishedAt": "2026-12-17",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
       "id": "superhero-association-thinks-im-a-villain-chapter-07",
       "number": "07",
       "order": 7,
@@ -461,15 +398,6 @@
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter",
       "volumeOrder": 1
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-08",
-      "number": "08",
-      "order": 8,
-      "title": "The Kuudere Has Already Solved the Puzzle",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-08.md",
-      "publishedAt": "2026-12-17",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
     },
     {
       "id": "superhero-association-thinks-im-a-villain-chapter-08",
@@ -524,15 +452,6 @@
       "volumeOrder": 1
     },
     {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-09",
-      "number": "09",
-      "order": 9,
-      "title": "The Clumsy Girl Has Somehow Become Our Biggest Threat",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-09.md",
-      "publishedAt": "2026-12-17",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
       "id": "superhero-association-thinks-im-a-villain-chapter-09",
       "number": "09",
       "order": 9,
@@ -583,15 +502,6 @@
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter",
       "volumeOrder": 1
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-10",
-      "number": "10",
-      "order": 10,
-      "title": "The Academy's First Festival Rehearsal Is a Complete Disaster",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-10.md",
-      "publishedAt": "2026-12-17",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
     },
     {
       "id": "superhero-association-thinks-im-a-villain-chapter-10",
@@ -646,15 +556,6 @@
       "volumeOrder": 1
     },
     {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-11",
-      "number": "11",
-      "order": 11,
-      "title": "Isabelle Laurent Has a Problem With My Entire Existence",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-11.md",
-      "publishedAt": "2026-12-17",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
       "id": "superhero-association-thinks-im-a-villain-chapter-11",
       "number": "11",
       "order": 11,
@@ -705,15 +606,6 @@
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter",
       "volumeOrder": 1
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-12",
-      "number": "12",
-      "order": 12,
-      "title": "The Childhood Friend Has Arrived, and Nobody Asked Her to Be Subtle",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-12.md",
-      "publishedAt": "2026-12-17",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
     },
     {
       "id": "superhero-association-thinks-im-a-villain-chapter-12",
@@ -768,15 +660,6 @@
       "volumeOrder": 1
     },
     {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-13",
-      "number": "13",
-      "order": 13,
-      "title": "The Childhood Friend Knows Too Much, and I Would Like to File a Complaint",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-13.md",
-      "publishedAt": "2026-12-17",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
       "id": "superhero-association-thinks-im-a-villain-chapter-13",
       "number": "13",
       "order": 13,
@@ -827,15 +710,6 @@
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter",
       "volumeOrder": 1
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-14",
-      "number": "14",
-      "order": 14,
-      "title": "The Tsundere Has Challenged the Childhood Friend, and I Refuse to Be the Prize",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-14.md",
-      "publishedAt": "2026-12-17",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
     },
     {
       "id": "superhero-association-thinks-im-a-villain-chapter-14",
@@ -890,15 +764,6 @@
       "volumeOrder": 1
     },
     {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-15",
-      "number": "15",
-      "order": 15,
-      "title": "The Practice Exam Has Three Stages, and Apparently So Does My Patience",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-15.md",
-      "publishedAt": "2026-12-17",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
       "id": "superhero-association-thinks-im-a-villain-chapter-15",
       "novelId": "superhero-association-thinks-im-a-villain",
       "number": "15",
@@ -949,15 +814,6 @@
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter",
       "volumeOrder": 1
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-16",
-      "number": "16",
-      "order": 16,
-      "title": "The Popular Girl Smiles at Everyone, and I Am Starting to Understand Why That's Dangerous",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-16.md",
-      "publishedAt": "2026-12-17",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
     },
     {
       "id": "superhero-association-thinks-im-a-villain-chapter-16",
@@ -1012,15 +868,6 @@
       "volumeOrder": 1
     },
     {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-17",
-      "number": "17",
-      "order": 17,
-      "title": "The Mysterious Beauty Doesn't Talk Much, Which Makes Her More Difficult to Understand",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-17.md",
-      "publishedAt": "2026-12-17",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
       "id": "superhero-association-thinks-im-a-villain-chapter-17",
       "number": "17",
       "order": 17,
@@ -1071,15 +918,6 @@
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter",
       "volumeOrder": 1
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-18",
-      "number": "18",
-      "order": 18,
-      "title": "The Ojou-sama Has Invited Me to Tea, and I Suspect There Is a Trap",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-18.md",
-      "publishedAt": "2026-12-17",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
     },
     {
       "id": "superhero-association-thinks-im-a-villain-chapter-18",
@@ -1134,15 +972,6 @@
       "volumeOrder": 1
     },
     {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-19",
-      "number": "19",
-      "order": 19,
-      "title": "The Bad Boy Has a Reputation, and Apparently He Doesn't Want It",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-19.md",
-      "publishedAt": "2026-12-17",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
       "id": "superhero-association-thinks-im-a-villain-chapter-19",
       "number": "19",
       "order": 19,
@@ -1193,15 +1022,6 @@
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter",
       "volumeOrder": 1
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-20",
-      "number": "20",
-      "order": 20,
-      "title": "The First Arc of My Academy Life Is Ending, and the System Has Terrible News",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-20.md",
-      "publishedAt": "2026-12-17",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
     },
     {
       "id": "superhero-association-thinks-im-a-villain-chapter-20",
@@ -1256,15 +1076,6 @@
       "volumeOrder": 1
     },
     {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-21",
-      "number": "21",
-      "order": 21,
-      "title": "The Female Love Rival Has Appeared, and I Refuse to Participate in Her Competition",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-21.md",
-      "publishedAt": "2026-12-17",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
       "id": "superhero-association-thinks-im-a-villain-chapter-21",
       "number": "21",
       "order": 21,
@@ -1315,15 +1126,6 @@
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter",
       "volumeOrder": 1
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-22",
-      "number": "22",
-      "order": 22,
-      "title": "The Hopeless Romantic Has Fallen in Love With Someone He Hasn't Even Met",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-22.md",
-      "publishedAt": "2026-12-17",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
     },
     {
       "id": "superhero-association-thinks-im-a-villain-chapter-22",
@@ -1378,15 +1180,6 @@
       "volumeOrder": 1
     },
     {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-23",
-      "number": "23",
-      "order": 23,
-      "title": "The Flirt Knows Everyone's Name, and I Don't Trust His Memory",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-23.md",
-      "publishedAt": "2026-12-17",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
       "id": "superhero-association-thinks-im-a-villain-chapter-23",
       "number": "23",
       "order": 23,
@@ -1437,15 +1230,6 @@
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter",
       "volumeOrder": 1
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-24",
-      "number": "24",
-      "order": 24,
-      "title": "The Final Practice Is Somehow More Stressful Than the Actual Competition",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-24.md",
-      "publishedAt": "2026-12-17",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
     },
     {
       "id": "superhero-association-thinks-im-a-villain-chapter-24",
@@ -1500,15 +1284,6 @@
       "volumeOrder": 1
     },
     {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-25",
-      "number": "25",
-      "order": 25,
-      "title": "The Friendship Team Challenge Has Begun, and I Refuse to Let a Wooden Puzzle Defeat Me",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-25.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
       "id": "superhero-association-thinks-im-a-villain-chapter-25",
       "number": "25",
       "order": 25,
@@ -1559,15 +1334,6 @@
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter",
       "volumeOrder": 1
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-26",
-      "number": "26",
-      "order": 26,
-      "title": "The Friendship Mixer Has a Seating Arrangement, and I Already Suspect a Conspiracy",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-26.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
     },
     {
       "id": "superhero-association-thinks-im-a-villain-chapter-26",
@@ -1622,15 +1388,6 @@
       "volumeOrder": 1
     },
     {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-27",
-      "number": "27",
-      "order": 27,
-      "title": "The Festival Committee Has Lost My Materials, and Apparently I'm Responsible for Finding Them",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-27.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
       "id": "superhero-association-thinks-im-a-villain-chapter-27",
       "number": "27",
       "order": 27,
@@ -1681,15 +1438,6 @@
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter",
       "volumeOrder": 1
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-28",
-      "number": "28",
-      "order": 28,
-      "title": "The Festival Display Has a Scheduling Conflict, and Everyone Has a Different Solution",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-28.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
     },
     {
       "id": "superhero-association-thinks-im-a-villain-chapter-28",
@@ -1744,15 +1492,6 @@
       "volumeOrder": 1
     },
     {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-29",
-      "number": "29",
-      "order": 29,
-      "title": "Our Festival Display Is Finally Being Assembled, So Naturally Something Goes Wrong",
-      "path": "./chapters/my-romance-system-only-keeping-me-sane/chapter-29.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
       "id": "superhero-association-thinks-im-a-villain-chapter-29",
       "number": "29",
       "order": 29,
@@ -1803,15 +1542,6 @@
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter",
       "volumeOrder": 1
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-30",
-      "number": "30",
-      "order": 30,
-      "title": "The Festival Committee Has Approved Our Display, but Apparently That's Not the End",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-30.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
     },
     {
       "id": "superhero-association-thinks-im-a-villain-chapter-30",
@@ -1866,15 +1596,6 @@
       "volumeOrder": 1
     },
     {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-31",
-      "number": "31",
-      "order": 31,
-      "title": "The Festival Presentation Has Seven Speakers, and I Suspect We've Overcomplicated It",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-31.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
       "id": "superhero-association-thinks-im-a-villain-chapter-31",
       "number": "31",
       "order": 31,
@@ -1925,15 +1646,6 @@
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter",
       "volumeOrder": 1
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-32",
-      "number": "32",
-      "order": 32,
-      "title": "The Final Rehearsal Has One Rule: Nobody Is Allowed to Improvise",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-32.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
     },
     {
       "id": "superhero-association-thinks-im-a-villain-chapter-32",
@@ -1988,15 +1700,6 @@
       "volumeOrder": 1
     },
     {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-33",
-      "number": "33",
-      "order": 33,
-      "title": "The Festival Has Finally Begun, and I Only Wanted to Buy a Snack",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-33.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
       "id": "superhero-association-thinks-im-a-villain-chapter-33",
       "number": "33",
       "order": 33,
@@ -2047,15 +1750,6 @@
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter",
       "volumeOrder": 1
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-34",
-      "number": "34",
-      "order": 34,
-      "title": "The Festival Friendship Challenge Has Six Objects, and None of Them Make Sense",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-34.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
     },
     {
       "id": "superhero-association-thinks-im-a-villain-chapter-34",
@@ -2110,15 +1804,6 @@
       "volumeOrder": 1
     },
     {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-35",
-      "number": "35",
-      "order": 35,
-      "title": "The Communication Exercise Has Five Builders, One Instructor, and Absolutely No Room for Misunderstandings",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-35.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
       "id": "superhero-association-thinks-im-a-villain-chapter-35",
       "number": "35",
       "order": 35,
@@ -2169,15 +1854,6 @@
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter",
       "volumeOrder": 1
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-36",
-      "number": "36",
-      "order": 36,
-      "title": "I Helped Clean Up One Spilled Tray, and Somehow Became a Festival Volunteer",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-36.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
     },
     {
       "id": "superhero-association-thinks-im-a-villain-chapter-36",
@@ -2232,15 +1908,6 @@
       "volumeOrder": 1
     },
     {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-37",
-      "number": "37",
-      "order": 37,
-      "title": "I Promised to Do Absolutely Nothing Tomorrow, and the Academy Has Other Plans",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-37.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
       "id": "superhero-association-thinks-im-a-villain-chapter-37",
       "number": "37",
       "order": 37,
@@ -2291,15 +1958,6 @@
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter",
       "volumeOrder": 1
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-38",
-      "number": "38",
-      "order": 38,
-      "title": "The Festival's Closing Preparations Have Begun, and I Am Not Volunteering for Anything",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-38.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
     },
     {
       "id": "superhero-association-thinks-im-a-villain-chapter-38",
@@ -2354,15 +2012,6 @@
       "volumeOrder": 1
     },
     {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-39",
-      "number": "39",
-      "order": 39,
-      "title": "The Festival Is Finally Closing, and I Would Like to Return My Representative Badge",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-39.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
       "id": "superhero-association-thinks-im-a-villain-chapter-39",
       "number": "39",
       "order": 39,
@@ -2413,15 +2062,6 @@
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter",
       "volumeOrder": 1
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-40",
-      "number": "40",
-      "order": 40,
-      "title": "The Festival Is Over, So Why Has the Academy Given Me Another Responsibility?",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-40.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
     },
     {
       "id": "superhero-association-thinks-im-a-villain-chapter-40",
@@ -2476,15 +2116,6 @@
       "volumeOrder": 1
     },
     {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-41",
-      "number": "41",
-      "order": 41,
-      "title": "The Student Council Has Requested My Feedback, and I Am Beginning to Suspect a Conspiracy",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-41.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
       "id": "superhero-association-thinks-im-a-villain-chapter-41",
       "number": "41",
       "order": 41,
@@ -2537,15 +2168,6 @@
       "volumeOrder": 1
     },
     {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-42",
-      "number": "42",
-      "order": 42,
-      "title": "The Class Has Voted, and Somehow I Am Still the Representative",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-42.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
       "id": "superhero-association-thinks-im-a-villain-chapter-42",
       "number": "42",
       "order": 42,
@@ -2596,15 +2218,6 @@
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter",
       "volumeOrder": 1
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-43",
-      "number": "43",
-      "order": 43,
-      "title": "The Feedback Meeting Has Questions, and Apparently I Am Expected to Have Answers",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-43.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
     },
     {
       "id": "superhero-association-thinks-im-a-villain-chapter-43",
@@ -10488,510 +10101,6 @@
       "path": "chapters/empress-resigned-villainous-eldest-daughter/epilogue.md",
       "publishedAt": "2026-11-30",
       "novelId": "empress-resigned-villainous-eldest-daughter"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-44",
-      "number": "44",
-      "order": 44,
-      "title": "I Joined a Discussion Group, and Somehow Everyone Thinks I Have Organizational Skills",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-44.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-45",
-      "number": "45",
-      "order": 45,
-      "title": "I Was Asked About My Academic Interests, and Apparently “Sleeping” Was Not an Acceptable Answer",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-45.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-46",
-      "number": "46",
-      "order": 46,
-      "title": "I Only Wanted to Read a Book, but Apparently I Have Accidentally Started Research",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-46.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-47",
-      "number": "47",
-      "order": 47,
-      "title": "The Library Archive Has a Locked Cabinet, and I Am Beginning to Regret Being Curious",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-47.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-48",
-      "number": "48",
-      "order": 48,
-      "title": "My Research Requires Equipment, and Apparently the Academy Doesn't Hand Out Free Laboratories",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-48.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-49",
-      "number": "49",
-      "order": 49,
-      "title": "I Built a Tiny Room, and Now Everyone Wants to Know What's Happening Inside It",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-49.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-50",
-      "number": "50",
-      "order": 50,
-      "title": "The Professor Approved My Experiment, but Now I Have to Explain It to Other People",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-50.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-51",
-      "number": "51",
-      "order": 51,
-      "title": "The Exhibition Application Has Eight Sections, and I Only Wanted to Show a Tiny Room",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-51.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-52",
-      "number": "52",
-      "order": 52,
-      "title": "The System Has Mistaken Waiting for a Romantic Opportunity",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-52.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-53",
-      "number": "53",
-      "order": 53,
-      "title": "I Accepted a Mission About Patience, and Immediately Regretted It",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-53.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-54",
-      "number": "54",
-      "order": 54,
-      "title": "The Exhibition Committee Has Finally Replied, and I Was Not Emotionally Prepared",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-54.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-55",
-      "number": "55",
-      "order": 55,
-      "title": "My Display Summary Was Approved, but Apparently My Handwriting Wasn't",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-55.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-56",
-      "number": "56",
-      "order": 56,
-      "title": "The Academy Has Assigned Exhibition Spaces, and My Tiny Room Has Neighbors",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-56.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-57",
-      "number": "57",
-      "order": 57,
-      "title": "My Model Inspection Has a Safety Checklist, and Apparently I Am the Most Dangerous Part",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-57.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-58",
-      "number": "58",
-      "order": 58,
-      "title": "The Genius Gentleman Has a Mechanical Problem, and I Am Not Qualified to Fix It",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-58.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-59",
-      "number": "59",
-      "order": 59,
-      "title": "The Exhibition Schedule Has Finally Arrived, and Apparently I Have a Time Limit",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-59.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-60",
-      "number": "60",
-      "order": 60,
-      "title": "My First Exhibition Presentation Went Well, So Naturally Someone Asked a Question I Couldn't Answer",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-60.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-61",
-      "number": "61",
-      "order": 61,
-      "title": "The Exhibition Is Still Open, and Apparently Finishing My Presentation Doesn't Mean I Can Go Home",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-61.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-62",
-      "number": "62",
-      "order": 62,
-      "title": "I Went to Collect My Model, and Somehow Ended Up Reviewing Everyone Else's Work",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-62.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-63",
-      "number": "63",
-      "order": 63,
-      "title": "The Academy Has Announced a Quiet Week, and I Don't Trust It",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-63.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-64",
-      "number": "64",
-      "order": 64,
-      "title": "I Registered for One Activity, and Somehow My Friends Have Formed a Committee",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-64.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-65",
-      "number": "65",
-      "order": 65,
-      "title": "I Was Invited to a Reading Circle, Not a Philosophical Emergency",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-65.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-66",
-      "number": "66",
-      "order": 66,
-      "title": "I Attended a Discussion Forum and Somehow Escaped Without Becoming a Committee Member",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-66.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-67",
-      "number": "67",
-      "order": 67,
-      "title": "My Day Off Was Interrupted by Someone Who Needed Help Choosing a Book",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-67.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-68",
-      "number": "68",
-      "order": 68,
-      "title": "I Was Asked to Give Advice, Which Was Apparently More Dangerous Than Giving a Presentation",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-68.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-69",
-      "number": "69",
-      "order": 69,
-      "title": "The Cold Prince Asked for My Opinion, and I Immediately Suspected an Administrative Trap",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-69.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-70",
-      "number": "70",
-      "order": 70,
-      "title": "I Was Shown a New Courtyard Plan, and Somehow It Became a Lesson About Listening",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-70.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-71",
-      "number": "71",
-      "order": 71,
-      "title": "The Cold Prince Asked Me a Question That Had Nothing to Do with Student Council",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-71.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-72",
-      "number": "72",
-      "order": 72,
-      "title": "The System Found a Problem, and Unfortunately, It Wasn't Making One Up",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-72.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-73",
-      "number": "73",
-      "order": 73,
-      "title": "I Tried Having a Quiet Sunday, but Someone Asked Me to Make a Decision",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-73.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-74",
-      "number": "74",
-      "order": 74,
-      "title": "I Agreed to Read in the Gardens, and Apparently That Was a Significant Event",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-74.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-75",
-      "number": "75",
-      "order": 75,
-      "title": "The System Predicted an Awkward Encounter, but Forgot to Check the Weather",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-75.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-76",
-      "number": "76",
-      "order": 76,
-      "title": "I Went Shopping for an Umbrella and Somehow Became a Customer Service Consultant",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-76.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-77",
-      "number": "77",
-      "order": 77,
-      "title": "I Was Asked to Keep a Secret, and Apparently Everyone Has One",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-77.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-78",
-      "number": "78",
-      "order": 78,
-      "title": "I Was Asked to Join a Club, and the System Nearly Declared an International Incident",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-78.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-79",
-      "number": "79",
-      "order": 79,
-      "title": "I Thought the System Had Finally Learned to Be Quiet, but Then It Asked Me a Question",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-79.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-80",
-      "number": "80",
-      "order": 80,
-      "title": "I Asked the System Where It Came From, and It Gave Me the Least Helpful Answer Possible",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-80.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-81",
-      "number": "81",
-      "order": 81,
-      "title": "I Was Trying to Ignore a Mystery, but Apparently the Mystery Had Other Plans",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-81.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-82",
-      "number": "82",
-      "order": 82,
-      "title": "I Requested an Old Archive Register, and Apparently That Was Enough to Make Everyone Suspicious",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-82.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-83",
-      "number": "83",
-      "order": 83,
-      "title": "The Archive Office Found My Record, but Unfortunately It Found Several Others Too",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-83.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-84",
-      "number": "84",
-      "order": 84,
-      "title": "I Opened an Old Register, and Apparently My Academy Has Been Keeping Secrets for Decades",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-84.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-85",
-      "number": "85",
-      "order": 85,
-      "title": "I Was Invited to a Quiet Afternoon, and Apparently That Was More Difficult Than an Archive Investigation",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-85.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-86",
-      "number": "86",
-      "order": 86,
-      "title": "I Wasn't Waiting for an Answer, but Apparently Everyone Else Was",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-86.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-87",
-      "number": "87",
-      "order": 87,
-      "title": "I Was Asked to Give Advice, but Apparently I Wasn't Allowed to Make the Decision",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-87.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-88",
-      "number": "88",
-      "order": 88,
-      "title": "I Was Told to Enjoy My Weekend, but Apparently the Academy Had Other Plans",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-88.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-89",
-      "number": "89",
-      "order": 89,
-      "title": "I Wasn't Invited to the Family Meeting, but Apparently I Was Still Thinking About It",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-89.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-90",
-      "number": "90",
-      "order": 90,
-      "title": "I Went to the Archive for an Index, and Apparently Found a Much Bigger Question",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-90.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-91",
-      "number": "91",
-      "order": 91,
-      "title": "I Was Trying to Have a Normal Tuesday, but Apparently My Friends Had Other Plans",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-91.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-92",
-      "number": "92",
-      "order": 92,
-      "title": "I Agreed to Have Tea with the Cold Prince, and Apparently That Wasn't the Most Important Thing Happening This Week",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-92.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-93",
-      "number": "93",
-      "order": 93,
-      "title": "I Thought the Week Would Finally Become Ordinary, but Apparently Everyone Had Plans",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-93.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-94",
-      "number": "94",
-      "order": 94,
-      "title": "I Was Looking Forward to Wednesday, Which Was Probably the Most Dangerous Development of All",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-94.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-95",
-      "number": "95",
-      "order": 95,
-      "title": "The Writing Circle Finally Opened Its Doors, and I Discovered That Listening Was Harder Than I Expected",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-95.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-96",
-      "number": "96",
-      "order": 96,
-      "title": "I Was Asked Whether I Was Happy, and Apparently That Was a Difficult Question",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-96.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-97",
-      "number": "97",
-      "order": 97,
-      "title": "I Thought I Had Finally Found My Place, but Apparently There Was Still One Thing I Didn't Understand",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-97.md",
-      "publishedAt": "2026-12-18",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-98",
-      "number": "98",
-      "order": 98,
-      "title": "I Was Beginning to Wonder Whether the System Had Always Been This Quiet",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-98.md",
-      "publishedAt": "2026-12-19",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
-    },
-    {
-      "id": "my-romance-system-only-one-keeping-me-sane-chapter-99",
-      "number": "99",
-      "order": 99,
-      "title": "I Asked Where the System Came From, and This Time I Could Not Avoid the Answer",
-      "path": "./chapters/my-romance-system-only-one-keeping-me-sane/chapter-99.md",
-      "publishedAt": "2026-12-19",
-      "novelId": "my-romance-system-only-one-keeping-me-sane"
     }
   ],
   "updatedAt": "2026-12-19"
