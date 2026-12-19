@@ -8033,9 +8033,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-81.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch82",
+              "number": "82",
+              "order": 82,
+              "title": "My Sunday Quest Requires a Peaceful Day at Home, but Apparently My Sketchbook Has Started Hiring Potato Employees!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-82.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 81
+          "chapterCount": 82
         }
       ]
     }
