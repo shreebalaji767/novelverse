@@ -7583,9 +7583,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-31.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch32",
+              "number": "32",
+              "order": 32,
+              "title": "Natalie Said It Was Just a Walk, So Why Has She Brought a Stopwatch?!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-32.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 31
+          "chapterCount": 32
         }
       ]
     }
