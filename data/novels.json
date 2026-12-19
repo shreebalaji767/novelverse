@@ -7718,9 +7718,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-46.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch47",
+              "number": "47",
+              "order": 47,
+              "title": "My First Official Weekend Expedition Has Five Participants, One Suspicious Dog, and Absolutely No Administrative Documents!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-47.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 46
+          "chapterCount": 47
         }
       ]
     }
