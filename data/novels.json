@@ -7754,9 +7754,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-50.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch51",
+              "number": "51",
+              "order": 51,
+              "title": "My Thursday Assignment Is to Prepare a Planning Review, but Apparently Everyone Has a Different Definition of the Word “Ready”!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-51.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 50
+          "chapterCount": 51
         }
       ]
     }
