@@ -7502,9 +7502,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-22.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch23",
+              "number": "23",
+              "order": 23,
+              "title": "My Cardboard Employee Has Been Fired, but Apparently I Still Have to Prepare a Workshop!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-23.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 22
+          "chapterCount": 23
         }
       ]
     }
