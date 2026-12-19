@@ -7385,9 +7385,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-09.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch10",
+              "number": "10",
+              "order": 10,
+              "title": "The Ice Queen Has Arrived, and My Five Slides Are Under Legal Investigation!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-10.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 9
+          "chapterCount": 10
         }
       ]
     }
