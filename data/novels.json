@@ -7628,9 +7628,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-36.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch37",
+              "number": "37",
+              "order": 37,
+              "title": "Saturday's Art Afternoon Has Begun, and Natalie Has Brought a Timer, a Score Sheet, and Absolutely No Competition!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-37.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 36
+          "chapterCount": 37
         }
       ]
     }
