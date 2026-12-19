@@ -7772,9 +7772,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-52.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch53",
+              "number": "53",
+              "order": 53,
+              "title": "Chloe Promised Me a Paperwork-Free Saturday, but Why Is Our Recreational Activity Starting With a Competitive Shopping Challenge?!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-53.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 52
+          "chapterCount": 53
         }
       ]
     }
