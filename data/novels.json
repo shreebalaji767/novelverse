@@ -7907,9 +7907,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-67.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch68",
+              "number": "68",
+              "order": 68,
+              "title": "My Sunday Quest Requires Absolute Relaxation, but Chloe Has Apparently Discovered the Concept of a Second Competition!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-68.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 67
+          "chapterCount": 68
         }
       ]
     }
