@@ -7394,9 +7394,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-10.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch11",
+              "number": "11",
+              "order": 11,
+              "title": "The Resource Inventory Is Missing, and Apparently I'm Now a Detective!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-11.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 10
+          "chapterCount": 11
         }
       ]
     }
