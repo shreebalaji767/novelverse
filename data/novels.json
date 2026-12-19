@@ -7367,9 +7367,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-07.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch08",
+              "number": "08",
+              "order": 8,
+              "title": "My Presentation Review Has Turned Into a Battle Against Forty-Seven Animations!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-08.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 7
+          "chapterCount": 8
         }
       ]
     }
