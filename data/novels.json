@@ -7466,9 +7466,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-18.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch19",
+              "number": "19",
+              "order": 19,
+              "title": "The Feasibility Review Has Begun, and Nobody Is Allowed to Approve Anything Without Evidence!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-19.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 18
+          "chapterCount": 19
         }
       ]
     }
