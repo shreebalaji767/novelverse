@@ -7871,9 +7871,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-63.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch64",
+              "number": "64",
+              "order": 64,
+              "title": "My Wednesday Quest Requires Me to Organize a Simple List, but Apparently the Potato Photography Committee Has Expanded!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-64.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 63
+          "chapterCount": 64
         }
       ]
     }
