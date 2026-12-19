@@ -7358,9 +7358,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-06.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch07",
+              "number": "07",
+              "order": 7,
+              "title": "The System Has Given Me Five Slides. I Require Five Business Days to Recover!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-07.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 6
+          "chapterCount": 7
         }
       ]
     }
