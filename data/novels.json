@@ -7799,9 +7799,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-55.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch56",
+              "number": "56",
+              "order": 56,
+              "title": "My Activity Comparison Template Is Supposed to Be Simple, but Apparently Even Two Paper Crafts Need a Full Investigation!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-56.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 55
+          "chapterCount": 56
         }
       ]
     }
