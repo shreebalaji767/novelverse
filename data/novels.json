@@ -7700,9 +7700,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-44.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch45",
+              "number": "45",
+              "order": 45,
+              "title": "My First Week as a Coordinator Hasn't Even Started, and Natalie Has Already Scheduled a Walking Expedition!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-45.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 44
+          "chapterCount": 45
         }
       ]
     }
