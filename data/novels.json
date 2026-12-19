@@ -7322,9 +7322,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-02.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch03",
+              "number": "03",
+              "order": 3,
+              "title": "I Need an Outfit Worthy of an SSS-Rank Character!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-03.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 2
+          "chapterCount": 3
         }
       ]
     }
