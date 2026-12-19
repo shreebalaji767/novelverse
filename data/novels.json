@@ -7880,9 +7880,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-64.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch65",
+              "number": "65",
+              "order": 65,
+              "title": "My Thursday Is Supposed to Be a Normal Workday, but Chloe Has Apparently Discovered the Concept of Photography Equipment!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-65.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 64
+          "chapterCount": 65
         }
       ]
     }
