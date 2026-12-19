@@ -7664,9 +7664,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-40.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch41",
+              "number": "41",
+              "order": 41,
+              "title": "My Job Description Has Five Unanswered Questions, and Apparently I'm Supposed to Negotiate Like a Professional!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-41.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 40
+          "chapterCount": 41
         }
       ]
     }
