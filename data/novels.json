@@ -7475,9 +7475,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-19.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch20",
+              "number": "20",
+              "order": 20,
+              "title": "I Only Agreed to Drink Coffee, So Why Am I Being Asked to Sign a Waiver?!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-20.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 19
+          "chapterCount": 20
         }
       ]
     }
