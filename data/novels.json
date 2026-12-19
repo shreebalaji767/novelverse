@@ -7331,9 +7331,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-03.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch04",
+              "number": "04",
+              "order": 4,
+              "title": "My First Professional Quest Has Somehow Become an Administrative Nightmare!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-04.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 3
+          "chapterCount": 4
         }
       ]
     }
