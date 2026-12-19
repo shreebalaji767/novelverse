@@ -7979,9 +7979,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-75.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch76",
+              "number": "76",
+              "order": 76,
+              "title": "My Monday Quest Requires a Productive Return to Work, but Apparently the Reception Desk Has Become a Lost-and-Found Investigation Bureau!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-76.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 75
+          "chapterCount": 76
         }
       ]
     }
