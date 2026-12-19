@@ -7511,9 +7511,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-23.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch24",
+              "number": "24",
+              "order": 24,
+              "title": "The Missing Drawing Boards Have Become a Historical Mystery, and My Assistant Is Made of Cardboard!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-24.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 23
+          "chapterCount": 24
         }
       ]
     }
