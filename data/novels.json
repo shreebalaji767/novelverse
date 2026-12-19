@@ -7403,9 +7403,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-11.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch12",
+              "number": "12",
+              "order": 12,
+              "title": "The Chairs Have Formed an Alliance, and I Am Their Unfortunate Negotiator!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-12.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 11
+          "chapterCount": 12
         }
       ]
     }
