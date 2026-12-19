@@ -7853,9 +7853,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-61.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch62",
+              "number": "62",
+              "order": 62,
+              "title": "My Monday Morning Quest Has a Hidden Difficulty Modifier, and Apparently My Office Chair Is the Final Boss!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-62.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 61
+          "chapterCount": 62
         }
       ]
     }
