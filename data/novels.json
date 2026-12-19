@@ -7673,9 +7673,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-41.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch42",
+              "number": "42",
+              "order": 42,
+              "title": "Natalie Has Prepared a Shopping Spreadsheet, and I Am Beginning to Fear the Power of Four Columns!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-42.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 41
+          "chapterCount": 42
         }
       ]
     }
