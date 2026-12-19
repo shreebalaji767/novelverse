@@ -7376,9 +7376,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-08.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch09",
+              "number": "09",
+              "order": 9,
+              "title": "My Final Rehearsal Has Become an Interrogation by My Own Notebook!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-09.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 8
+          "chapterCount": 9
         }
       ]
     }
