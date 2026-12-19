@@ -7349,9 +7349,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-05.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch06",
+              "number": "06",
+              "order": 6,
+              "title": "I Was Assigned to a Children's Art Workshop. Why Does It Feel Like a Disaster Management Exercise?!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-06.md",
+              "publishedAt": "2026-12-19"
             }
           ],
-          "chapterCount": 5
+          "chapterCount": 6
         }
       ]
     }
