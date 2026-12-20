@@ -8078,9 +8078,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-86.md",
               "publishedAt": "2026-12-20"
+            },
+            {
+              "id": "my-system-v1-ch87",
+              "number": "87",
+              "order": 87,
+              "title": "My Friday Quest Requires a Simple Weekly Report, but Apparently My Lunch Has Been Mistaken for an Official Departmental Asset!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-87.md",
+              "publishedAt": "2026-12-20"
             }
           ],
-          "chapterCount": 86
+          "chapterCount": 87
         }
       ]
     }
