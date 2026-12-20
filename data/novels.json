@@ -8123,9 +8123,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-91.md",
               "publishedAt": "2026-12-20"
+            },
+            {
+              "id": "my-system-v1-ch92",
+              "number": "92",
+              "order": 92,
+              "title": "My Thursday Quest Requires Me to Check a Simple Storage Record, but Apparently Someone Has Been Keeping Track of Empty Boxes Like They're Family Heirlooms!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-92.md",
+              "publishedAt": "2026-12-20"
             }
           ],
-          "chapterCount": 91
+          "chapterCount": 92
         }
       ]
     }
