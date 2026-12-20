@@ -8105,9 +8105,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-89.md",
               "publishedAt": "2026-12-20"
+            },
+            {
+              "id": "my-system-v1-ch90",
+              "number": "90",
+              "order": 90,
+              "title": "My Monday Quest Requires a Normal Return to Work, but Apparently the Office Has Developed a Mysterious Attachment to One Particular Stapler!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-90.md",
+              "publishedAt": "2026-12-20"
             }
           ],
-          "chapterCount": 89
+          "chapterCount": 90
         }
       ]
     }
