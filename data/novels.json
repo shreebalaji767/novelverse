@@ -8132,9 +8132,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-92.md",
               "publishedAt": "2026-12-20"
+            },
+            {
+              "id": "my-system-v1-ch93",
+              "number": "93",
+              "order": 93,
+              "title": "My Friday Quest Requires One Accurate Weekly Summary, but Apparently Two Documents Have Decided They Are Both the Original!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-93.md",
+              "publishedAt": "2026-12-20"
             }
           ],
-          "chapterCount": 92
+          "chapterCount": 93
         }
       ]
     }
