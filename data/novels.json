@@ -8114,9 +8114,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-90.md",
               "publishedAt": "2026-12-20"
+            },
+            {
+              "id": "my-system-v1-ch91",
+              "number": "91",
+              "order": 91,
+              "title": "My Tuesday Quest Requires Me to Review a Simple Notice, but Apparently One Missing Word Has Caused an Entire Committee to Panic!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-91.md",
+              "publishedAt": "2026-12-20"
             }
           ],
-          "chapterCount": 90
+          "chapterCount": 91
         }
       ]
     }
