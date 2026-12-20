@@ -10101,7 +10101,16 @@
       "path": "chapters/empress-resigned-villainous-eldest-daughter/epilogue.md",
       "publishedAt": "2026-11-30",
       "novelId": "empress-resigned-villainous-eldest-daughter"
+    },
+    {
+      "id": "worlds-strongest-hero-quiet-life-chapter-01",
+      "number": "01",
+      "order": 1,
+      "title": "My Grocery Shopping Has Become a National Emergency",
+      "path": "./chapters/worlds-strongest-hero-quiet-life/chapter-01.md",
+      "publishedAt": "2026-12-20",
+      "novelId": "worlds-strongest-hero-quiet-life"
     }
   ],
-  "updatedAt": "2026-12-19"
+  "updatedAt": "2026-12-20"
 }
