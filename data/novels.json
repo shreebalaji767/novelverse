@@ -8159,9 +8159,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-95.md",
               "publishedAt": "2026-12-20"
+            },
+            {
+              "id": "my-system-v1-ch96",
+              "number": "96",
+              "order": 96,
+              "title": "My Monday Quest Requires a Normal Return to Work, but Apparently Someone Has Delivered a Mystery Box to Reception!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-96.md",
+              "publishedAt": "2026-12-20"
             }
           ],
-          "chapterCount": 95
+          "chapterCount": 96
         }
       ]
     }
