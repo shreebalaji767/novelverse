@@ -8096,9 +8096,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-88.md",
               "publishedAt": "2026-12-20"
+            },
+            {
+              "id": "my-system-v1-ch89",
+              "number": "89",
+              "order": 89,
+              "title": "My Sunday Quest Requires a Peaceful Day at Home, but Apparently One Missing Button Can Turn My Entire Wardrobe Into an Investigation Site!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-89.md",
+              "publishedAt": "2026-12-20"
             }
           ],
-          "chapterCount": 88
+          "chapterCount": 89
         }
       ]
     }
