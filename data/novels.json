@@ -8060,9 +8060,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-84.md",
               "publishedAt": "2026-12-20"
+            },
+            {
+              "id": "my-system-v1-ch85",
+              "number": "85",
+              "order": 85,
+              "title": "My Wednesday Quest Requires Me to Prepare for Tomorrow's Inspection, but Apparently a Missing Chair Has Become a Matter of Institutional Importance!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-85.md",
+              "publishedAt": "2026-12-20"
             }
           ],
-          "chapterCount": 84
+          "chapterCount": 85
         }
       ]
     }
