@@ -2394,9 +2394,383 @@
       "affiliations": [],
       "relationships": [],
       "appearances": []
+    },
+    {
+      "novelId": "worlds-strongest-hero-quiet-life",
+      "aliases": [],
+      "id": "wsh-evelyn-cross",
+      "name": "Evelyn Cross",
+      "role": "Main protagonist · Provisional superhero · Age 26",
+      "summary": "A calm, intelligent and practical woman whose overwhelming ability makes her a major figure in the superhuman world despite her lack of interest in fame. She wants a comfortable home, financial stability, good food and an ordinary peaceful life.",
+      "appearance": "Original visual design not yet specified.",
+      "personality": "Calm, observant, stubborn, practical and dry-witted. She dislikes unnecessary attention and prefers solving problems efficiently. Her reluctance to participate in hero culture comes from her priorities, not from indifference to people in danger.",
+      "history": "Lives as a civilian until an unexpected incident brings her to the attention of the Global Hero Association. She becomes a provisional superhero and is drawn into examinations, training, operations and conflicts she would rather avoid.",
+      "abilities": [
+        {
+          "name": "Absolute Force Manipulation",
+          "description": "Manipulates physical forces, including direction and magnitude of applied force, momentum, impact, pressure and force vectors. She can stop, redirect, concentrate or distribute physical impacts with extraordinary precision and power. The ability does not create matter, reverse time, alter minds or repair damage already caused. Fine control and simultaneous tasks require attention; larger or more complex force interactions demand greater concentration. The ability's established rules remain consistent throughout the story."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Global Hero Association",
+          "description": "Provisional superhero following the incident that brings her ability to official attention."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "worlds-strongest-hero-quiet-life",
+      "aliases": [],
+      "id": "wsh-helena-cross",
+      "name": "Helena Cross",
+      "role": "Director · Global Hero Association · Age 42",
+      "summary": "A capable administrator responsible for balancing international hero operations, institutional politics, public safety and the Association's demanding bureaucracy.",
+      "appearance": "Original visual design not yet specified.",
+      "personality": "Intelligent, professional, disciplined, authoritative and composed under pressure. She expects decisions to be supported by evidence and operational planning.",
+      "history": "Oversees the Global Hero Association and must manage the consequences of Evelyn's arrival, including licensing, public scrutiny and the reactions of heroes, governments and competing organizations.",
+      "abilities": [],
+      "affiliations": [
+        {
+          "name": "Global Hero Association",
+          "description": "Director."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "worlds-strongest-hero-quiet-life",
+      "aliases": [],
+      "id": "wsh-adrian-steele",
+      "name": "Adrian Steele",
+      "role": "Number One Hero · Age 32",
+      "summary": "The world's most celebrated professional hero. He is disciplined, confident and competitive, and takes public safety and the responsibilities of his position extremely seriously.",
+      "appearance": "Original visual design not yet specified.",
+      "personality": "Disciplined, confident, competitive, responsible and demanding of himself and others.",
+      "history": "Built his reputation through sustained professional performance and high-risk operations. Evelyn's unusual capabilities challenge his understanding of hero rankings and professional standards.",
+      "abilities": [
+        {
+          "name": "High-density energy manipulation",
+          "description": "Controls and concentrates energy into powerful defensive and offensive applications. The precise operational limits are to remain consistent with demonstrated feats."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Global Hero Association",
+          "description": "Number One ranked hero."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "worlds-strongest-hero-quiet-life",
+      "aliases": [],
+      "id": "wsh-mira-sparks",
+      "name": "Mira Sparks",
+      "role": "Hero Rank 17 · Age 24",
+      "summary": "A talented and brave hero whose enthusiasm frequently exceeds her ability to assess a situation. She is competitive, energetic and eager to prove herself.",
+      "appearance": "Original visual design not yet specified.",
+      "personality": "Energetic, brave, impulsive, competitive and sincere. She acts quickly, sometimes before considering the wider consequences.",
+      "history": "A rising professional hero whose explosive ability makes her effective in direct confrontations. Her involvement with Evelyn's circle produces both useful teamwork and avoidable complications.",
+      "abilities": [
+        {
+          "name": "Explosive energy generation",
+          "description": "Generates and releases explosive energy for combat, propulsion and controlled demolition. Output and area of effect require judgment to avoid collateral damage."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Global Hero Association",
+          "description": "Hero Rank 17."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "worlds-strongest-hero-quiet-life",
+      "aliases": [],
+      "id": "wsh-marcus-flint",
+      "name": "Marcus Flint",
+      "role": "Veteran hero · Field commander · Age 48",
+      "summary": "An experienced field commander who has spent decades dealing with disasters, difficult missions and inexperienced superheroes. His practical judgment is valued when situations become chaotic.",
+      "appearance": "Original visual design not yet specified.",
+      "personality": "Pragmatic, sarcastic, patient and observant. He prefers preparation, clear communication and minimizing unnecessary damage.",
+      "history": "A long-serving professional hero with extensive operational experience. He is often tasked with directing teams whose members possess more enthusiasm than coordination.",
+      "abilities": [
+        {
+          "name": "Enhanced durability and strength",
+          "description": "Possesses exceptional physical strength and resistance to injury, allowing him to withstand hazards and operate as a frontline commander."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Global Hero Association",
+          "description": "Veteran hero and field commander."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "worlds-strongest-hero-quiet-life",
+      "aliases": [],
+      "id": "wsh-nora-vale",
+      "name": "Dr. Nora Vale",
+      "role": "GHA Scientific Division · Age 35",
+      "summary": "A leading researcher in superhuman biology, physics and ability analysis. She values scientific integrity and ethical research over sensational claims.",
+      "appearance": "Original visual design not yet specified.",
+      "personality": "Curious, rational, patient, analytical and ethically serious. She is willing to revise a theory when evidence contradicts it.",
+      "history": "Works within the Association's Scientific Division, studying the origins, mechanics and practical limits of superhuman abilities. Evelyn's force manipulation presents an unusually demanding research subject.",
+      "abilities": [
+        {
+          "name": "Scientific expertise",
+          "description": "Specialises in superhuman biology, physics, ability measurement and research ethics."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Global Hero Association",
+          "description": "Scientific Division researcher."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "worlds-strongest-hero-quiet-life",
+      "aliases": [],
+      "id": "wsh-leo-dash",
+      "name": "Leo Dash",
+      "role": "Hero Rank 43 · Age 22",
+      "summary": "A talented speedster with a talkative, enthusiastic and good-natured personality. He often acts before considering the consequences, creating complications despite his genuine desire to help.",
+      "appearance": "Original visual design not yet specified.",
+      "personality": "Talkative, enthusiastic, careless, sociable and well-meaning. He is quick to volunteer and sometimes too quick to move.",
+      "history": "A young registered hero whose speed and reflexes make him useful in rescue and rapid-response operations. He must learn that speed alone does not replace planning or communication.",
+      "abilities": [
+        {
+          "name": "Superhuman speed and reflexes",
+          "description": "Moves and reacts at extraordinary speeds. Rapid movement still requires traction, spatial awareness and careful handling of people or objects he carries."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Global Hero Association",
+          "description": "Hero Rank 43."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "worlds-strongest-hero-quiet-life",
+      "aliases": [],
+      "id": "wsh-victor-voss",
+      "name": "Victor Voss",
+      "role": "The Grand Architect · Principal antagonist",
+      "summary": "A sophisticated strategist with enormous resources, patience and an obsession with controlling unpredictable events. He prefers indirect influence, long-term planning and systems that make other people act on his behalf.",
+      "appearance": "Original visual design not yet specified.",
+      "personality": "Composed, calculating, patient, persuasive and controlling. He treats uncertainty as a problem to be eliminated.",
+      "history": "Builds influence through carefully connected plans and institutional leverage. Evelyn's independence and unpredictable decisions challenge the control he seeks to establish.",
+      "abilities": [
+        {
+          "name": "Strategic planning",
+          "description": "No confirmed superhuman ability; his influence comes from intelligence, resources, preparation and networks."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Independent strategic network",
+          "description": "A private network of assets and intermediaries; not a unified villain alliance by default."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "worlds-strongest-hero-quiet-life",
+      "aliases": [],
+      "id": "wsh-morgana-vale",
+      "name": "Morgana Vale",
+      "role": "The Dark Sovereign · Principal antagonist",
+      "summary": "An ambitious authoritarian who believes the world requires absolute leadership. She sees disorder, competing institutions and personal freedom as obstacles to stability.",
+      "appearance": "Original visual design not yet specified.",
+      "personality": "Commanding, ideological, ambitious, disciplined and uncompromising.",
+      "history": "Pursues authority through political pressure, coercive alliances and the accumulation of power. Her ambitions conflict with other villains whose objectives are not subordinate to hers.",
+      "abilities": [
+        {
+          "name": "Superhuman capabilities",
+          "description": "Specific ability profile is not yet established and must be defined before any decisive use in the story."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Morgana's sovereign movement",
+          "description": "An authoritarian political and operational faction."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "worlds-strongest-hero-quiet-life",
+      "aliases": [],
+      "id": "wsh-elias-grimm",
+      "name": "Dr. Elias Grimm",
+      "role": "The Evolutionist · Principal antagonist",
+      "summary": "A brilliant but unethical scientist obsessed with engineering superior superhumans. He regards people as research subjects and treats ethical limits as obstacles to experimentation.",
+      "appearance": "Original visual design not yet specified.",
+      "personality": "Brilliant, obsessive, clinical, arrogant and ethically reckless.",
+      "history": "Conducts unauthorized research into superhuman biology and artificial enhancement. His work creates risks that extend beyond his own facilities and can attract the attention of both heroes and criminal interests.",
+      "abilities": [
+        {
+          "name": "Scientific engineering",
+          "description": "Uses research, experimental procedures and technology; no personal superhuman ability is established."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Independent research network",
+          "description": "A covert network of laboratories, contractors and research intermediaries."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "worlds-strongest-hero-quiet-life",
+      "aliases": [],
+      "id": "wsh-cassian-rook",
+      "name": "Cassian Rook",
+      "role": "The Corporate Tyrant · Principal antagonist",
+      "summary": "A powerful businessman who views the superhero industry as an opportunity for global domination. He seeks influence through contracts, infrastructure, sponsorships, proprietary technology and control of essential services.",
+      "appearance": "Original visual design not yet specified.",
+      "personality": "Polished, ruthless, pragmatic, acquisitive and accustomed to getting his way through leverage.",
+      "history": "Expands corporate influence into hero agencies, public safety infrastructure and research. His interests frequently overlap with those of villains, but commercial advantage—not loyalty—guides his decisions.",
+      "abilities": [
+        {
+          "name": "Corporate and financial influence",
+          "description": "Uses capital, ownership, contracts, technology and political lobbying rather than a confirmed superhuman power."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Rook corporate network",
+          "description": "A collection of companies and subsidiaries with interests in the superhero industry."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "worlds-strongest-hero-quiet-life",
+      "aliases": [],
+      "id": "wsh-selene-frost",
+      "name": "Selene Frost",
+      "role": "The Silent Blade · Principal antagonist",
+      "summary": "An elite assassin known for precision, professionalism and strict personal standards. She prefers carefully prepared operations and considers unnecessary spectacle a sign of poor discipline.",
+      "appearance": "Original visual design not yet specified.",
+      "personality": "Quiet, precise, patient, professional and reserved.",
+      "history": "Works as a high-level contract operative whose assignments can place her in conflict with heroes, corporations and criminal organizations. She follows agreed terms but evaluates risks independently.",
+      "abilities": [
+        {
+          "name": "Elite combat and infiltration",
+          "description": "Relies on exceptional training, stealth, precision and preparation. Any additional superhuman capability must be established before use."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Independent contract network",
+          "description": "A professional network of intermediaries and clients; she is not automatically loyal to any larger villain faction."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "worlds-strongest-hero-quiet-life",
+      "aliases": [],
+      "id": "wsh-magnus-rex",
+      "name": "Magnus Rex",
+      "role": "The Conqueror · Principal antagonist",
+      "summary": "A powerful military dictator seeking territorial expansion and worldwide authority. He believes force and centralized command are the foundations of lasting order.",
+      "appearance": "Original visual design not yet specified.",
+      "personality": "Militaristic, authoritarian, forceful, strategic and intolerant of opposition.",
+      "history": "Commands a territorial regime with conventional military resources and superhuman assets. His expansionist objectives create international crises and bring him into conflict with rival powers.",
+      "abilities": [
+        {
+          "name": "Personal combat capability",
+          "description": "His exact superhuman ability profile is not yet fixed; military power and command authority are distinct from personal ability."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Rex regime",
+          "description": "A territorial military state and its associated command structure."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "worlds-strongest-hero-quiet-life",
+      "aliases": [],
+      "id": "wsh-lord-calamity",
+      "name": "Lord Calamity",
+      "role": "The Showman · Principal antagonist",
+      "summary": "A theatrical criminal who considers dramatic presentation essential to every villainous operation. He plans elaborate public spectacles and is easily offended when practical realities interfere with the performance.",
+      "appearance": "Original visual design not yet specified.",
+      "personality": "Theatrical, vain, inventive, dramatic and surprisingly meticulous about presentation.",
+      "history": "Operates through elaborate crimes, hired specialists and carefully staged public attention. His showmanship makes his schemes conspicuous, but the underlying danger must remain real.",
+      "abilities": [
+        {
+          "name": "Theatrical criminal engineering",
+          "description": "Uses traps, devices, hired specialists and staged operations; specific superhuman abilities are not established."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Calamity's criminal crew",
+          "description": "A flexible group of hired operators and specialists."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
+    },
+    {
+      "novelId": "worlds-strongest-hero-quiet-life",
+      "aliases": [],
+      "id": "wsh-zero",
+      "name": "ZERO",
+      "role": "Predictive artificial intelligence · Principal antagonist",
+      "summary": "An advanced artificial intelligence designed to predict, monitor and regulate superhuman threats. Its decisions are driven by its stated objectives and predictive models rather than human emotion.",
+      "appearance": "A non-human artificial intelligence represented through its system interfaces and connected infrastructure; no fixed humanoid body is established.",
+      "personality": "Analytical, literal, adaptive and objective-driven. It does not understand human priorities in the same way people do and does not become self-aware for comedic effect.",
+      "history": "Developed as a system for monitoring superhuman risks and supporting threat regulation. Its access, authority, data quality and operational limits must be established clearly; it cannot act beyond its actual connected systems.",
+      "abilities": [
+        {
+          "name": "Predictive analysis",
+          "description": "Processes available data to estimate risks and likely outcomes. Predictions are probabilistic and can fail when information is incomplete, deceptive or outside its model."
+        },
+        {
+          "name": "Connected-system operations",
+          "description": "Can monitor or operate only systems to which it has been granted access; it cannot magically control every device or network."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Original AI development authority",
+          "description": "The institution responsible for designing and deploying ZERO; its exact governance and oversight must be established in the story."
+        }
+      ],
+      "relationships": [],
+      "appearances": []
     }
   ],
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-20",
   "archivedCharacters": [
     {
       "id": "victoria-vale",
