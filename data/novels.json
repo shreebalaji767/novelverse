@@ -8087,9 +8087,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-87.md",
               "publishedAt": "2026-12-20"
+            },
+            {
+              "id": "my-system-v1-ch88",
+              "number": "88",
+              "order": 88,
+              "title": "My Saturday Quest Requires a Relaxing Walk Through a Craft Market, but Apparently Potato-Shaped Stationery Is a Serious Threat to My Financial Stability!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-88.md",
+              "publishedAt": "2026-12-20"
             }
           ],
-          "chapterCount": 87
+          "chapterCount": 88
         }
       ]
     }
