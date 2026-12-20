@@ -813,9 +813,155 @@
       ],
       "timeline": [],
       "powerHierarchy": []
+    },
+    {
+      "id": "worlds-strongest-hero-earth",
+      "novelId": "worlds-strongest-hero-quiet-life",
+      "name": "The Superhuman World",
+      "type": "Alternate modern Earth · Superhero society · Urban fantasy",
+      "summary": "An alternate version of Earth where superhuman abilities are a documented part of civilization. Modern cities, governments, businesses, transport and ordinary communities coexist with licensed heroes, independent superhumans, criminal organizations, advanced laboratories and specialized emergency infrastructure. Superhero work has become a regulated profession and a major public industry, but ordinary emergency services and public institutions remain essential.",
+      "geography": "New Avalon is the principal metropolitan setting and home to the Global Hero Association headquarters. The wider story can move to other cities, government facilities, research sites, commercial districts and international locations, while keeping travel distances, jurisdiction and operational logistics consistent.",
+      "history": "Superhuman abilities emerged and became publicly recognized over time. Governments and scientific institutions developed classification and safety procedures as the number and variety of abilities increased. The Global Hero Association grew into an international coordinating body for licensing, rankings, training, research and emergency response. The exact historical dates and sequence of major milestones are to be fixed before they become plot-critical.",
+      "powerHierarchy": [
+        {
+          "level": 1,
+          "title": "National governments and public institutions",
+          "description": "Retain sovereignty, law enforcement, courts, emergency services, intelligence services and responsibility for public policy."
+        },
+        {
+          "level": 2,
+          "title": "Global Hero Association",
+          "description": "Coordinates international licensing, professional standards, hero rankings, training, research and cross-border emergency response. Its authority is substantial but not unlimited."
+        },
+        {
+          "level": 3,
+          "title": "Registered heroes and professional agencies",
+          "description": "Provide specialized rescue, protection, investigation and combat services under applicable law and operational agreements."
+        },
+        {
+          "level": 4,
+          "title": "Corporations and research institutions",
+          "description": "Develop equipment, fund research, manage sponsorships and influence the industry through contracts, infrastructure and technology."
+        },
+        {
+          "level": 5,
+          "title": "Independent superhumans and local organizations",
+          "description": "Operate outside or alongside the formal hero system, subject to local laws and the circumstances of each operation."
+        },
+        {
+          "level": 6,
+          "title": "Criminal networks and ordinary communities",
+          "description": "Criminal groups pursue conflicting goals; ordinary people remain central to public safety and are affected by both hero operations and villain activity."
+        }
+      ],
+      "locations": [
+        {
+          "id": "wsh-new-avalon",
+          "name": "New Avalon",
+          "description": "A major international metropolis and the principal setting. It contains residential neighborhoods, commercial districts, public services, hero agencies and infrastructure designed to respond to superhuman incidents."
+        },
+        {
+          "id": "wsh-gha-central",
+          "name": "GHA Central Headquarters",
+          "description": "The Global Hero Association's main center for hero registration, licensing, rankings, operations, research, international coordination and administration."
+        },
+        {
+          "id": "wsh-genesis-complex",
+          "name": "The Genesis Research Complex",
+          "description": "An established research facility associated with superhuman investigations, scientific programs and the development of specialized technology. Its history and current ownership must be documented before major plot revelations."
+        },
+        {
+          "id": "wsh-dominion",
+          "name": "Dominion District",
+          "description": "A major commercial center dominated by international corporations, private research institutions, financial offices and high-security facilities."
+        },
+        {
+          "id": "wsh-underworld",
+          "name": "The Underworld",
+          "description": "A broad network of criminal territories, black markets, private operators, hidden facilities and independent villain groups. It is not a single unified organization."
+        }
+      ],
+      "organizations": [
+        {
+          "id": "wsh-gha",
+          "name": "Global Hero Association (GHA)",
+          "description": "An international organization responsible for hero registration, licensing, professional rankings, emergency coordination, training standards, scientific research and cooperation between member jurisdictions. Its rules and authority have defined limits."
+        },
+        {
+          "id": "wsh-government",
+          "name": "National Governments and Superhuman Affairs Offices",
+          "description": "Public authorities responsible for legislation, policing, courts, national security, emergency services and oversight of superhuman activity within their jurisdictions."
+        },
+        {
+          "id": "wsh-hero-agencies",
+          "name": "Registered Hero Agencies",
+          "description": "Professional organizations that recruit licensed heroes, arrange deployments, manage equipment, provide support staff and negotiate sponsorship and service contracts."
+        },
+        {
+          "id": "wsh-corporate-sector",
+          "name": "Corporate Superhuman Industry",
+          "description": "Companies that manufacture equipment, sponsor heroes, fund research and provide infrastructure. Their interests can conflict with public safety and with one another."
+        },
+        {
+          "id": "wsh-criminal-networks",
+          "name": "Independent Villain Organizations",
+          "description": "Separate criminal groups pursuing wealth, political authority, revenge, research, ideology or territorial control. Alliances are temporary and driven by interests, not by a universal chain of command."
+        },
+        {
+          "id": "wsh-research-sector",
+          "name": "Scientific and Research Institutions",
+          "description": "Public and private laboratories that study documented ability sources, superhuman biology, containment, rescue technology and the consequences of experimental procedures."
+        }
+      ],
+      "timeline": [
+        {
+          "id": "wsh-recognition",
+          "title": "Public recognition of superhuman abilities",
+          "date": "Historical period · exact date to be established",
+          "description": "Superhuman abilities become sufficiently documented for governments and scientific institutions to develop formal classification, public-safety and research practices."
+        },
+        {
+          "id": "wsh-gha-development",
+          "title": "The Global Hero Association expands",
+          "date": "Before the main story",
+          "description": "International cooperation develops into a professional association for licensing, rankings, training and emergency coordination."
+        },
+        {
+          "id": "wsh-hero-industry",
+          "title": "The professional hero industry",
+          "date": "Before the main story",
+          "description": "Hero agencies, sponsorships, public rankings and specialist support services become established parts of modern society."
+        },
+        {
+          "id": "wsh-evelyn-incident",
+          "title": "The incident that draws Evelyn into the GHA",
+          "date": "Opening events",
+          "description": "An unexpected incident brings Evelyn Cross's extraordinary force manipulation to official attention and begins her transition from civilian life to provisional superhero status."
+        }
+      ],
+      "socialCustoms": [
+        "Hero licences and professional rankings are widely recognized.",
+        "Hero appearances, rescue operations and major incidents receive extensive news and public attention.",
+        "Sponsorships, agency contracts and public reputation influence the professional hero industry.",
+        "Disaster zones require coordination between local emergency services, the GHA and registered heroes.",
+        "Rankings assess professional performance and institutional criteria; they are not an absolute measure of combat strength.",
+        "Ordinary people continue to work, study, shop and travel despite the presence of superhuman incidents."
+      ],
+      "narrativeRules": [
+        "Abilities may originate from natural biological mutations, technological augmentation, experimental scientific procedures, energy-based phenomena or unusual environmental exposure. A character's source must be established rather than improvised when convenient.",
+        "Every ability has defined characteristics, limitations and consequences. New capabilities require foreshadowing and a consistent explanation.",
+        "Evelyn manipulates physical forces; she does not gain unrelated powers such as mind control, time manipulation or matter creation.",
+        "Hero rankings measure professional performance and institutional assessments, not raw combat strength alone.",
+        "The GHA is influential but not omnipotent. Governments, courts, emergency services, corporations and local agencies retain distinct responsibilities.",
+        "Villain groups have separate goals and resources. Alliances require motives, negotiation and consequences.",
+        "Comedy arises from character contrast, bureaucracy, eccentric plans and situational consequences; it never relies on fourth-wall breaks or characters recognizing parody.",
+        "Serious threats retain consequences. Civilian safety, property damage, jurisdiction and recovery must be considered after major incidents.",
+        "No romance, love interests or romance-based character development.",
+        "The 100-chapter main conflict must conclude in Chapter 100 without depending on a sequel."
+      ]
     }
   ],
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-20",
   "archivedWorlds": [
     {
       "id": "red-verdict-world",
