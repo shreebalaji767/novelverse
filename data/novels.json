@@ -8195,9 +8195,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-99.md",
               "publishedAt": "2026-12-20"
+            },
+            {
+              "id": "my-system-v1-ch100",
+              "number": "100",
+              "order": 100,
+              "title": "My Friday Quest Requires Me to Complete One Final Weekly Review, but Apparently the Last Page of My Work Log Is More Emotional Than Expected!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-100.md",
+              "publishedAt": "2026-12-20"
             }
           ],
-          "chapterCount": 99
+          "chapterCount": 100
         }
       ]
     }
