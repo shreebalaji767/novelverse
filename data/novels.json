@@ -8051,12 +8051,21 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-83.md",
               "publishedAt": "2026-12-19"
+            },
+            {
+              "id": "my-system-v1-ch84",
+              "number": "84",
+              "order": 84,
+              "title": "My Tuesday Quest Requires a Calm and Productive Day, but Apparently Someone Has Declared War on the Reception Printer!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-84.md",
+              "publishedAt": "2026-12-20"
             }
           ],
-          "chapterCount": 83
+          "chapterCount": 84
         }
       ]
     }
   ],
-  "updatedAt": "2026-12-19"
+  "updatedAt": "2026-12-20"
 }
