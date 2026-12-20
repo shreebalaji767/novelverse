@@ -8069,9 +8069,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-85.md",
               "publishedAt": "2026-12-20"
+            },
+            {
+              "id": "my-system-v1-ch86",
+              "number": "86",
+              "order": 86,
+              "title": "My Thursday Quest Requires Me to Inspect Two Rooms, but Apparently Room B Is a Furniture Warehouse Disguised as a Meeting Room!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-86.md",
+              "publishedAt": "2026-12-20"
             }
           ],
-          "chapterCount": 85
+          "chapterCount": 86
         }
       ]
     }
