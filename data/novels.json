@@ -8186,9 +8186,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-98.md",
               "publishedAt": "2026-12-20"
+            },
+            {
+              "id": "my-system-v1-ch99",
+              "number": "99",
+              "order": 99,
+              "title": "My Thursday Quest Requires Me to Review One Revised Access Note, but Apparently the Furniture Collection Has Developed a Scheduling Personality!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-99.md",
+              "publishedAt": "2026-12-20"
             }
           ],
-          "chapterCount": 98
+          "chapterCount": 99
         }
       ]
     }
