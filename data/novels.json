@@ -8177,9 +8177,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-97.md",
               "publishedAt": "2026-12-20"
+            },
+            {
+              "id": "my-system-v1-ch98",
+              "number": "98",
+              "order": 98,
+              "title": "My Wednesday Quest Requires Me to Identify a Few Paper Samples, but Apparently the Storage Cupboard Has Been Hiding an Entire History!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-98.md",
+              "publishedAt": "2026-12-20"
             }
           ],
-          "chapterCount": 97
+          "chapterCount": 98
         }
       ]
     }
