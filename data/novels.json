@@ -8150,9 +8150,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-94.md",
               "publishedAt": "2026-12-20"
+            },
+            {
+              "id": "my-system-v1-ch95",
+              "number": "95",
+              "order": 95,
+              "title": "My Sunday Quest Requires a Relaxing Visit to the Riverside Market, but Apparently Chloe Has Prepared an Entire Shopping Expedition!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-95.md",
+              "publishedAt": "2026-12-20"
             }
           ],
-          "chapterCount": 94
+          "chapterCount": 95
         }
       ]
     }
