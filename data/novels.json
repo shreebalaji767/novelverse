@@ -8168,9 +8168,18 @@
               "subtitle": "Volume 1",
               "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-96.md",
               "publishedAt": "2026-12-20"
+            },
+            {
+              "id": "my-system-v1-ch97",
+              "number": "97",
+              "order": 97,
+              "title": "My Tuesday Quest Requires Me to Organize Three Spare Cables, but Apparently Nobody Knows Which Computer They Belong To!",
+              "subtitle": "Volume 1",
+              "path": "./chapters/my-system-says-im-the-protagonist/volume-01/chapter-97.md",
+              "publishedAt": "2026-12-20"
             }
           ],
-          "chapterCount": 96
+          "chapterCount": 97
         }
       ]
     }
