@@ -8303,8 +8303,88 @@
       "synopsis": "In the vast Canglan World, cultivators pursue immortality, powerful techniques, ancient inheritances and supreme authority. Young masters challenge strangers over meaningless insults. Geniuses cannot tolerate losing. Ancient experts awaken demanding respect. Sect elders turn minor disagreements into major incidents, while treasure hunters risk their lives over suspicious stones. Lin Yue has very little patience for such nonsense. She wants to cultivate peacefully, enjoy quiet days and avoid unnecessary trouble. Unfortunately, the cultivation world has its own ideas about what constitutes a normal day. Her journey takes her through eccentric sects, ridiculous competitions, suspicious inheritances, ambitious clans, hypocritical righteous factions, demonic organizations, ancient powers and immortal authorities. Some opponents are foolish; some are genuinely dangerous; and some are more reasonable than their reputations suggest. As Lin Yue becomes involved in the affairs of the cultivation world, an old sect, its unusual traditions and a forgotten history begin to shape events in ways nobody expected. Between repairing sect buildings, dealing with troublesome cultivators, correcting absurd misunderstandings and confronting increasingly powerful enemies, Lin Yue has one consistent objective: can everyone please leave her alone so she can cultivate in peace?",
       "plannedVolumes": 10,
       "plannedChapterCount": 200,
-      "chapterCount": 0,
-      "volumes": [],
+      "chapterCount": 1,
+      "volumes": [
+        {
+          "id": "arc-01",
+          "title": "Arc 1 — The Founder Returns",
+          "order": 1,
+          "chapters": [
+            {
+              "id": "please-let-me-cultivate-in-peace-ch01",
+              "number": "01",
+              "order": 1,
+              "title": "A Very Ordinary Morning That Went Wrong",
+              "path": "./chapters/please-let-me-cultivate-in-peace/chapter-01.md",
+              "publishedAt": "2026-12-21"
+            }
+          ],
+          "chapterCount": 1
+        },
+        {
+          "id": "arc-02",
+          "title": "Arc 2 — What Happened to My Sect?",
+          "order": 2,
+          "chapters": [],
+          "chapterCount": 0
+        },
+        {
+          "id": "arc-03",
+          "title": "Arc 3 — The Sect of Unusual Principles",
+          "order": 3,
+          "chapters": [],
+          "chapterCount": 0
+        },
+        {
+          "id": "arc-04",
+          "title": "Arc 4 — The Young Masters Arrive",
+          "order": 4,
+          "chapters": [],
+          "chapterCount": 0
+        },
+        {
+          "id": "arc-05",
+          "title": "Arc 5 — The Ancient Inheritance Disaster",
+          "order": 5,
+          "chapters": [],
+          "chapterCount": 0
+        },
+        {
+          "id": "arc-06",
+          "title": "Arc 6 — The Entire Region Is Confused",
+          "order": 6,
+          "chapters": [],
+          "chapterCount": 0
+        },
+        {
+          "id": "arc-07",
+          "title": "Arc 7 — The Legends of the Founder",
+          "order": 7,
+          "chapters": [],
+          "chapterCount": 0
+        },
+        {
+          "id": "arc-08",
+          "title": "Arc 8 — The Immortal Realm Is Worse",
+          "order": 8,
+          "chapters": [],
+          "chapterCount": 0
+        },
+        {
+          "id": "arc-09",
+          "title": "Arc 9 — The Heavenly Rules Are Questionable",
+          "order": 9,
+          "chapters": [],
+          "chapterCount": 0
+        },
+        {
+          "id": "arc-10",
+          "title": "Arc 10 — The Founder Wants a Holiday",
+          "order": 10,
+          "chapters": [],
+          "chapterCount": 0
+        }
+      ],
       "narrativeNotes": [
         "Complete main story planned for exactly 200 chapters across 10 story arcs; publish chapter entries as chapters are completed.",
         "Lin Yue is a female protagonist who reincarnated after death and retains the memories of her original life. Her reincarnation is part of the established premise, not a late surprise.",
