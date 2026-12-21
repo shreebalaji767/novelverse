@@ -2768,9 +2768,337 @@
       ],
       "relationships": [],
       "appearances": []
+    },
+    {
+      "id": "lin-yue",
+      "name": "Lin Yue (林月)",
+      "role": "Female protagonist · Founder of Heavenly Quietness Sect",
+      "summary": "A calm, intelligent and practical cultivator who wants a quiet life and uninterrupted cultivation. She remembers her original life after reincarnation and is fully aware of her own abilities. Her patience is considerable, but not limitless when people manufacture trouble.",
+      "appearance": "Apparent age 20. Detailed physical design is not fixed.",
+      "personality": "Calm, observant, intelligent, practical, patient, stubborn and quietly sarcastic. She is neither helpless nor careless, and does not need others to explain every situation to her.",
+      "history": "After dying in her original life, Lin Yue reincarnated with her memories intact. Frustrated and amused by the absurd behavior common among cultivators, she established Heavenly Quietness Sect and created practical rules to prevent pointless disputes. The sect's later generations turned those rules into an elaborate philosophy.",
+      "abilities": [
+        {
+          "name": "Sword cultivation",
+          "description": "A highly developed discipline built through practice, comprehension and precise control."
+        },
+        {
+          "name": "Formations",
+          "description": "Understands formation structure, operation, weaknesses and practical applications."
+        },
+        {
+          "name": "Alchemy and medicine",
+          "description": "Knowledgeable in medicinal theory, ingredients and furnace procedures."
+        },
+        {
+          "name": "Spiritual awareness",
+          "description": "Perceives spiritual energy and changes in her surroundings with exceptional precision."
+        },
+        {
+          "name": "Heavenly laws",
+          "description": "Has deep comprehension of the principles governing cultivation, with limits and costs kept consistent in the story."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Heavenly Quietness Sect",
+          "description": "Founder; established its original practical rules."
+        }
+      ],
+      "relationships": [
+        {
+          "characterId": "shen-qinghe",
+          "type": "Sect master and current leader"
+        },
+        {
+          "characterId": "mo-cang",
+          "type": "Grand elder"
+        },
+        {
+          "characterId": "bai-shuyun",
+          "type": "Formation elder"
+        },
+        {
+          "characterId": "xu-wenzhou",
+          "type": "Medicine elder"
+        }
+      ],
+      "appearances": []
+    },
+    {
+      "id": "shen-qinghe",
+      "name": "Shen Qinghe",
+      "role": "Sect Master · Heavenly Quietness Sect",
+      "summary": "Responsible, cautious and diplomatic, Shen Qinghe keeps the sect's daily operations functioning. She takes the founding principles extremely seriously and tries to reconcile their idealistic interpretations with practical administration.",
+      "appearance": "Detailed physical design is not fixed.",
+      "personality": "Responsible, careful, diplomatic, organised and quietly persistent.",
+      "history": "Leads a sect of roughly five hundred disciples through a period of limited resources, deteriorating buildings and declining regional reputation.",
+      "affiliations": [
+        {
+          "name": "Heavenly Quietness Sect",
+          "description": "Current sect master."
+        }
+      ],
+      "relationships": [
+        {
+          "characterId": "lin-yue",
+          "type": "Founder"
+        },
+        {
+          "characterId": "mo-cang",
+          "type": "Grand elder"
+        },
+        {
+          "characterId": "bai-shuyun",
+          "type": "Formation elder"
+        },
+        {
+          "characterId": "xu-wenzhou",
+          "type": "Medicine elder"
+        }
+      ],
+      "appearances": []
+    },
+    {
+      "id": "mo-cang",
+      "name": "Mo Cang",
+      "role": "Grand Elder · Heavenly Quietness Sect",
+      "summary": "Proud, traditional and fiercely protective of the sect. He has a habit of interpreting ordinary instructions as profound teachings, then defending those interpretations with impressive conviction.",
+      "appearance": "Detailed physical design is not fixed.",
+      "personality": "Proud, traditional, protective, earnest and prone to over-interpreting simple statements.",
+      "history": "A senior authority within the modern sect who regards its founding principles as the foundation of its identity.",
+      "affiliations": [
+        {
+          "name": "Heavenly Quietness Sect",
+          "description": "Grand elder."
+        }
+      ],
+      "relationships": [
+        {
+          "characterId": "lin-yue",
+          "type": "Founder"
+        },
+        {
+          "characterId": "shen-qinghe",
+          "type": "Sect master"
+        }
+      ],
+      "appearances": []
+    },
+    {
+      "id": "bai-shuyun",
+      "name": "Bai Shuyun",
+      "role": "Formation Elder · Heavenly Quietness Sect",
+      "summary": "An analytical and precise formation specialist fascinated by ancient arrays. Her expertise is genuine, although she sometimes makes a simple formation problem unnecessarily complicated.",
+      "appearance": "Detailed physical design is not fixed.",
+      "personality": "Analytical, exacting, curious and methodical.",
+      "history": "Oversees formation work and maintenance across the sect's aging mountain buildings and defensive structures.",
+      "abilities": [
+        {
+          "name": "Formation analysis",
+          "description": "Examines formation patterns, energy flow, stability and failure points."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Heavenly Quietness Sect",
+          "description": "Formation elder."
+        }
+      ],
+      "relationships": [
+        {
+          "characterId": "lin-yue",
+          "type": "Founder"
+        },
+        {
+          "characterId": "shen-qinghe",
+          "type": "Sect master"
+        }
+      ],
+      "appearances": []
+    },
+    {
+      "id": "xu-wenzhou",
+      "name": "Xu Wenzhou",
+      "role": "Medicine Elder · Heavenly Quietness Sect",
+      "summary": "A knowledgeable and impatient medicine specialist who is extremely particular about medicinal ingredients, preparation conditions and furnace procedures. He insists that every failed experiment be documented.",
+      "appearance": "Detailed physical design is not fixed.",
+      "personality": "Knowledgeable, impatient, meticulous and uncompromising about medicinal standards.",
+      "history": "Responsible for the sect's medicinal practice, alchemy instruction and the investigation of furnace incidents.",
+      "abilities": [
+        {
+          "name": "Medicine and alchemy",
+          "description": "Expertise in medicinal ingredients, refining procedures, dosage and quality control."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Heavenly Quietness Sect",
+          "description": "Medicine elder."
+        }
+      ],
+      "relationships": [
+        {
+          "characterId": "lin-yue",
+          "type": "Founder"
+        },
+        {
+          "characterId": "shen-qinghe",
+          "type": "Sect master"
+        }
+      ],
+      "appearances": []
+    },
+    {
+      "id": "zhao-feng",
+      "name": "Zhao Feng",
+      "role": "Senior Disciple",
+      "summary": "Competitive and hardworking, Zhao Feng wants to become a model senior disciple. His determination is admirable, though he sometimes mistakes every ordinary task for a test of personal standing.",
+      "appearance": "Detailed physical design is not fixed.",
+      "personality": "Competitive, diligent, ambitious and sincere.",
+      "history": "A senior disciple of Heavenly Quietness Sect whose growth comes from training, responsibility and learning when competition is useful.",
+      "affiliations": [
+        {
+          "name": "Heavenly Quietness Sect",
+          "description": "Senior disciple."
+        }
+      ],
+      "relationships": [
+        {
+          "characterId": "lin-yue",
+          "type": "Sect founder"
+        },
+        {
+          "characterId": "mei-ling",
+          "type": "Fellow disciple"
+        },
+        {
+          "characterId": "chen-rui",
+          "type": "Fellow disciple"
+        }
+      ],
+      "appearances": []
+    },
+    {
+      "id": "mei-ling",
+      "name": "Mei Ling",
+      "role": "Disciple",
+      "summary": "Curious, energetic and inquisitive. Mei Ling asks the questions others hesitate to voice and is often the first to notice when a supposedly profound explanation makes no practical sense.",
+      "appearance": "Detailed physical design is not fixed.",
+      "personality": "Curious, energetic, candid and observant.",
+      "history": "A disciple learning to distinguish genuine cultivation insight from traditions that have accumulated more ceremony than meaning.",
+      "affiliations": [
+        {
+          "name": "Heavenly Quietness Sect",
+          "description": "Disciple."
+        }
+      ],
+      "relationships": [
+        {
+          "characterId": "lin-yue",
+          "type": "Sect founder"
+        },
+        {
+          "characterId": "zhao-feng",
+          "type": "Senior disciple"
+        }
+      ],
+      "appearances": []
+    },
+    {
+      "id": "chen-rui",
+      "name": "Chen Rui",
+      "role": "Disciple",
+      "summary": "Honest, determined and straightforward. Chen Rui prefers clear rules and direct answers, and learns to navigate a world where people often hide simple motives behind grand declarations.",
+      "appearance": "Detailed physical design is not fixed.",
+      "personality": "Honest, determined, direct and dependable.",
+      "history": "A disciple whose steady progress is shaped by practical work, training and difficult decisions.",
+      "affiliations": [
+        {
+          "name": "Heavenly Quietness Sect",
+          "description": "Disciple."
+        }
+      ],
+      "relationships": [
+        {
+          "characterId": "lin-yue",
+          "type": "Sect founder"
+        },
+        {
+          "characterId": "zhao-feng",
+          "type": "Fellow disciple"
+        }
+      ],
+      "appearances": []
+    },
+    {
+      "id": "gu-yan",
+      "name": "Gu Yan",
+      "role": "Disciple",
+      "summary": "Quiet, disciplined and observant. Gu Yan notices details others overlook and rarely speaks without a reason, making their perspective valuable during investigations and conflicts.",
+      "appearance": "Detailed physical design is not fixed.",
+      "personality": "Quiet, disciplined, patient and perceptive.",
+      "history": "A disciple whose measured approach contrasts with the louder personalities around the sect.",
+      "affiliations": [
+        {
+          "name": "Heavenly Quietness Sect",
+          "description": "Disciple."
+        }
+      ],
+      "relationships": [
+        {
+          "characterId": "lin-yue",
+          "type": "Sect founder"
+        }
+      ],
+      "appearances": []
+    },
+    {
+      "id": "ning-xia",
+      "name": "Ning Xia",
+      "role": "Disciple",
+      "summary": "Organised, diligent and practical. Ning Xia is good at turning vague instructions into schedules, records and workable plans, although not everyone appreciates being asked to follow them.",
+      "appearance": "Detailed physical design is not fixed.",
+      "personality": "Organised, diligent, practical and firm when necessary.",
+      "history": "Helps keep the sect's daily work and disciple responsibilities from collapsing into confusion.",
+      "affiliations": [
+        {
+          "name": "Heavenly Quietness Sect",
+          "description": "Disciple."
+        }
+      ],
+      "relationships": [
+        {
+          "characterId": "lin-yue",
+          "type": "Sect founder"
+        }
+      ],
+      "appearances": []
+    },
+    {
+      "id": "han-yu",
+      "name": "Han Yu",
+      "role": "Disciple",
+      "summary": "Adventurous, resourceful and curious. Han Yu enjoys exploration and discovering unfamiliar places, but gradually learns that preparation matters more than dramatic declarations.",
+      "appearance": "Detailed physical design is not fixed.",
+      "personality": "Adventurous, resourceful, curious and adaptable.",
+      "history": "A disciple drawn to expeditions, ruins and the wider cultivation world beyond the sect mountain.",
+      "affiliations": [
+        {
+          "name": "Heavenly Quietness Sect",
+          "description": "Disciple."
+        }
+      ],
+      "relationships": [
+        {
+          "characterId": "lin-yue",
+          "type": "Sect founder"
+        }
+      ],
+      "appearances": []
     }
   ],
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "archivedCharacters": [
     {
       "id": "victoria-vale",
