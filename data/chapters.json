@@ -11058,6 +11058,18 @@
       "volumeId": "arc-01",
       "volumeTitle": "Arc 1 — The Founder Returns",
       "volumeOrder": 1
+    },
+    {
+      "id": "please-let-me-cultivate-in-peace-ch05",
+      "number": "05",
+      "order": 5,
+      "title": "The Disciple Who Wanted to Become the Strongest",
+      "path": "./chapters/please-let-me-cultivate-in-peace/chapter-05.md",
+      "publishedAt": "2026-12-21",
+      "novelId": "please-let-me-cultivate-in-peace",
+      "volumeId": "arc-01",
+      "volumeTitle": "Arc 1 — The Founder Returns",
+      "volumeOrder": 1
     }
   ],
   "updatedAt": "2026-12-21"
