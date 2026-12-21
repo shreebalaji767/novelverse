@@ -11022,6 +11022,18 @@
       "volumeId": "arc-01",
       "volumeTitle": "Arc 1 — The Founder Returns",
       "volumeOrder": 1
+    },
+    {
+      "id": "please-let-me-cultivate-in-peace-ch02",
+      "number": "02",
+      "order": 2,
+      "title": "The Treasury Is Not a Bottomless Pit",
+      "path": "./chapters/please-let-me-cultivate-in-peace/chapter-02.md",
+      "publishedAt": "2026-12-21",
+      "novelId": "please-let-me-cultivate-in-peace",
+      "volumeId": "arc-01",
+      "volumeTitle": "Arc 1 — The Founder Returns",
+      "volumeOrder": 1
     }
   ],
   "updatedAt": "2026-12-21"
