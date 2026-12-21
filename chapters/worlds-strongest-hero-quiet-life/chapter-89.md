@@ -306,7 +306,7 @@ Patricia read the inquiry.
 
 “Because the inquiry is still open.”
 
-Nora sighed.
+Patricia sighed.
 
 “An inquiry is preventing a certificate that would allow another inquiry to finish.”
 
