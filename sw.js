@@ -26,7 +26,8 @@ const CORE=["./","./index.html","./novels.html","./404.html","./favicon.ico","./
   "./chapters/worlds-strongest-hero-quiet-life/chapter-98.md","./chapters/worlds-strongest-hero-quiet-life/chapter-99.md","./chapters/worlds-strongest-hero-quiet-life/chapter-100.md","./chapters/worlds-strongest-hero-quiet-life/epilogue.md",
   "./chapters/please-let-me-cultivate-in-peace/chapter-01.md",
   "./chapters/please-let-me-cultivate-in-peace/chapter-02.md",
-  "./chapters/please-let-me-cultivate-in-peace/chapter-03.md"
+  "./chapters/please-let-me-cultivate-in-peace/chapter-03.md",
+  "./chapters/please-let-me-cultivate-in-peace/chapter-04.md"
 ];
 self.addEventListener('install',event=>event.waitUntil(caches.open(VERSION).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('novelverse-')&&key!==VERSION).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
