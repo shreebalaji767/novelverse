@@ -959,9 +959,192 @@
         "No romance, love interests or romance-based character development.",
         "The 100-chapter main conflict must conclude in Chapter 100 without depending on a sequel."
       ]
+    },
+    {
+      "id": "canglan-world",
+      "novelId": "please-let-me-cultivate-in-peace",
+      "name": "Canglan World (苍澜界)",
+      "type": "Chinese xianxia cultivation world",
+      "summary": "A vast cultivation world where spiritual energy flows through mountains, rivers, ancient ruins, spirit veins and countless territories. Cultivators pursue longevity, power, comprehension and authority through structured realms and disciplines. Sects, clans, academies, imperial powers, righteous alliances, demonic organisations and immortal authorities compete over resources, knowledge and influence. The setting supports both everyday cultivation life and large-scale political and supernatural conflicts.",
+      "geography": "The world is divided into the Eastern Azure Region, Southern Flame Region, Northern Frost Region, Western Desolate Region and Central Heaven Region. Beyond the lower world lies the Upper Immortal Domain, connected through controlled ascension pathways. The Heavenly Quietness Sect is located in the Eastern Azure Region. Travel times, distances, terrain and resource availability must remain consistent.",
+      "history": "Canglan's cultivation institutions developed over long periods around spirit veins, inheritance sites, sect lineages and ascension routes. The Heavenly Quietness Sect was founded by Lin Yue and became known for practical rules intended to prevent pointless disputes. Later generations elevated those rules into a formal philosophy. The sect's founding inheritance remains dormant at the opening of the story, and its history is connected to mysteries that unfold gradually.",
+      "powerHierarchy": [
+        {
+          "level": 1,
+          "title": "Qi Refining",
+          "description": "The first major realm, focused on sensing, gathering and refining spiritual energy."
+        },
+        {
+          "level": 2,
+          "title": "Foundation Establishment",
+          "description": "Builds a stable cultivation foundation and supports more sustained use of spiritual energy."
+        },
+        {
+          "level": 3,
+          "title": "Core Formation",
+          "description": "Forms a stable spiritual core and marks a major increase in cultivation capacity."
+        },
+        {
+          "level": 4,
+          "title": "Nascent Soul",
+          "description": "Develops a nascent spiritual self and greatly expands the cultivator's capabilities."
+        },
+        {
+          "level": 5,
+          "title": "Soul Transformation",
+          "description": "Transforms and strengthens the soul through advanced comprehension and cultivation."
+        },
+        {
+          "level": 6,
+          "title": "Void Refinement",
+          "description": "Deepens interaction with spatial principles and the structure of the surrounding world."
+        },
+        {
+          "level": 7,
+          "title": "Body Integration",
+          "description": "Integrates body, spirit and cultivation into a more unified state."
+        },
+        {
+          "level": 8,
+          "title": "Mahayana",
+          "description": "A high realm requiring profound comprehension and extensive accumulated cultivation."
+        },
+        {
+          "level": 9,
+          "title": "Tribulation Transcendence",
+          "description": "Faces heavenly tribulations before entering the immortal stages."
+        },
+        {
+          "level": 10,
+          "title": "True Immortal",
+          "description": "The first major immortal realm beyond mortal cultivation."
+        },
+        {
+          "level": 11,
+          "title": "Golden Immortal",
+          "description": "A more enduring immortal state with greater authority and comprehension."
+        },
+        {
+          "level": 12,
+          "title": "Immortal Monarch",
+          "description": "A high immortal realm associated with substantial factional and territorial influence."
+        },
+        {
+          "level": 13,
+          "title": "Immortal Venerable",
+          "description": "An exceptionally advanced realm whose practitioners shape major immortal affairs."
+        },
+        {
+          "level": 14,
+          "title": "Immortal Emperor",
+          "description": "The highest established cultivation realm in the story's fourteen-realm system."
+        }
+      ],
+      "locations": [
+        {
+          "id": "eastern-azure-region",
+          "name": "Eastern Azure Region",
+          "description": "A region of sects, cultivation academies, spirit mountains and established trade routes. Heavenly Quietness Sect is located here."
+        },
+        {
+          "id": "southern-flame-region",
+          "name": "Southern Flame Region",
+          "description": "Known for alchemy clans, fire cultivation, medicinal resources and specialised refining traditions."
+        },
+        {
+          "id": "northern-frost-region",
+          "name": "Northern Frost Region",
+          "description": "A harsh region of sword sects, frozen mountains and demanding cultivation environments."
+        },
+        {
+          "id": "western-desolate-region",
+          "name": "Western Desolate Region",
+          "description": "A dangerous expanse containing ancient ruins, powerful beasts and forgotten inheritances."
+        },
+        {
+          "id": "central-heaven-region",
+          "name": "Central Heaven Region",
+          "description": "A centre of powerful alliances, imperial sects and major cultivation organisations."
+        },
+        {
+          "id": "upper-immortal-domain",
+          "name": "Upper Immortal Domain",
+          "description": "The domain of immortal factions, ancient authorities and the ascension pathways connecting the upper and lower worlds."
+        },
+        {
+          "id": "heavenly-quietness-sect",
+          "name": "Heavenly Quietness Sect",
+          "description": "An old sect in the Eastern Azure Region with around five hundred disciples: 126 inner disciples and 374 outer disciples. Its main mountain remains operational but deteriorated; its treasury and resources are limited, several buildings and formations need repair, and its regional reputation has declined. Its founding inheritance remains dormant."
+        }
+      ],
+      "organizations": [
+        {
+          "id": "heavenly-quietness-sect-org",
+          "name": "Heavenly Quietness Sect",
+          "description": "Founded by Lin Yue as a practical joke and a response to absurd cultivation-world behavior. Its ten founding principles prohibit pointless challenges, realm-bragging, destruction of sect property, contempt for weaker cultivators, baseless inheritance claims, trivial life-and-death duels, undocumented alchemy accidents, resource theft disguised as opportunity, reflexive hostility toward visitors and thoughtless action. Later generations interpret these rules as profound doctrine."
+        },
+        {
+          "id": "celestial-ruin",
+          "name": "Celestial Ruin",
+          "description": "An ancient organisation in the Upper Immortal Domain seeking control over the pathways connecting lower worlds to the Immortal Domain. Its membership includes ambitious immortals, corrupt officials, ancient powers, military commanders and ideological extremists. Its leadership believes centralised control prevents catastrophic instability, but its methods threaten the independence of entire worlds."
+        },
+        {
+          "id": "righteous-alliances",
+          "name": "Righteous Alliances",
+          "description": "Coalitions of sects and clans that publicly uphold order and morality while containing competing interests, genuine idealists, political opportunists and hypocritical leaders."
+        },
+        {
+          "id": "demonic-organisations",
+          "name": "Demonic Organisations",
+          "description": "Groups whose members pursue power through forbidden methods and ruthless ambition. They are not a single unified faction, and their motives and internal politics vary."
+        },
+        {
+          "id": "cultivation-clans",
+          "name": "Cultivation Clans",
+          "description": "Hereditary organisations that control family techniques, resources, territory and political alliances. Their members range from responsible administrators to arrogant heirs and corrupt elders."
+        }
+      ],
+      "timeline": [
+        {
+          "id": "lin-yue-reincarnation",
+          "title": "Lin Yue's reincarnation",
+          "date": "Before the main story",
+          "description": "Lin Yue dies in her original life and is reincarnated with her memories intact."
+        },
+        {
+          "id": "sect-founding",
+          "title": "The founding of Heavenly Quietness Sect",
+          "date": "Before the main story",
+          "description": "Lin Yue establishes the sect as a joke and creates practical principles to discourage pointless cultivation-world disputes."
+        },
+        {
+          "id": "modern-sect-era",
+          "title": "The modern sect",
+          "date": "Opening period",
+          "description": "The sect has grown to around five hundred disciples but faces limited resources, aging infrastructure and a declining reputation. Its founding rules have become elaborate doctrine."
+        }
+      ],
+      "socialCustoms": [
+        "Sect disciple rankings and examinations",
+        "Formal challenges and life-and-death duels",
+        "Clan inheritance and succession",
+        "Sect alliances and resource agreements",
+        "Ancient ruin expeditions",
+        "Alchemy competitions and medicinal trade",
+        "Tribulation ceremonies and ascension rites",
+        "Immortal court administration"
+      ],
+      "narrativeRules": [
+        "There are fourteen major cultivation realms, each with nine minor stages. Advancement requires established conditions and must be consistent.",
+        "Strength depends on realm, minor stage, comprehension, techniques, artifacts, preparation, formations and environmental advantages.",
+        "Breakthroughs must not occur merely because the plot needs a character to become stronger.",
+        "Keep travel, geography, timelines, faction reach, resources, histories and character motivations consistent.",
+        "All major mysteries and conflicts must be resolved in the 200-chapter main story.",
+        "The story contains no romance and no fourth-wall breaks."
+      ]
     }
   ],
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "archivedWorlds": [
     {
       "id": "red-verdict-world",
