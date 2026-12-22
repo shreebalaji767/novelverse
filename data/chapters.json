@@ -11226,6 +11226,18 @@
       "volumeId": "arc-01",
       "volumeTitle": "Arc 1 — The Founder Returns",
       "volumeOrder": 1
+    },
+    {
+      "id": "please-let-me-cultivate-in-peace-ch19",
+      "number": "19",
+      "order": 19,
+      "title": "The Missing Records Had a Very Convenient Explanation",
+      "path": "./chapters/please-let-me-cultivate-in-peace/chapter-19.md",
+      "publishedAt": "2026-12-22",
+      "novelId": "please-let-me-cultivate-in-peace",
+      "volumeId": "arc-01",
+      "volumeTitle": "Arc 1 — The Founder Returns",
+      "volumeOrder": 1
     }
   ],
   "updatedAt": "2026-12-22"
