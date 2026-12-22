@@ -11094,7 +11094,19 @@
       "volumeId": "arc-01",
       "volumeTitle": "Arc 1 — The Founder Returns",
       "volumeOrder": 1
+    },
+    {
+      "id": "please-let-me-cultivate-in-peace-ch08",
+      "number": "08",
+      "order": 8,
+      "title": "Someone Had Been Editing the Rankings",
+      "path": "./chapters/please-let-me-cultivate-in-peace/chapter-08.md",
+      "publishedAt": "2026-12-22",
+      "novelId": "please-let-me-cultivate-in-peace",
+      "volumeId": "arc-01",
+      "volumeTitle": "Arc 1 — The Founder Returns",
+      "volumeOrder": 1
     }
   ],
-  "updatedAt": "2026-12-21"
+  "updatedAt": "2026-12-22"
 }
