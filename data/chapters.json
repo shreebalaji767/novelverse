@@ -11418,6 +11418,18 @@
       "volumeId": "arc-01",
       "volumeTitle": "Arc 1 — The Founder Returns",
       "volumeOrder": 1
+    },
+    {
+      "id": "please-let-me-cultivate-in-peace-ch35",
+      "number": "35",
+      "order": 35,
+      "title": "The Researcher Who Had Left Seven Warnings",
+      "path": "./chapters/please-let-me-cultivate-in-peace/chapter-35.md",
+      "publishedAt": "2026-12-22",
+      "novelId": "please-let-me-cultivate-in-peace",
+      "volumeId": "arc-01",
+      "volumeTitle": "Arc 1 — The Founder Returns",
+      "volumeOrder": 1
     }
   ],
   "updatedAt": "2026-12-22"
