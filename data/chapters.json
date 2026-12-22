@@ -11514,6 +11514,18 @@
       "volumeId": "arc-01",
       "volumeTitle": "Arc 1 — The Founder Returns",
       "volumeOrder": 1
+    },
+    {
+      "id": "please-let-me-cultivate-in-peace-ch43",
+      "number": "43",
+      "order": 43,
+      "title": "The Letter That Had Been Sent Eleven Years Too Late",
+      "path": "./chapters/please-let-me-cultivate-in-peace/chapter-43.md",
+      "publishedAt": "2026-12-22",
+      "novelId": "please-let-me-cultivate-in-peace",
+      "volumeId": "arc-01",
+      "volumeTitle": "Arc 1 — The Founder Returns",
+      "volumeOrder": 1
     }
   ],
   "updatedAt": "2026-12-22"
