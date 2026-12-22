@@ -11682,6 +11682,18 @@
       "volumeId": "arc-01",
       "volumeTitle": "Arc 1 — The Founder Returns",
       "volumeOrder": 1
+    },
+    {
+      "id": "please-let-me-cultivate-in-peace-ch57",
+      "number": "57",
+      "order": 57,
+      "title": "The Custodian Who Was Not Allowed to Approve Anything",
+      "path": "./chapters/please-let-me-cultivate-in-peace/chapter-57.md",
+      "publishedAt": "2026-12-22",
+      "novelId": "please-let-me-cultivate-in-peace",
+      "volumeId": "arc-01",
+      "volumeTitle": "Arc 1 — The Founder Returns",
+      "volumeOrder": 1
     }
   ],
   "updatedAt": "2026-12-22"
