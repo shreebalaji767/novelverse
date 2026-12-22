@@ -98,6 +98,46 @@ if(header){
    help.textContent=ios?'To install on iPhone or iPad: tap Share, then choose “Add to Home Screen”.':'To install NovelVerse, open your browser menu and choose “Install app” or “Add to Home screen”.';
   });
  }
+ if(!header.querySelector('.offline-download-button')){
+  const offline=document.createElement('button');
+  offline.className='install-button offline-download-button';
+  offline.type='button';
+  offline.textContent='Save novels offline';
+  offline.setAttribute('aria-label','Download all published novels for offline reading');
+  offline.title='Download all published chapters to this device for offline reading';
+  header.append(offline);
+  if(!('serviceWorker' in navigator)){
+   offline.hidden=true;
+  }else{
+   navigator.serviceWorker.addEventListener('message',event=>{
+    const data=event.data||{};
+    if(data.type==='OFFLINE_CACHE_PROGRESS'){
+     offline.textContent='Saving offline '+data.processed+'/'+data.total;
+     offline.title=data.saved+' chapters saved; '+data.failed+' unavailable so far.';
+    }
+    if(data.type==='OFFLINE_CACHE_COMPLETE'){
+     offline.disabled=false;
+     offline.textContent=data.failed?'Retry missing ('+data.failed+')':'Offline ready ✓';
+     offline.title=data.saved+' of '+data.total+' chapters are saved on this device.'+(data.failed?' '+data.failed+' could not be downloaded; click to retry.':'');
+    }
+   });
+   offline.addEventListener('click',async()=>{
+    offline.disabled=true;
+    offline.textContent='Preparing download…';
+    try{
+     const registration=await navigator.serviceWorker.ready;
+     const worker=navigator.serviceWorker.controller||registration.active;
+     if(!worker)throw new Error('Offline service is not ready yet. Refresh and try again.');
+     worker.postMessage({type:'CACHE_ALL_CHAPTERS'});
+    }catch(error){
+     offline.disabled=false;
+     offline.textContent='Try offline download again';
+     offline.title=error.message||'Unable to start offline download.';
+    }
+   });
+  }
+ }
+
 }
 
 /* Safe same-origin page transitions without the experimental View Transitions API. */
