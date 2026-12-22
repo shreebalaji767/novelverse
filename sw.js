@@ -1,4 +1,4 @@
-const VERSION = "novelverse-shell-v537";
+const VERSION = "novelverse-shell-v538";
 const CORE=["./","./index.html","./novels.html","./404.html","./favicon.ico","./series.html","./characters.html","./character.html","./worlds.html","./world.html","./my-library.html","./reader.html","./calendar.html","./about.html","./css/about.css","./publish.html","./manifest.json","./assets/logo/favicon.svg","./assets/logo/novelverse-mark.svg","./assets/icons/download.png","./assets/vendor/jspdf.umd.min.js","./css/brand-refresh.css","./css/tokens.css","./css/base.css","./css/layout.css","./css/components.css","./css/pages.css","./css/responsive.css","./css/novels.css","./css/reader.css","./css/series.css","./css/encyclopedia.css","./css/publishing.css","./js/core/site.js","./js/core/data-loader.js","./js/pages/home.js","./js/pages/novels.js","./js/pages/series.js","./js/pages/characters.js","./js/pages/character.js","./js/pages/worlds.js","./js/pages/world.js","./js/pages/publish.js","./js/core/my-library.js","./js/core/reader.js","./js/pages/my-library.js","./js/pages/calendar.js","./data/site.json","./data/releases.json","./data/announcements.json","./data/novels.json","./data/characters.json","./data/worlds.json","./data/chapters.json","./js/core/seo.js"];
 const CHAPTERS_INDEX = new URL("./data/chapters.json", self.registration.scope).href;
 
@@ -21,8 +21,13 @@ async function cacheAllChapters(client) {
     if (saved) catalogue = await saved.json();
   }
   const paths = [...new Set((catalogue?.chapters || [])
-    .map(item => typeof item.path === "string" ? item.path : "")
-    .filter(path => path.startsWith("./chapters/") && !path.includes("..")))];
+    .map(item => {
+      const path = typeof item.path === "string" ? item.path : "";
+      if (path.startsWith("./chapters/")) return path;
+      if (path.startsWith("chapters/")) return "./" + path;
+      return "";
+    })
+    .filter(path => path.startsWith("./chapters/") && !path.split("/").includes("..")))];
   let cursor = 0, processed = 0, savedCount = 0, failed = 0;
   await notify(client, { type: "OFFLINE_CACHE_PROGRESS", processed, total: paths.length, saved: savedCount, failed });
   async function worker() {
