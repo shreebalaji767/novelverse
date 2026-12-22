@@ -11646,6 +11646,18 @@
       "volumeId": "arc-01",
       "volumeTitle": "Arc 1 — The Founder Returns",
       "volumeOrder": 1
+    },
+    {
+      "id": "please-let-me-cultivate-in-peace-ch54",
+      "number": "54",
+      "order": 54,
+      "title": "The Recorder That Had Been Returned with Its Own Instructions",
+      "path": "./chapters/please-let-me-cultivate-in-peace/chapter-54.md",
+      "publishedAt": "2026-12-22",
+      "novelId": "please-let-me-cultivate-in-peace",
+      "volumeId": "arc-01",
+      "volumeTitle": "Arc 1 — The Founder Returns",
+      "volumeOrder": 1
     }
   ],
   "updatedAt": "2026-12-22"
