@@ -11178,6 +11178,18 @@
       "volumeId": "arc-01",
       "volumeTitle": "Arc 1 — The Founder Returns",
       "volumeOrder": 1
+    },
+    {
+      "id": "please-let-me-cultivate-in-peace-ch15",
+      "number": "15",
+      "order": 15,
+      "title": "Seven Locations, Six Missing Records",
+      "path": "./chapters/please-let-me-cultivate-in-peace/chapter-15.md",
+      "publishedAt": "2026-12-22",
+      "novelId": "please-let-me-cultivate-in-peace",
+      "volumeId": "arc-01",
+      "volumeTitle": "Arc 1 — The Founder Returns",
+      "volumeOrder": 1
     }
   ],
   "updatedAt": "2026-12-22"
