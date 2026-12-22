@@ -11202,6 +11202,18 @@
       "volumeId": "arc-01",
       "volumeTitle": "Arc 1 — The Founder Returns",
       "volumeOrder": 1
+    },
+    {
+      "id": "please-let-me-cultivate-in-peace-ch17",
+      "number": "17",
+      "order": 17,
+      "title": "The Survey That Was Never Completed",
+      "path": "./chapters/please-let-me-cultivate-in-peace/chapter-17.md",
+      "publishedAt": "2026-12-22",
+      "novelId": "please-let-me-cultivate-in-peace",
+      "volumeId": "arc-01",
+      "volumeTitle": "Arc 1 — The Founder Returns",
+      "volumeOrder": 1
     }
   ],
   "updatedAt": "2026-12-22"
