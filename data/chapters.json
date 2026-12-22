@@ -11262,6 +11262,18 @@
       "volumeId": "arc-01",
       "volumeTitle": "Arc 1 — The Founder Returns",
       "volumeOrder": 1
+    },
+    {
+      "id": "please-let-me-cultivate-in-peace-ch22",
+      "number": "22",
+      "order": 22,
+      "title": "The Retired Engineer Had Very Strong Opinions",
+      "path": "./chapters/please-let-me-cultivate-in-peace/chapter-22.md",
+      "publishedAt": "2026-12-22",
+      "novelId": "please-let-me-cultivate-in-peace",
+      "volumeId": "arc-01",
+      "volumeTitle": "Arc 1 — The Founder Returns",
+      "volumeOrder": 1
     }
   ],
   "updatedAt": "2026-12-22"
