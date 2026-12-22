@@ -11658,6 +11658,18 @@
       "volumeId": "arc-01",
       "volumeTitle": "Arc 1 — The Founder Returns",
       "volumeOrder": 1
+    },
+    {
+      "id": "please-let-me-cultivate-in-peace-ch55",
+      "number": "55",
+      "order": 55,
+      "title": "The Maintenance Register That Had Been Filed as Scrap",
+      "path": "./chapters/please-let-me-cultivate-in-peace/chapter-55.md",
+      "publishedAt": "2026-12-22",
+      "novelId": "please-let-me-cultivate-in-peace",
+      "volumeId": "arc-01",
+      "volumeTitle": "Arc 1 — The Founder Returns",
+      "volumeOrder": 1
     }
   ],
   "updatedAt": "2026-12-22"
