@@ -1,75 +1,123 @@
-const VERSION = "novelverse-shell-v536";
-const CORE=["./","./index.html","./novels.html","./404.html","./favicon.ico","./series.html","./characters.html","./character.html","./worlds.html","./world.html","./my-library.html","./reader.html","./calendar.html","./about.html","./css/about.css","./publish.html","./manifest.json","./assets/logo/favicon.svg","./assets/logo/novelverse-mark.svg","./assets/hero/book-opening.mp4","./assets/icons/download.png","./assets/vendor/jspdf.umd.min.js","./css/brand-refresh.css","./css/tokens.css","./css/base.css","./css/layout.css","./css/components.css","./css/pages.css","./css/responsive.css","./css/novels.css","./css/reader.css","./css/series.css","./css/encyclopedia.css","./css/publishing.css","./js/core/site.js","./js/core/data-loader.js","./js/pages/home.js","./js/pages/novels.js","./js/pages/series.js","./js/pages/characters.js","./js/pages/character.js","./js/pages/worlds.js","./js/pages/world.js","./js/pages/publish.js","./js/core/my-library.js","./js/core/reader.js","./js/pages/my-library.js","./js/pages/calendar.js","./data/site.json","./data/releases.json","./data/announcements.json","./data/novels.json","./data/characters.json","./data/worlds.json","./data/chapters.json","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-01.md","./chapters/worlds-strongest-hero-quiet-life/chapter-01.md","./chapters/worlds-strongest-hero-quiet-life/chapter-02.md","./chapters/worlds-strongest-hero-quiet-life/chapter-03.md","./chapters/worlds-strongest-hero-quiet-life/chapter-04.md","./chapters/worlds-strongest-hero-quiet-life/chapter-05.md","./chapters/worlds-strongest-hero-quiet-life/chapter-06.md","./chapters/worlds-strongest-hero-quiet-life/chapter-07.md","./chapters/worlds-strongest-hero-quiet-life/chapter-08.md","./chapters/worlds-strongest-hero-quiet-life/chapter-09.md","./chapters/worlds-strongest-hero-quiet-life/chapter-10.md","./chapters/worlds-strongest-hero-quiet-life/chapter-11.md","./chapters/worlds-strongest-hero-quiet-life/chapter-12.md","./chapters/worlds-strongest-hero-quiet-life/chapter-13.md","./chapters/worlds-strongest-hero-quiet-life/chapter-14.md","./chapters/worlds-strongest-hero-quiet-life/chapter-15.md","./chapters/worlds-strongest-hero-quiet-life/chapter-16.md","./chapters/worlds-strongest-hero-quiet-life/chapter-17.md","./chapters/worlds-strongest-hero-quiet-life/chapter-18.md","./chapters/worlds-strongest-hero-quiet-life/chapter-19.md","./chapters/worlds-strongest-hero-quiet-life/chapter-20.md","./chapters/worlds-strongest-hero-quiet-life/chapter-21.md","./chapters/worlds-strongest-hero-quiet-life/chapter-22.md","./chapters/worlds-strongest-hero-quiet-life/chapter-23.md","./chapters/worlds-strongest-hero-quiet-life/chapter-24.md","./chapters/worlds-strongest-hero-quiet-life/chapter-25.md","./chapters/worlds-strongest-hero-quiet-life/chapter-26.md","./chapters/worlds-strongest-hero-quiet-life/chapter-27.md","./chapters/worlds-strongest-hero-quiet-life/chapter-28.md","./chapters/worlds-strongest-hero-quiet-life/chapter-29.md","./chapters/worlds-strongest-hero-quiet-life/chapter-30.md","./chapters/worlds-strongest-hero-quiet-life/chapter-31.md","./chapters/worlds-strongest-hero-quiet-life/chapter-32.md","./chapters/worlds-strongest-hero-quiet-life/chapter-33.md","./chapters/worlds-strongest-hero-quiet-life/chapter-34.md","./chapters/worlds-strongest-hero-quiet-life/chapter-35.md","./chapters/worlds-strongest-hero-quiet-life/chapter-36.md","./chapters/worlds-strongest-hero-quiet-life/chapter-37.md","./chapters/worlds-strongest-hero-quiet-life/chapter-38.md","./chapters/worlds-strongest-hero-quiet-life/chapter-39.md","./chapters/worlds-strongest-hero-quiet-life/chapter-40.md","./chapters/worlds-strongest-hero-quiet-life/chapter-41.md","./chapters/worlds-strongest-hero-quiet-life/chapter-42.md","./chapters/worlds-strongest-hero-quiet-life/chapter-43.md","./chapters/worlds-strongest-hero-quiet-life/chapter-44.md",
-  "./chapters/worlds-strongest-hero-quiet-life/chapter-45.md","./chapters/worlds-strongest-hero-quiet-life/chapter-46.md","./chapters/worlds-strongest-hero-quiet-life/chapter-47.md","./chapters/worlds-strongest-hero-quiet-life/chapter-48.md","./chapters/worlds-strongest-hero-quiet-life/chapter-49.md","./chapters/worlds-strongest-hero-quiet-life/chapter-50.md","./chapters/worlds-strongest-hero-quiet-life/chapter-51.md","./chapters/worlds-strongest-hero-quiet-life/chapter-52.md","./chapters/worlds-strongest-hero-quiet-life/chapter-53.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-02.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-03.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-04.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-05.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-06.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-07.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-08.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-09.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-10.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-11.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-12.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-13.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-14.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-15.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-16.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-17.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-18.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-19.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-20.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-21.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-22.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-23.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-24.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-25.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-26.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-27.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-28.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-29.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-30.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-31.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-32.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-33.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-34.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-35.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-36.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-37.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-38.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-39.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-40.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-41.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-42.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-43.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-44.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-45.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-46.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-47.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-48.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-49.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-50.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-51.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-52.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-53.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-54.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-55.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-56.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-57.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-58.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-59.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-60.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-61.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-62.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-63.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-64.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-65.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-66.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-67.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-68.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-69.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-70.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-71.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-72.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-73.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-74.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-75.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-76.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-77.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-78.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-79.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-80.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-81.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-82.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-83.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-84.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-85.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-86.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-87.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-88.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-89.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-90.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-91.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-92.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-93.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-94.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-95.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-96.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-97.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-98.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-99.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-100.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-101.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-102.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-103.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-104.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-105.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-106.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-107.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-108.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-109.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-110.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-111.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-112.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-113.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-114.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-115.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-116.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-117.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-118.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-119.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-120.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-121.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-122.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-123.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-124.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-125.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-126.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-127.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-128.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-129.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-130.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-131.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-132.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-133.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-134.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-135.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-136.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-137.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-138.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-139.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-140.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-141.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-142.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-143.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-144.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-145.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-146.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-147.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-148.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-149.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-150.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-151.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-152.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-153.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-154.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-155.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-156.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-157.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-158.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-159.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-160.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-161.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-162.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-163.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-164.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-165.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-166.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-167.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-168.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-169.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-170.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-171.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-172.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-173.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-174.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-175.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-176.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-177.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-178.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-179.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-180.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-181.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-182.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-183.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-184.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-185.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-186.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-187.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-188.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-189.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-190.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-191.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-192.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-193.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-194.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-195.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-196.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-197.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-198.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-199.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-200.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-201.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-202.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-203.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-204.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-205.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-206.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-207.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-208.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-209.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-210.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-211.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-212.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-213.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-214.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-215.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-216.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-217.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-218.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-219.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-220.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-221.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-222.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-223.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-224.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-225.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-226.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-227.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-228.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-229.md","./chapters/fake-heiress-aurelius-dynasty/volume-01/chapter-230.md","./chapters/the-frozen-worlds-last-survivor/volume-01/epilogue.md",,"./chapters/worlds-strongest-hero-quiet-life/chapter-54.md","./chapters/worlds-strongest-hero-quiet-life/chapter-55.md","./chapters/worlds-strongest-hero-quiet-life/chapter-56.md","./chapters/worlds-strongest-hero-quiet-life/chapter-57.md",
-  "./chapters/worlds-strongest-hero-quiet-life/chapter-58.md",
-  "./chapters/worlds-strongest-hero-quiet-life/chapter-59.md",
-  "./chapters/worlds-strongest-hero-quiet-life/chapter-60.md",
-  "./chapters/worlds-strongest-hero-quiet-life/chapter-61.md",
-  "./chapters/worlds-strongest-hero-quiet-life/chapter-62.md",
-  "./chapters/worlds-strongest-hero-quiet-life/chapter-63.md",
-  "./chapters/worlds-strongest-hero-quiet-life/chapter-64.md",
-  "./chapters/worlds-strongest-hero-quiet-life/chapter-65.md",
-  "./chapters/worlds-strongest-hero-quiet-life/chapter-66.md",
-  "./chapters/worlds-strongest-hero-quiet-life/chapter-67.md",
-  "./chapters/worlds-strongest-hero-quiet-life/chapter-68.md","./chapters/worlds-strongest-hero-quiet-life/chapter-69.md","./chapters/worlds-strongest-hero-quiet-life/chapter-70.md","./chapters/worlds-strongest-hero-quiet-life/chapter-71.md","./chapters/worlds-strongest-hero-quiet-life/chapter-72.md","./chapters/worlds-strongest-hero-quiet-life/chapter-73.md","./chapters/worlds-strongest-hero-quiet-life/chapter-74.md","./chapters/worlds-strongest-hero-quiet-life/chapter-75.md","./chapters/worlds-strongest-hero-quiet-life/chapter-76.md","./chapters/worlds-strongest-hero-quiet-life/chapter-77.md","./chapters/worlds-strongest-hero-quiet-life/chapter-78.md","./chapters/worlds-strongest-hero-quiet-life/chapter-79.md",
-  "  "  "./chapters/worlds-strongest-hero-quiet-life/chapter-80.md",
-  "./chapters/worlds-strongest-hero-quiet-life/chapter-81.md",
-  "./chapters/worlds-strongest-hero-quiet-life/chapter-82.md",
-  "./chapters/worlds-strongest-hero-quiet-life/chapter-83.md",
-  "./chapters/worlds-strongest-hero-quiet-life/chapter-84.md",
-  "./chapters/worlds-strongest-hero-quiet-life/chapter-85.md",
-  "./chapters/worlds-strongest-hero-quiet-life/chapter-86.md",
-  "./chapters/worlds-strongest-hero-quiet-life/chapter-87.md",
-  "./chapters/worlds-strongest-hero-quiet-life/chapter-88.md",
-  "./chapters/worlds-strongest-hero-quiet-life/chapter-89.md","./chapters/worlds-strongest-hero-quiet-life/chapter-90.md","./chapters/worlds-strongest-hero-quiet-life/chapter-91.md","./chapters/worlds-strongest-hero-quiet-life/chapter-92.md","./chapters/worlds-strongest-hero-quiet-life/chapter-93.md","./chapters/worlds-strongest-hero-quiet-life/chapter-94.md","./chapters/worlds-strongest-hero-quiet-life/chapter-95.md","./chapters/worlds-strongest-hero-quiet-life/chapter-96.md",
-  "./chapters/worlds-strongest-hero-quiet-life/chapter-97.md",
-  "./chapters/worlds-strongest-hero-quiet-life/chapter-98.md","./chapters/worlds-strongest-hero-quiet-life/chapter-99.md","./chapters/worlds-strongest-hero-quiet-life/chapter-100.md","./chapters/worlds-strongest-hero-quiet-life/epilogue.md",
-  "./chapters/please-let-me-cultivate-in-peace/chapter-01.md",
-  "./chapters/please-let-me-cultivate-in-peace/chapter-02.md",
-  "./chapters/please-let-me-cultivate-in-peace/chapter-03.md",
-  "./chapters/please-let-me-cultivate-in-peace/chapter-04.md",
-  "./chapters/please-let-me-cultivate-in-peace/chapter-05.md","./chapters/please-let-me-cultivate-in-peace/chapter-06.md","./chapters/please-let-me-cultivate-in-peace/chapter-07.md","./chapters/please-let-me-cultivate-in-peace/chapter-08.md","./chapters/please-let-me-cultivate-in-peace/chapter-09.md","./chapters/please-let-me-cultivate-in-peace/chapter-10.md","./chapters/please-let-me-cultivate-in-peace/chapter-11.md","./chapters/please-let-me-cultivate-in-peace/chapter-12.md",
-  "./chapters/please-let-me-cultivate-in-peace/chapter-13.md",
-  "./chapters/please-let-me-cultivate-in-peace/chapter-14.md",
-  "./chapters/please-let-me-cultivate-in-peace/chapter-15.md",
-  "./chapters/please-let-me-cultivate-in-peace/chapter-16.md",
-  "./chapters/please-let-me-cultivate-in-peace/chapter-17.md",
-  "./chapters/please-let-me-cultivate-in-peace/chapter-18.md",
-  "./chapters/please-let-me-cultivate-in-peace/chapter-19.md","./chapters/please-let-me-cultivate-in-peace/chapter-20.md","./chapters/please-let-me-cultivate-in-peace/chapter-21.md",
-  "./chapters/please-let-me-cultivate-in-peace/chapter-22.md",
-  "./chapters/please-let-me-cultivate-in-peace/chapter-23.md","./chapters/please-let-me-cultivate-in-peace/chapter-24.md","./chapters/please-let-me-cultivate-in-peace/chapter-25.md",
-  "./chapters/please-let-me-cultivate-in-peace/chapter-26.md",
-  "./chapters/please-let-me-cultivate-in-peace/chapter-27.md,
-  "./chapters/please-let-me-cultivate-in-peace/chapter-28.md,
-  "./chapters/please-let-me-cultivate-in-peace/chapter-29.md,
-  "./chapters/please-let-me-cultivate-in-peace/chapter-30.md,
-  "./chapters/please-let-me-cultivate-in-peace/chapter-31.md,
-  "./chapters/please-let-me-cultivate-in-peace/chapter-32.md",
-  "./chapters/please-let-me-cultivate-in-peace/chapter-33.md","./chapters/please-let-me-cultivate-in-peace/chapter-34.md"
-];
-self.addEventListener('install',event=>event.waitUntil(caches.open(VERSION).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting())));
-self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('novelverse-')&&key!==VERSION).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
-self.addEventListener('fetch',event=>{
-  const request=event.request;
-  if(request.method!=='GET'||new URL(request.url).origin!==self.location.origin)return;
-  // Media range requests must remain network-only: Cache.put rejects HTTP 206 responses.
-  if(request.headers.has('range')) {
+const VERSION = "novelverse-shell-v537";
+const CORE=["./","./index.html","./novels.html","./404.html","./favicon.ico","./series.html","./characters.html","./character.html","./worlds.html","./world.html","./my-library.html","./reader.html","./calendar.html","./about.html","./css/about.css","./publish.html","./manifest.json","./assets/logo/favicon.svg","./assets/logo/novelverse-mark.svg","./assets/icons/download.png","./assets/vendor/jspdf.umd.min.js","./css/brand-refresh.css","./css/tokens.css","./css/base.css","./css/layout.css","./css/components.css","./css/pages.css","./css/responsive.css","./css/novels.css","./css/reader.css","./css/series.css","./css/encyclopedia.css","./css/publishing.css","./js/core/site.js","./js/core/data-loader.js","./js/pages/home.js","./js/pages/novels.js","./js/pages/series.js","./js/pages/characters.js","./js/pages/character.js","./js/pages/worlds.js","./js/pages/world.js","./js/pages/publish.js","./js/core/my-library.js","./js/core/reader.js","./js/pages/my-library.js","./js/pages/calendar.js","./data/site.json","./data/releases.json","./data/announcements.json","./data/novels.json","./data/characters.json","./data/worlds.json","./data/chapters.json","./js/core/seo.js"];
+const CHAPTERS_INDEX = new URL("./data/chapters.json", self.registration.scope).href;
+
+async function notify(client, data) {
+  try { client?.postMessage(data); } catch (_) {}
+}
+
+async function cacheAllChapters(client) {
+  const cache = await caches.open(VERSION);
+  let catalogue;
+  try {
+    const response = await fetch(CHAPTERS_INDEX, { cache: "no-store" });
+    if (response.ok) {
+      await cache.put(CHAPTERS_INDEX, response.clone());
+      catalogue = await response.json();
+    }
+  } catch (_) {}
+  if (!catalogue) {
+    const saved = await cache.match(CHAPTERS_INDEX);
+    if (saved) catalogue = await saved.json();
+  }
+  const paths = [...new Set((catalogue?.chapters || [])
+    .map(item => typeof item.path === "string" ? item.path : "")
+    .filter(path => path.startsWith("./chapters/") && !path.includes("..")))];
+  let cursor = 0, processed = 0, savedCount = 0, failed = 0;
+  await notify(client, { type: "OFFLINE_CACHE_PROGRESS", processed, total: paths.length, saved: savedCount, failed });
+  async function worker() {
+    while (cursor < paths.length) {
+      const path = paths[cursor++];
+      const url = new URL(path, self.registration.scope).href;
+      try {
+        const existing = await cache.match(url);
+        if (existing) {
+          savedCount++;
+        } else {
+          const response = await fetch(url, { cache: "no-store" });
+          if (!response.ok || response.type === "opaque" || response.status !== 200) throw new Error("Chapter unavailable");
+          await cache.put(url, response.clone());
+          savedCount++;
+        }
+      } catch (_) {
+        failed++;
+      }
+      processed++;
+      if (processed % 8 === 0 || processed === paths.length) {
+        await notify(client, { type: "OFFLINE_CACHE_PROGRESS", processed, total: paths.length, saved: savedCount, failed });
+      }
+    }
+  }
+  await Promise.all(Array.from({ length: 4 }, () => worker()));
+  await notify(client, { type: "OFFLINE_CACHE_COMPLETE", processed, total: paths.length, saved: savedCount, failed });
+}
+
+self.addEventListener("install", event => {
+  event.waitUntil((async () => {
+    const cache = await caches.open(VERSION);
+    await Promise.all(CORE.map(async path => {
+      const request = new Request(new URL(path, self.registration.scope).href);
+      try {
+        const response = await fetch(request);
+        if (response.ok && response.status === 200) await cache.put(request, response);
+      } catch (_) {}
+    }));
+    await self.skipWaiting();
+  })());
+});
+
+self.addEventListener("activate", event => {
+  event.waitUntil((async () => {
+    const keys = await caches.keys();
+    const current = await caches.open(VERSION);
+    for (const key of keys) {
+      if (!key.startsWith("novelverse-") || key === VERSION) continue;
+      const previous = await caches.open(key);
+      for (const request of await previous.keys()) {
+        if (await current.match(request)) continue;
+        const response = await previous.match(request);
+        if (response) {
+          try { await current.put(request, response); } catch (_) {}
+        }
+      }
+      await caches.delete(key);
+    }
+    await self.clients.claim();
+  })());
+});
+
+self.addEventListener("message", event => {
+  if (event.data?.type === "CACHE_ALL_CHAPTERS") {
+    event.waitUntil(cacheAllChapters(event.source));
+  }
+});
+
+self.addEventListener("fetch", event => {
+  const request = event.request;
+  if (request.method !== "GET" || new URL(request.url).origin !== self.location.origin) return;
+  // Keep media range requests network-only; Cache.put cannot store HTTP 206 responses.
+  if (request.headers.has("range")) {
     event.respondWith(fetch(request));
     return;
   }
-  event.respondWith((async()=>{
+  event.respondWith((async () => {
     try {
-      const response=await fetch(request);
-      // Only complete, successful responses are eligible for the Cache API.
-      if(response.status===200&&response.type!=='opaque'&&!response.headers.has('content-range')) {
-        const cache=await caches.open(VERSION);
-        event.waitUntil(cache.put(request,response.clone()).catch(()=>{}));
+      const response = await fetch(request);
+      if (response.status === 200 && response.type !== "opaque" && !response.headers.has("content-range")) {
+        const cache = await caches.open(VERSION);
+        event.waitUntil(cache.put(request, response.clone()).catch(() => {}));
       }
       return response;
-    } catch(error) {
-      const cached=await caches.match(request);
-      if(cached)return cached;
-      if(request.mode==='navigate')return (await caches.match('./index.html'))||Response.error();
+    } catch (_) {
+      const cached = await caches.match(request, { ignoreSearch: true });
+      if (cached) return cached;
+      if (request.mode === "navigate") {
+        const url = new URL(request.url);
+        url.search = "";
+        const page = await caches.match(new Request(url.href), { ignoreSearch: true });
+        if (page) return page;
+        return (await caches.match(new URL("./index.html", self.registration.scope).href)) || Response.error();
+      }
       return Response.error();
     }
   })());
