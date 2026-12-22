@@ -8303,7 +8303,7 @@
       "synopsis": "In the vast Canglan World, cultivators pursue immortality, powerful techniques, ancient inheritances and supreme authority. Young masters challenge strangers over meaningless insults. Geniuses cannot tolerate losing. Ancient experts awaken demanding respect. Sect elders turn minor disagreements into major incidents, while treasure hunters risk their lives over suspicious stones. Lin Yue has very little patience for such nonsense. She wants to cultivate peacefully, enjoy quiet days and avoid unnecessary trouble. Unfortunately, the cultivation world has its own ideas about what constitutes a normal day. Her journey takes her through eccentric sects, ridiculous competitions, suspicious inheritances, ambitious clans, hypocritical righteous factions, demonic organizations, ancient powers and immortal authorities. Some opponents are foolish; some are genuinely dangerous; and some are more reasonable than their reputations suggest. As Lin Yue becomes involved in the affairs of the cultivation world, an old sect, its unusual traditions and a forgotten history begin to shape events in ways nobody expected. Between repairing sect buildings, dealing with troublesome cultivators, correcting absurd misunderstandings and confronting increasingly powerful enemies, Lin Yue has one consistent objective: can everyone please leave her alone so she can cultivate in peace?",
       "plannedVolumes": 10,
       "plannedChapterCount": 200,
-      "chapterCount": 22,
+      "chapterCount": 23,
       "volumes": [
         {
           "id": "arc-01",
@@ -8479,9 +8479,17 @@
               "title": "The Retired Engineer Had Very Strong Opinions",
               "path": "./chapters/please-let-me-cultivate-in-peace/chapter-22.md",
               "publishedAt": "2026-12-22"
+            },
+            {
+              "id": "please-let-me-cultivate-in-peace-ch23",
+              "number": "23",
+              "order": 23,
+              "title": "The Inventory Was Not Where the Records Said It Was",
+              "path": "./chapters/please-let-me-cultivate-in-peace/chapter-23.md",
+              "publishedAt": "2026-12-22"
             }
           ],
-          "chapterCount": 22
+          "chapterCount": 23
         },
         {
           "id": "arc-02",
