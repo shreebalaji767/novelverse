@@ -44,7 +44,7 @@ const CORE=["./","./index.html","./novels.html","./404.html","./favicon.ico","./
   "./chapters/please-let-me-cultivate-in-peace/chapter-29.md,
   "./chapters/please-let-me-cultivate-in-peace/chapter-30.md,
   "./chapters/please-let-me-cultivate-in-peace/chapter-31.md,
-  "./chapters/please-let-cultivate-in-peace/chapter-32.md""""""
+  "./chapters/please-let-me-cultivate-in-peace/chapter-32.md"
 ];
 self.addEventListener('install',event=>event.waitUntil(caches.open(VERSION).then(cache=>cache.addAll(CORE)).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(key=>key.startsWith('novelverse-')&&key!==VERSION).map(key=>caches.delete(key)))).then(()=>self.clients.claim())));
