@@ -997,6 +997,7 @@ Zhao Feng watched from the doorway.
 "Yes."
 
 "You don't need to practice until your arms stop working."
+
 "I'm not."
 
 "Your left arm is shaking."
