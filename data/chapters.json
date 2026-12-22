@@ -11382,6 +11382,18 @@
       "volumeId": "arc-01",
       "volumeTitle": "Arc 1 — The Founder Returns",
       "volumeOrder": 1
+    },
+    {
+      "id": "please-let-me-cultivate-in-peace-ch32",
+      "number": "32",
+      "order": 32,
+      "title": "The Committee That Had Never Been Appointed",
+      "path": "./chapters/please-let-cultivate-in-peace/chapter-32.md",
+      "publishedAt": "2026-12-22",
+      "novelId": "please-let-me-cultivate-in-peace",
+      "volumeId": "arc-01",
+      "volumeTitle": "Arc 1 — The Founder Returns",
+      "volumeOrder": 1
     }
   ],
   "updatedAt": "2026-12-22"
