@@ -11802,6 +11802,18 @@
       "volumeId": "arc-04",
       "volumeTitle": "Arc 4 — The Young Masters Arrive",
       "volumeOrder": 4
+    },
+    {
+      "id": "please-let-me-cultivate-in-peace-ch67",
+      "number": "67",
+      "order": 67,
+      "title": "The Disciple Who Tried to Balance the Treasury",
+      "path": "./chapters/please-let-me-cultivate-in-peace/chapter-67.md",
+      "publishedAt": "2026-12-23",
+      "novelId": "please-let-me-cultivate-in-peace",
+      "volumeId": "arc-04",
+      "volumeTitle": "Arc 4 — The Young Masters Arrive",
+      "volumeOrder": 4
     }
   ],
   "updatedAt": "2026-12-23"
