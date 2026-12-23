@@ -11730,6 +11730,18 @@
       "volumeId": "arc-03",
       "volumeTitle": "Arc 3 — The Sect of Unusual Principles",
       "volumeOrder": 3
+    },
+    {
+      "id": "please-let-me-cultivate-in-peace-ch61",
+      "number": "61",
+      "order": 61,
+      "title": "Thirty-Seven Young Masters and One Invitation",
+      "path": "./chapters/please-let-me-cultivate-in-peace/chapter-61.md",
+      "publishedAt": "2026-12-23",
+      "novelId": "please-let-me-cultivate-in-peace",
+      "volumeId": "arc-04",
+      "volumeTitle": "Arc 4 — The Young Masters Arrive",
+      "volumeOrder": 4
     }
   ],
   "updatedAt": "2026-12-23"
