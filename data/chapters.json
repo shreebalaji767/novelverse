@@ -11790,6 +11790,18 @@
       "volumeId": "arc-04",
       "volumeTitle": "Arc 4 — The Young Masters Arrive",
       "volumeOrder": 4
+    },
+    {
+      "id": "please-let-me-cultivate-in-peace-ch66",
+      "number": "66",
+      "order": 66,
+      "title": "The Ancestral Hall Was Not for Sale",
+      "path": "./chapters/please-let-me-cultivate-in-peace/chapter-66.md",
+      "publishedAt": "2026-12-23",
+      "novelId": "please-let-me-cultivate-in-peace",
+      "volumeId": "arc-04",
+      "volumeTitle": "Arc 4 — The Young Masters Arrive",
+      "volumeOrder": 4
     }
   ],
   "updatedAt": "2026-12-23"
