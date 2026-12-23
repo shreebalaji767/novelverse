@@ -11706,7 +11706,19 @@
       "volumeId": "arc-01",
       "volumeTitle": "Arc 1 — The Founder Returns",
       "volumeOrder": 1
+    },
+    {
+      "id": "please-let-me-cultivate-in-peace-ch59",
+      "number": "59",
+      "order": 59,
+      "title": "The Person Who Requested a Different Conclusion",
+      "path": "./chapters/please-let-me-cultivate-in-peace/chapter-59.md",
+      "publishedAt": "2026-12-23",
+      "novelId": "please-let-me-cultivate-in-peace",
+      "volumeId": "arc-01",
+      "volumeTitle": "Arc 1 — The Founder Returns",
+      "volumeOrder": 1
     }
   ],
-  "updatedAt": "2026-12-22"
+  "updatedAt": "2026-12-23"
 }
