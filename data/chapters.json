@@ -11718,6 +11718,18 @@
       "volumeId": "arc-01",
       "volumeTitle": "Arc 1 — The Founder Returns",
       "volumeOrder": 1
+    },
+    {
+      "id": "please-let-me-cultivate-in-peace-ch60",
+      "number": "60",
+      "order": 60,
+      "title": "The Authority That Had Never Existed",
+      "path": "./chapters/please-let-me-cultivate-in-peace/chapter-60.md",
+      "publishedAt": "2026-12-23",
+      "novelId": "please-let-me-cultivate-in-peace",
+      "volumeId": "arc-03",
+      "volumeTitle": "Arc 3 — The Sect of Unusual Principles",
+      "volumeOrder": 3
     }
   ],
   "updatedAt": "2026-12-23"
