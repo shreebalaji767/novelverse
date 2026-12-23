@@ -12066,6 +12066,18 @@
       "volumeId": "arc-05",
       "volumeTitle": "Arc 5 — The Ancient Inheritance Disaster",
       "volumeOrder": 5
+    },
+    {
+      "id": "please-let-me-cultivate-in-peace-ch89",
+      "number": "89",
+      "order": 89,
+      "title": "The Fourth Sample Had Been Taken Somewhere Else",
+      "path": "./chapters/please-let-me-cultivate-in-peace/chapter-89.md",
+      "publishedAt": "2026-12-23",
+      "novelId": "please-let-me-cultivate-in-peace",
+      "volumeId": "arc-05",
+      "volumeTitle": "Arc 5 — The Ancient Inheritance Disaster",
+      "volumeOrder": 5
     }
   ],
   "updatedAt": "2026-12-23"
