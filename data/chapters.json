@@ -11838,6 +11838,18 @@
       "volumeId": "arc-04",
       "volumeTitle": "Arc 4 — The Young Masters Arrive",
       "volumeOrder": 4
+    },
+    {
+      "id": "please-let-me-cultivate-in-peace-ch70",
+      "number": "70",
+      "order": 70,
+      "title": "The Sword That Had Acquired a Market Value",
+      "path": "./chapters/please-let-me-cultivate-in-peace/chapter-70.md",
+      "publishedAt": "2026-12-23",
+      "novelId": "please-let-me-cultivate-in-peace",
+      "volumeId": "arc-04",
+      "volumeTitle": "Arc 4 — The Young Masters Arrive",
+      "volumeOrder": 4
     }
   ],
   "updatedAt": "2026-12-23"
