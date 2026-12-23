@@ -11862,6 +11862,18 @@
       "volumeId": "arc-04",
       "volumeTitle": "Arc 4 — The Young Masters Arrive",
       "volumeOrder": 4
+    },
+    {
+      "id": "please-let-me-cultivate-in-peace-ch72",
+      "number": "72",
+      "order": 72,
+      "title": "The Man Who Had Borrowed an Official Stamp",
+      "path": "./chapters/please-let-me-cultivate-in-peace/chapter-72.md",
+      "publishedAt": "2026-12-23",
+      "novelId": "please-let-me-cultivate-in-peace",
+      "volumeId": "arc-04",
+      "volumeTitle": "Arc 4 — The Young Masters Arrive",
+      "volumeOrder": 4
     }
   ],
   "updatedAt": "2026-12-23"
