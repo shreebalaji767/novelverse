@@ -11958,6 +11958,18 @@
       "volumeId": "arc-04",
       "volumeTitle": "Arc 4 — The Young Masters Arrive",
       "volumeOrder": 4
+    },
+    {
+      "id": "please-let-me-cultivate-in-peace-ch80",
+      "number": "80",
+      "order": 80,
+      "title": "The Ancient Caretaker Had a Very Long List of Complaints",
+      "path": "./chapters/please-let-me-cultivate-in-peace/chapter-80.md",
+      "publishedAt": "2026-12-23",
+      "novelId": "please-let-me-cultivate-in-peace",
+      "volumeId": "arc-04",
+      "volumeTitle": "Arc 4 — The Young Masters Arrive",
+      "volumeOrder": 4
     }
   ],
   "updatedAt": "2026-12-23"
