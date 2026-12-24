@@ -8462,6 +8462,18 @@
       "volumeTitle": "Arc 1 — The First Winter"
     },
     {
+      "id": "please-let-me-cultivate-in-peace-ch122",
+      "number": "122",
+      "order": 122,
+      "title": "The Emergency Route Was Never Finished",
+      "path": "./chapters/please-let-me-cultivate-in-peace/chapter-122.md",
+      "publishedAt": "2026-12-24",
+      "novelId": "please-let-me-cultivate-in-peace",
+      "volumeId": "arc-05",
+      "volumeTitle": "Arc 5 — The Ancient Inheritance Disaster",
+      "volumeOrder": 5
+    },
+    {
       "id": "empress-resigned-villainous-eldest-daughter-chapter-123",
       "number": "123",
       "order": 123,
@@ -8502,6 +8514,18 @@
       "novelId": "the-frozen-worlds-last-survivor",
       "volumeId": "volume-01",
       "volumeTitle": "Arc 1 — The First Winter"
+    },
+    {
+      "id": "please-let-me-cultivate-in-peace-ch123",
+      "number": "123",
+      "order": 123,
+      "title": "The Wall Was Standing on Empty Ground",
+      "path": "./chapters/please-let-me-cultivate-in-peace/chapter-123.md",
+      "publishedAt": "2026-12-24",
+      "novelId": "please-let-me-cultivate-in-peace",
+      "volumeId": "arc-05",
+      "volumeTitle": "Arc 5 — The Ancient Inheritance Disaster",
+      "volumeOrder": 5
     },
     {
       "id": "empress-resigned-villainous-eldest-daughter-chapter-124",
@@ -12462,18 +12486,6 @@
       "path": "chapters/empress-resigned-villainous-eldest-daughter/epilogue.md",
       "publishedAt": "2026-11-30",
       "novelId": "empress-resigned-villainous-eldest-daughter"
-    },
-    {
-      "id": "please-let-me-cultivate-in-peace-ch122",
-      "number": "122",
-      "order": 122,
-      "title": "The Emergency Route Was Never Finished",
-      "path": "./chapters/please-let-me-cultivate-in-peace/chapter-122.md",
-      "publishedAt": "2026-12-24",
-      "novelId": "please-let-me-cultivate-in-peace",
-      "volumeId": "arc-05",
-      "volumeTitle": "Arc 5 — The Ancient Inheritance Disaster",
-      "volumeOrder": 5
     }
   ],
   "updatedAt": "2026-12-24"
