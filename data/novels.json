@@ -8273,7 +8273,7 @@
       "title": "Please Let Me Cultivate in Peace!",
       "subtitle": "A cultivation comedy about one woman seeking a quiet life in a world determined to make everything unnecessarily complicated.",
       "author": "Original NovelVerse Story",
-      "status": "ongoing",
+      "status": "completed",
       "featured": false,
       "coverMark": "PL",
       "genres": [
@@ -8303,7 +8303,7 @@
       "synopsis": "In the vast Canglan World, cultivators pursue immortality, powerful techniques, ancient inheritances and supreme authority. Young masters challenge strangers over meaningless insults. Geniuses cannot tolerate losing. Ancient experts awaken demanding respect. Sect elders turn minor disagreements into major incidents, while treasure hunters risk their lives over suspicious stones. Lin Yue has very little patience for such nonsense. She wants to cultivate peacefully, enjoy quiet days and avoid unnecessary trouble. Unfortunately, the cultivation world has its own ideas about what constitutes a normal day. Her journey takes her through eccentric sects, ridiculous competitions, suspicious inheritances, ambitious clans, hypocritical righteous factions, demonic organizations, ancient powers and immortal authorities. Some opponents are foolish; some are genuinely dangerous; and some are more reasonable than their reputations suggest. As Lin Yue becomes involved in the affairs of the cultivation world, an old sect, its unusual traditions and a forgotten history begin to shape events in ways nobody expected. Between repairing sect buildings, dealing with troublesome cultivators, correcting absurd misunderstandings and confronting increasingly powerful enemies, Lin Yue has one consistent objective: can everyone please leave her alone so she can cultivate in peace?",
       "plannedVolumes": 10,
       "plannedChapterCount": 150,
-      "chapterCount": 149,
+      "chapterCount": 150,
       "volumes": [
         {
           "id": "arc-01",
@@ -9526,9 +9526,17 @@
               "title": "The Reserve Was Never Meant to Belong to One Person",
               "path": "./chapters/please-let-me-cultivate-in-peace/chapter-149.md",
               "publishedAt": "2026-12-24"
+            },
+            {
+              "id": "please-let-me-cultivate-in-peace-ch150",
+              "number": "150",
+              "order": 150,
+              "title": "The Strongest Sect's Founder Finally Returned to Cultivation",
+              "path": "./chapters/please-let-me-cultivate-in-peace/chapter-150.md",
+              "publishedAt": "2026-12-24"
             }
           ],
-          "chapterCount": 69
+          "chapterCount": 70
         },
         {
           "id": "arc-06",
