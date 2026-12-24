@@ -12462,7 +12462,19 @@
       "path": "chapters/empress-resigned-villainous-eldest-daughter/epilogue.md",
       "publishedAt": "2026-11-30",
       "novelId": "empress-resigned-villainous-eldest-daughter"
+    },
+    {
+      "id": "please-let-me-cultivate-in-peace-ch122",
+      "number": "122",
+      "order": 122,
+      "title": "The Emergency Route Was Never Finished",
+      "path": "./chapters/please-let-me-cultivate-in-peace/chapter-122.md",
+      "publishedAt": "2026-12-24",
+      "novelId": "please-let-me-cultivate-in-peace",
+      "volumeId": "arc-05",
+      "volumeTitle": "Arc 5 — The Ancient Inheritance Disaster",
+      "volumeOrder": 5
     }
   ],
-  "updatedAt": "2026-12-23"
+  "updatedAt": "2026-12-24"
 }
