@@ -10003,6 +10003,15 @@
       "novelId": "superhero-association-thinks-im-a-villain"
     },
     {
+      "id": "please-let-me-cultivate-in-peace-epilogue",
+      "number": "Epilogue",
+      "order": 151,
+      "title": "The Records That Finally Reached Home",
+      "path": "./chapters/please-let-me-cultivate-in-peace/epilogue.md",
+      "publishedAt": "2026-12-24",
+      "novelId": "please-let-me-cultivate-in-peace"
+    },
+    {
       "id": "empress-resigned-villainous-eldest-daughter-chapter-152",
       "number": "152",
       "order": 152,
