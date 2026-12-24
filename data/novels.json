@@ -8297,13 +8297,13 @@
         "Cultivation Parody",
         "Sect Management",
         "Archetype Satire",
-        "200 Chapters",
+        "150 Chapters",
         "10 Story Arcs"
       ],
       "synopsis": "In the vast Canglan World, cultivators pursue immortality, powerful techniques, ancient inheritances and supreme authority. Young masters challenge strangers over meaningless insults. Geniuses cannot tolerate losing. Ancient experts awaken demanding respect. Sect elders turn minor disagreements into major incidents, while treasure hunters risk their lives over suspicious stones. Lin Yue has very little patience for such nonsense. She wants to cultivate peacefully, enjoy quiet days and avoid unnecessary trouble. Unfortunately, the cultivation world has its own ideas about what constitutes a normal day. Her journey takes her through eccentric sects, ridiculous competitions, suspicious inheritances, ambitious clans, hypocritical righteous factions, demonic organizations, ancient powers and immortal authorities. Some opponents are foolish; some are genuinely dangerous; and some are more reasonable than their reputations suggest. As Lin Yue becomes involved in the affairs of the cultivation world, an old sect, its unusual traditions and a forgotten history begin to shape events in ways nobody expected. Between repairing sect buildings, dealing with troublesome cultivators, correcting absurd misunderstandings and confronting increasingly powerful enemies, Lin Yue has one consistent objective: can everyone please leave her alone so she can cultivate in peace?",
       "plannedVolumes": 10,
-      "plannedChapterCount": 200,
-      "chapterCount": 137,
+      "plannedChapterCount": 150,
+      "chapterCount": 138,
       "volumes": [
         {
           "id": "arc-01",
@@ -9430,9 +9430,17 @@
               "title": "The Old Survey Had Counted the Water Twice",
               "path": "./chapters/please-let-me-cultivate-in-peace/chapter-137.md",
               "publishedAt": "2026-12-24"
+            },
+            {
+              "id": "please-let-me-cultivate-in-peace-ch138",
+              "number": "138",
+              "order": 138,
+              "title": "The New Chamber Needed Its Own Test",
+              "path": "./chapters/please-let-me-cultivate-in-peace/chapter-138.md",
+              "publishedAt": "2026-12-24"
             }
           ],
-          "chapterCount": 57
+          "chapterCount": 58
         },
         {
           "id": "arc-06",
@@ -9471,7 +9479,7 @@
         }
       ],
       "narrativeNotes": [
-        "Complete main story planned for exactly 200 chapters across 10 story arcs; publish chapter entries as chapters are completed.",
+        "Complete main story planned for exactly 150 chapters across 10 story arcs; publish chapter entries as chapters are completed.",
         "Lin Yue is a female protagonist who reincarnated after death and retains the memories of her original life. Her reincarnation is part of the established premise, not a late surprise.",
         "Heavenly Quietness Sect was originally founded as a joke and practical response to absurd cultivation-world behavior. Its modern members interpret its founding rules as profound doctrine.",
         "Parody familiar cultivation archetypes across protagonists, rivals, supporting characters, villains, elders, geniuses, ancient experts, righteous factions, demonic organizations and immortal institutions.",
