@@ -12909,6 +12909,15 @@
       "path": "./chapters/demon-kings-greatest-enemy/chapter-10.md",
       "publishedAt": "2026-12-28",
       "novelId": "demon-kings-greatest-enemy"
+    },
+    {
+      "id": "demon-kings-greatest-enemy-ch11",
+      "number": "11",
+      "order": 11,
+      "title": "The Bookstore That Attracted Legends",
+      "path": "./chapters/demon-kings-greatest-enemy/chapter-11.md",
+      "publishedAt": "2026-12-28",
+      "novelId": "demon-kings-greatest-enemy"
     }
   ],
   "updatedAt": "2026-12-24"
