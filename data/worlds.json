@@ -1142,9 +1142,204 @@
         "All major mysteries and conflicts must be resolved in the 200-chapter main story.",
         "The story contains no romance and no fourth-wall breaks."
       ]
+    },
+    {
+      "id": "aetheria-continent",
+      "novelId": "demon-kings-greatest-enemy",
+      "name": "The Continent of Aetheria",
+      "type": "High-fantasy continent · Five major regions",
+      "summary": "Aetheria is a vast continent of human kingdoms, elven archives, dwarven engineering holds, rebuilding demon territories and independent central settlements. Three centuries after the Demon King's defeat, magic is integrated into transportation, communication, construction, medicine, manufacturing and everyday life. The old war is over; the present-day challenge is understanding and responsibly maintaining the ancient magical infrastructure inherited from it.",
+      "geography": "Aetheria contains five major regions: the Human Kingdoms, the Elven Dominion, the Dwarven Holds, the Demon Territories and the Central Neutral Territories. The regions are connected by trade routes, magical communication systems, travel corridors and shared infrastructure. Exact city names and borders beyond these established regions should be introduced consistently as the story requires them.",
+      "history": "Three centuries before the main story, the Demon King's armies threatened the continent. Evelyn Ashbourne defeated Azrath Veyr in the final battle, and Azrath died there. The immense magic transformed Evelyn into an immortal being. She rejected public rewards and responsibilities, disappeared and lived in isolation for 300 years. In the intervening centuries, the former human alliance became powerful kingdoms, the former Demon Empire broke into rebuilding territories, and modern civilizations developed around surviving components of the ancient magical network.",
+      "powerHierarchy": [
+        {
+          "level": 1,
+          "title": "National governments and regional authorities",
+          "description": "Human monarchies, elven governing institutions, dwarven hold councils and the political bodies of the Demon Territories exercise authority in their regions."
+        },
+        {
+          "level": 2,
+          "title": "Major magical and civic institutions",
+          "description": "The Royal Academy, elven archives, craft institutions, research bodies and regional infrastructure authorities maintain essential public systems."
+        },
+        {
+          "level": 3,
+          "title": "Guilds, trade networks and professional organizations",
+          "description": "Adventurer organizations, merchant associations, craft guilds and specialist groups connect communities and coordinate services."
+        },
+        {
+          "level": 4,
+          "title": "Local communities and independent settlements",
+          "description": "Towns, villages, neutral cities and local councils manage everyday life, trade, education and public works."
+        }
+      ],
+      "locations": [
+        {
+          "id": "human-kingdoms",
+          "name": "The Human Kingdoms",
+          "description": "Several independent monarchies and regional councils. The Royal Academy and Royal Guard are established institutions."
+        },
+        {
+          "id": "elven-dominion",
+          "name": "The Elven Dominion",
+          "description": "An ancient civilization known for historical archives, magical research and long-lived scholars."
+        },
+        {
+          "id": "dwarven-holds",
+          "name": "The Dwarven Holds",
+          "description": "Mountain civilizations famous for engineering, magical construction, metallurgy and ancient craftsmanship."
+        },
+        {
+          "id": "demon-territories",
+          "name": "The Demon Territories",
+          "description": "Former imperial lands rebuilding after the Demon King's permanent defeat. Their inhabitants include multiple demon communities with distinct cultures and political interests."
+        },
+        {
+          "id": "central-neutral-territories",
+          "name": "The Central Neutral Territories",
+          "description": "Independent towns, trading cities, adventurer settlements and neutral organizations connecting the major regions."
+        },
+        {
+          "id": "evelyn-bookstore",
+          "name": "Evelyn's Bookstore",
+          "description": "The small bookstore Evelyn establishes as her permanent home and ordinary place of work. Its exact town and street are to be fixed before being named in chapters."
+        }
+      ],
+      "organizations": [
+        {
+          "id": "royal-guard",
+          "name": "Royal Guard",
+          "description": "The royal security force whose commander, Leonhardt Valcrest, serves as an intermediary after Evelyn's identity becomes known."
+        },
+        {
+          "id": "royal-academy",
+          "name": "Royal Academy",
+          "description": "A respected institution for magical education and research, headed by Theodore Voss."
+        },
+        {
+          "id": "elven-historical-archives",
+          "name": "Elven Historical Archives",
+          "description": "Long-lived scholarly institutions preserving records of the final war and earlier magical civilizations."
+        },
+        {
+          "id": "dwarven-craft-guilds",
+          "name": "Dwarven Craft and Engineering Guilds",
+          "description": "Artisan and engineering communities responsible for construction, metallurgy, restoration and magical craftsmanship."
+        },
+        {
+          "id": "demon-territory-councils",
+          "name": "Demon Territory Councils",
+          "description": "Emerging political bodies representing the different communities rebuilding after the fall of the former Demon Empire."
+        },
+        {
+          "id": "adventurer-organizations",
+          "name": "Adventurer Organizations",
+          "description": "Independent groups coordinating exploration, escort work, local assistance and dangerous field assignments."
+        }
+      ],
+      "timeline": [
+        {
+          "id": "final-war",
+          "title": "The final war",
+          "date": "Three centuries before the main story",
+          "description": "The Demon King's armies threaten the continent and the human alliance approaches collapse."
+        },
+        {
+          "id": "azrath-defeated",
+          "title": "The Demon King's defeat",
+          "date": "Three centuries before the main story",
+          "description": "Evelyn defeats Azrath Veyr in the final battle. Azrath dies permanently, ending his reign and the war."
+        },
+        {
+          "id": "evelyn-transformed",
+          "title": "The immortal transformation",
+          "date": "During the final battle",
+          "description": "The immense magic involved in the battle transforms Evelyn into an immortal being. She retains her abilities."
+        },
+        {
+          "id": "evelyn-withdraws",
+          "title": "Evelyn disappears",
+          "date": "After the final battle",
+          "description": "Evelyn rejects public rewards and responsibilities and withdraws from civilization."
+        },
+        {
+          "id": "three-centuries-pass",
+          "title": "Three centuries of rebuilding",
+          "date": "The following 300 years",
+          "description": "The kingdoms, territories and modern magical systems develop around surviving components of the ancient network."
+        },
+        {
+          "id": "evelyn-returns",
+          "title": "Evelyn returns",
+          "date": "Opening events",
+          "description": "Evelyn returns to civilization intending to buy a small house and open a bookstore."
+        },
+        {
+          "id": "identity-revealed",
+          "title": "The accidental identity discovery",
+          "date": "Early storyline",
+          "description": "An ordinary incident involving an ancient magical artifact accidentally reveals Evelyn's identity."
+        },
+        {
+          "id": "network-resolved",
+          "title": "The ancient network crisis is resolved",
+          "date": "By the end of Arc 9",
+          "description": "The original design and modern dependencies of the ancient magical network are understood and the crisis is completely resolved."
+        },
+        {
+          "id": "peaceful-retirement",
+          "title": "A proper retirement",
+          "date": "Chapter 100",
+          "description": "The continent reaches stable peace, Evelyn's bookstore becomes her permanent home, and the people around her accept her retirement."
+        }
+      ],
+      "magicSystem": [
+        {
+          "name": "Elemental Magic",
+          "description": "Fire, water, wind, earth and lightning."
+        },
+        {
+          "name": "Defensive Magic",
+          "description": "Barriers, protection and containment."
+        },
+        {
+          "name": "Spatial Magic",
+          "description": "Transportation and spatial manipulation."
+        },
+        {
+          "name": "Restoration Magic",
+          "description": "Healing and repairing damaged structures."
+        },
+        {
+          "name": "Enchantment",
+          "description": "Magical objects and equipment."
+        },
+        {
+          "name": "Ancient Magic",
+          "description": "Lost techniques and foundational principles from ancient civilizations."
+        },
+        {
+          "name": "Network Magic",
+          "description": "Large-scale magical infrastructure and coordinated regional systems."
+        }
+      ],
+      "ancientNetwork": {
+        "title": "The Ancient Magical Network",
+        "description": "An ancient system created to regulate mana circulation and support large-scale infrastructure. Its original functions included regional magical regulation, defensive barriers, long-distance communication, transportation and civilian energy distribution. Parts were damaged or modified during the final war. After Azrath's death, maintenance systems were abandoned; over the next three centuries, modern civilizations unknowingly built infrastructure around surviving components. The network mystery is the central historical and technical storyline and must be completely resolved before the ending."
+      },
+      "narrativeRules": [
+        "The Demon King is dead. His death is permanent and must never be reversed.",
+        "Evelyn is immortal and retains all her original magical abilities.",
+        "Modern practitioners may have specialized techniques, but ancient foundations remain explainable and consistent.",
+        "The ancient magical network is infrastructure, not a sentient hidden villain.",
+        "The network's mystery and crisis are fully resolved by the end of Arc 9.",
+        "Political and regional differences must be represented through institutions, material needs and credible consequences.",
+        "The present-day Demon Territories contain diverse communities and are not collectively treated as enemies.",
+        "No romance is part of this setting or story."
+      ]
     }
   ],
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-28",
   "archivedWorlds": [
     {
       "id": "red-verdict-world",
