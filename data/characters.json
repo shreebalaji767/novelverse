@@ -3107,9 +3107,348 @@
       ],
       "appearances": [],
       "novelId": "please-let-me-cultivate-in-peace"
+    },
+    {
+      "id": "evelyn-ashbourne",
+      "novelId": "demon-kings-greatest-enemy",
+      "name": "Evelyn Ashbourne",
+      "aliases": [
+        "Humanity's Greatest Archmage",
+        "The Demon King's Greatest Enemy"
+      ],
+      "role": "Protagonist · Immortal former archmage · Bookstore owner",
+      "summary": "The strongest human archmage in recorded history. Three centuries after defeating the Demon King, Evelyn returns from isolation intending to open a small bookstore and live quietly. An ancient artifact accidentally reveals her identity, drawing the attention of people who mistake her return for a new political or military event.",
+      "appearance": "Apparent age 27. Further physical details are intentionally left undescribed until established in the story.",
+      "personality": "Calm, intelligent, practical, straightforward and independent. Dislikes unnecessary attention, political responsibilities and interruptions to peaceful afternoons.",
+      "history": "Fought in the final war and defeated Azrath Veyr, ending his reign. The immense magic of the final battle transformed her into an immortal being. She rejected public rewards and disappeared, living in isolation for 300 years before returning to civilization.",
+      "abilities": [
+        {
+          "name": "Immortality",
+          "description": "The transformation caused by the final battle made Evelyn immortal."
+        },
+        {
+          "name": "Complete ancient-magic mastery",
+          "description": "She retains all original abilities and understands the foundations behind ancient and modern magical disciplines."
+        },
+        {
+          "name": "Ancient network comprehension",
+          "description": "She understands the original principles and intended functions of the ancient magical network."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Former human alliance",
+          "description": "The coalition whose war against the Demon King ended with Evelyn's victory."
+        },
+        {
+          "name": "Evelyn's Bookstore",
+          "description": "The permanent home and ordinary business she intends to establish."
+        }
+      ],
+      "relationships": [
+        {
+          "characterId": "azrath-veyr",
+          "type": "Greatest historical enemy",
+          "description": "Evelyn defeated Azrath in the final battle; he is permanently deceased."
+        },
+        {
+          "characterId": "leonhardt-valcrest",
+          "type": "Royal representative",
+          "description": "A cautious commander who learns she has no desire for political influence."
+        },
+        {
+          "characterId": "seraphina-elariel",
+          "type": "Historical researcher",
+          "description": "A scholar whose work changes through meeting the person behind the legend."
+        },
+        {
+          "characterId": "brunhilda-ironforge",
+          "type": "Craftswoman and collaborator",
+          "description": "Helps renovate the bookstore and studies ancient construction."
+        },
+        {
+          "characterId": "lucien-veyr",
+          "type": "Demon-territory representative",
+          "description": "Seeks a stable future for demonkind."
+        },
+        {
+          "characterId": "mira-solenne",
+          "type": "Younger adventurer",
+          "description": "Learns independent judgment rather than blind imitation."
+        },
+        {
+          "characterId": "theodore-voss",
+          "type": "Academic collaborator",
+          "description": "Investigates ancient magical principles while respecting Evelyn's independence."
+        }
+      ],
+      "appearances": []
+    },
+    {
+      "id": "leonhardt-valcrest",
+      "novelId": "demon-kings-greatest-enemy",
+      "name": "Leonhardt Valcrest",
+      "aliases": [],
+      "role": "Commander of the Royal Guard · Royal representative",
+      "summary": "A disciplined, cautious commander who serves as a royal intermediary after Evelyn's identity becomes known. His family descends from people who served alongside her during the ancient war. He must distinguish genuine security concerns from the kingdom's exaggerated fear of a returning legend.",
+      "appearance": "Not yet established in canon.",
+      "personality": "Disciplined, cautious, responsible, observant and formal. Prefers verified information and clear chains of responsibility.",
+      "history": "A descendant of a family that served alongside Evelyn. Inherited records give him a connection to the old war, but he initially regards Evelyn primarily as a national security concern.",
+      "abilities": [
+        {
+          "name": "Military command",
+          "description": "Experienced in organizing the Royal Guard and assessing security risks."
+        },
+        {
+          "name": "Diplomatic judgment",
+          "description": "Able to mediate between royal authorities and independent parties."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Royal Guard",
+          "description": "The kingdom's principal royal security force."
+        }
+      ],
+      "relationships": [
+        {
+          "characterId": "evelyn-ashbourne",
+          "type": "Royal intermediary",
+          "description": "Learns her return is not a bid for influence or renewed conflict."
+        },
+        {
+          "characterId": "theodore-voss",
+          "type": "Institutional colleague",
+          "description": "Coordinates when magical research affects public safety."
+        }
+      ],
+      "appearances": []
+    },
+    {
+      "id": "seraphina-elariel",
+      "novelId": "demon-kings-greatest-enemy",
+      "name": "Seraphina Elariel",
+      "aliases": [],
+      "role": "Elf · Historical researcher",
+      "summary": "An elven historian who has spent years researching the final war. Meeting Evelyn forces her to reconsider historical accounts she once regarded as unquestionable and to separate evidence from national legend.",
+      "appearance": "Not yet established in canon.",
+      "personality": "Curious, analytical, persistent, meticulous and intellectually honest.",
+      "history": "Devoted years to researching the final war and its surviving records. Her work brings her into contact with Evelyn and the living memory behind the historical sources.",
+      "abilities": [
+        {
+          "name": "Historical research",
+          "description": "Skilled at comparing archives, testimonies and material evidence."
+        },
+        {
+          "name": "Elven archival knowledge",
+          "description": "Has access to long-lived scholarly traditions and historical collections."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Elven historical archives",
+          "description": "The scholarly institutions preserving the Elven Dominion's records."
+        }
+      ],
+      "relationships": [
+        {
+          "characterId": "evelyn-ashbourne",
+          "type": "Historical subject and source",
+          "description": "The living witness clarifies and challenges written records."
+        },
+        {
+          "characterId": "theodore-voss",
+          "type": "Research collaborator",
+          "description": "Combines archival work with academic investigation."
+        }
+      ],
+      "appearances": []
+    },
+    {
+      "id": "brunhilda-ironforge",
+      "novelId": "demon-kings-greatest-enemy",
+      "name": "Brunhilda Ironforge",
+      "aliases": [],
+      "role": "Dwarf · Master craftswoman",
+      "summary": "A direct, energetic and hardworking craftswoman who becomes involved in renovating Evelyn's bookstore. Fascinated by ancient magical construction, she approaches restoration as practical engineering rather than legend.",
+      "appearance": "Not yet established in canon.",
+      "personality": "Direct, energetic, hardworking, practical and proud of sound craftsmanship.",
+      "history": "A talented craftswoman whose work brings her into Evelyn's orbit during the bookstore renovation. Her technical knowledge becomes useful when ancient network components are examined.",
+      "abilities": [
+        {
+          "name": "Master craftsmanship",
+          "description": "Expertise in construction, metalwork and restoration."
+        },
+        {
+          "name": "Magical engineering",
+          "description": "Understands how enchantments and physical construction interact."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Dwarven craft traditions",
+          "description": "The engineering and artisan communities of the Dwarven Holds."
+        }
+      ],
+      "relationships": [
+        {
+          "characterId": "evelyn-ashbourne",
+          "type": "Client and collaborator",
+          "description": "Works on the bookstore and later assists with restoration questions."
+        }
+      ],
+      "appearances": []
+    },
+    {
+      "id": "lucien-veyr",
+      "novelId": "demon-kings-greatest-enemy",
+      "name": "Lucien Veyr",
+      "aliases": [],
+      "role": "Demon · Former imperial noble · Demon-territory representative",
+      "summary": "A reserved, diplomatic survivor of the former Demon Empire. Lucien seeks a stable future for demonkind and recognizes Evelyn's historical importance, though he initially struggles to understand her casual attitude toward the past.",
+      "appearance": "Not yet established in canon.",
+      "personality": "Reserved, diplomatic, intelligent, measured and politically aware. Prefers workable agreements to symbolic confrontation.",
+      "history": "A survivor of the former Demon Empire whose people are rebuilding after Azrath Veyr's permanent defeat. He represents demon communities with different cultures and political priorities.",
+      "abilities": [
+        {
+          "name": "Diplomacy",
+          "description": "Experienced in negotiation between communities with competing interests."
+        },
+        {
+          "name": "Political knowledge",
+          "description": "Understands the institutions and divisions of the rebuilding Demon Territories."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Demon Territories",
+          "description": "The former imperial lands rebuilding as diverse communities and political bodies."
+        }
+      ],
+      "relationships": [
+        {
+          "characterId": "evelyn-ashbourne",
+          "type": "Historical counterpart and diplomatic contact",
+          "description": "Respects her wish not to rule or command demonkind."
+        },
+        {
+          "characterId": "azrath-veyr",
+          "type": "Historical legacy",
+          "description": "The rebuilding territories must confront the former empire's legacy."
+        }
+      ],
+      "appearances": []
+    },
+    {
+      "id": "mira-solenne",
+      "novelId": "demon-kings-greatest-enemy",
+      "name": "Mira Solenne",
+      "aliases": [],
+      "role": "Human · Adventurer · Younger-generation viewpoint",
+      "summary": "A determined and energetic 20-year-old adventurer who initially idolizes Evelyn as a legendary hero. Her experiences teach her that genuine strength requires judgment, responsibility and independent thinking rather than blind admiration.",
+      "appearance": "Age 20. Further physical details are not yet established in canon.",
+      "personality": "Energetic, determined, curious, earnest and occasionally impulsive. Willing to learn and increasingly capable of questioning her assumptions.",
+      "history": "A young adventurer whose admiration begins as hero worship. Through travel and practical challenges, she develops her own standards of responsibility.",
+      "abilities": [
+        {
+          "name": "Adventuring",
+          "description": "Developing practical experience in travel, field judgment and cooperative work."
+        },
+        {
+          "name": "Determination",
+          "description": "Persists through difficult tasks and learns from mistakes."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Adventurer organizations",
+          "description": "Independent groups connecting adventurers across Aetheria."
+        }
+      ],
+      "relationships": [
+        {
+          "characterId": "evelyn-ashbourne",
+          "type": "Idol and mentor figure",
+          "description": "Learns to think and choose responsibly rather than imitate a legend."
+        }
+      ],
+      "appearances": []
+    },
+    {
+      "id": "theodore-voss",
+      "novelId": "demon-kings-greatest-enemy",
+      "name": "Theodore Voss",
+      "aliases": [],
+      "role": "Human · Head of the Royal Academy",
+      "summary": "A respected scholar who investigates ancient magical systems and the surviving infrastructure of the final war. Patient and methodical, he values reproducible evidence and institutional cooperation.",
+      "appearance": "Not yet established in canon.",
+      "personality": "Intellectual, patient, methodical, careful and collaborative.",
+      "history": "Leads the Royal Academy's scholarly response to discoveries involving ancient magic, connecting historical documents, modern practice and the condition of the ancient network.",
+      "abilities": [
+        {
+          "name": "Magical scholarship",
+          "description": "Broad knowledge of modern magical research and academic institutions."
+        },
+        {
+          "name": "Research administration",
+          "description": "Coordinates specialists and long-running investigations at the Royal Academy."
+        }
+      ],
+      "affiliations": [
+        {
+          "name": "Royal Academy",
+          "description": "The principal magical research and education institution among the Human Kingdoms."
+        }
+      ],
+      "relationships": [
+        {
+          "characterId": "evelyn-ashbourne",
+          "type": "Research collaborator",
+          "description": "Seeks her understanding while respecting that she is not an institutional resource."
+        },
+        {
+          "characterId": "seraphina-elariel",
+          "type": "Research collaborator",
+          "description": "Combines academic and historical evidence."
+        }
+      ],
+      "appearances": []
+    },
+    {
+      "id": "azrath-veyr",
+      "novelId": "demon-kings-greatest-enemy",
+      "name": "Azrath Veyr",
+      "aliases": [
+        "The Former Demon King"
+      ],
+      "role": "Deceased · Former ruler of the Demon Empire · Central historical figure",
+      "summary": "The ruler of the former Demon Empire and Evelyn's greatest historical enemy. Azrath genuinely died during the final battle three centuries ago. His death permanently ended his reign; the present story concerns the consequences of the old war, not a hidden return.",
+      "appearance": "Not yet established in canon.",
+      "personality": "Not yet fully established in canon; do not invent private motives or a secret survival plan.",
+      "history": "Led the former Demon Empire during the final war and was defeated by Evelyn Ashbourne. He died in that battle. His reign and the war's aftermath remain historical subjects, but he has no continuing agency in the present timeline.",
+      "abilities": [],
+      "affiliations": [
+        {
+          "name": "Former Demon Empire",
+          "description": "The imperial state that broke into rebuilding territories after his death."
+        }
+      ],
+      "relationships": [
+        {
+          "characterId": "evelyn-ashbourne",
+          "type": "Greatest enemy",
+          "description": "Defeated him in the final battle; his death is permanent."
+        },
+        {
+          "characterId": "lucien-veyr",
+          "type": "Historical ruler",
+          "description": "The territories must address the former empire's legacy."
+        }
+      ],
+      "appearances": []
     }
   ],
-  "updatedAt": "2026-12-21",
+  "updatedAt": "2026-12-28",
   "archivedCharacters": [
     {
       "id": "victoria-vale",
