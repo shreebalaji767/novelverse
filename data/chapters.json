@@ -12855,6 +12855,15 @@
       "path": "./chapters/demon-kings-greatest-enemy/chapter-04.md",
       "publishedAt": "2026-12-28",
       "novelId": "demon-kings-greatest-enemy"
+    },
+    {
+      "id": "demon-kings-greatest-enemy-ch05",
+      "number": "05",
+      "order": 5,
+      "title": "The First Customer Was a Disaster",
+      "path": "./chapters/demon-kings-greatest-enemy/chapter-05.md",
+      "publishedAt": "2026-12-28",
+      "novelId": "demon-kings-greatest-enemy"
     }
   ],
   "updatedAt": "2026-12-24"
