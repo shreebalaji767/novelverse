@@ -12819,6 +12819,15 @@
       "path": "chapters/empress-resigned-villainous-eldest-daughter/epilogue.md",
       "publishedAt": "2026-11-30",
       "novelId": "empress-resigned-villainous-eldest-daughter"
+    },
+    {
+      "id": "demon-kings-greatest-enemy-ch01",
+      "number": "01",
+      "order": 1,
+      "title": "The World's Most Inconvenient Return",
+      "path": "./chapters/demon-kings-greatest-enemy/chapter-01.md",
+      "publishedAt": "2026-12-28",
+      "novelId": "demon-kings-greatest-enemy"
     }
   ],
   "updatedAt": "2026-12-24"
