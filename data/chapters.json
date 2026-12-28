@@ -12828,6 +12828,15 @@
       "path": "./chapters/demon-kings-greatest-enemy/chapter-01.md",
       "publishedAt": "2026-12-28",
       "novelId": "demon-kings-greatest-enemy"
+    },
+    {
+      "id": "demon-kings-greatest-enemy-ch02",
+      "number": "02",
+      "order": 2,
+      "title": "A Bookstore Is Not a National Treasure",
+      "path": "./chapters/demon-kings-greatest-enemy/chapter-02.md",
+      "publishedAt": "2026-12-28",
+      "novelId": "demon-kings-greatest-enemy"
     }
   ],
   "updatedAt": "2026-12-24"
