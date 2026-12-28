@@ -12945,6 +12945,15 @@
       "path": "./chapters/demon-kings-greatest-enemy/chapter-14.md",
       "publishedAt": "2026-12-28",
       "novelId": "demon-kings-greatest-enemy"
+    },
+    {
+      "id": "demon-kings-greatest-enemy-ch15",
+      "number": "15",
+      "order": 15,
+      "title": "The Village That Used Too Much Mana",
+      "path": "./chapters/demon-kings-greatest-enemy/chapter-15.md",
+      "publishedAt": "2026-12-28",
+      "novelId": "demon-kings-greatest-enemy"
     }
   ],
   "updatedAt": "2026-12-28"
