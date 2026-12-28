@@ -12900,6 +12900,15 @@
       "path": "./chapters/demon-kings-greatest-enemy/chapter-09.md",
       "publishedAt": "2026-12-28",
       "novelId": "demon-kings-greatest-enemy"
+    },
+    {
+      "id": "demon-kings-greatest-enemy-ch10",
+      "number": "10",
+      "order": 10,
+      "title": "The Stone That Should Have Stayed Buried",
+      "path": "./chapters/demon-kings-greatest-enemy/chapter-10.md",
+      "publishedAt": "2026-12-28",
+      "novelId": "demon-kings-greatest-enemy"
     }
   ],
   "updatedAt": "2026-12-24"
