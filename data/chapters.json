@@ -12864,6 +12864,15 @@
       "path": "./chapters/demon-kings-greatest-enemy/chapter-05.md",
       "publishedAt": "2026-12-28",
       "novelId": "demon-kings-greatest-enemy"
+    },
+    {
+      "id": "demon-kings-greatest-enemy-ch06",
+      "number": "06",
+      "order": 6,
+      "title": "The King Receives an Unexpected Answer",
+      "path": "./chapters/demon-kings-greatest-enemy/chapter-06.md",
+      "publishedAt": "2026-12-28",
+      "novelId": "demon-kings-greatest-enemy"
     }
   ],
   "updatedAt": "2026-12-24"
