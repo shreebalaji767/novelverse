@@ -12891,6 +12891,15 @@
       "path": "./chapters/demon-kings-greatest-enemy/chapter-08.md",
       "publishedAt": "2026-12-28",
       "novelId": "demon-kings-greatest-enemy"
+    },
+    {
+      "id": "demon-kings-greatest-enemy-ch09",
+      "number": "09",
+      "order": 9,
+      "title": "A Letter from Three Hundred Years Ago",
+      "path": "./chapters/demon-kings-greatest-enemy/chapter-09.md",
+      "publishedAt": "2026-12-28",
+      "novelId": "demon-kings-greatest-enemy"
     }
   ],
   "updatedAt": "2026-12-24"
