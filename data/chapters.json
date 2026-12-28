@@ -12927,7 +12927,16 @@
       "path": "./chapters/demon-kings-greatest-enemy/chapter-12.md",
       "publishedAt": "2026-12-28",
       "novelId": "demon-kings-greatest-enemy"
+    },
+    {
+      "id": "demon-kings-greatest-enemy-ch13",
+      "number": "13",
+      "order": 13,
+      "title": "The Messages Nobody Read",
+      "path": "./chapters/demon-kings-greatest-enemy/chapter-13.md",
+      "publishedAt": "2026-12-28",
+      "novelId": "demon-kings-greatest-enemy"
     }
   ],
-  "updatedAt": "2026-12-24"
+  "updatedAt": "2026-12-28"
 }
