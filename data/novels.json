@@ -9586,7 +9586,116 @@
         "Resolve all major mysteries, conflicts and character arcs within the main story. The ending must be complete and satisfying, not dependent on a sequel."
       ],
       "updatedAt": "2026-12-24"
+    },
+    {
+      "id": "demon-kings-greatest-enemy",
+      "title": "I Retired as the Demon King's Greatest Enemy. Why Is Everyone Still Afraid of Me?",
+      "subtitle": "A legendary archmage wants a quiet bookstore life. The world still thinks she might save—or end—it.",
+      "author": "Original NovelVerse Story",
+      "status": "ongoing",
+      "featured": true,
+      "coverMark": "EA",
+      "genres": [
+        "Fantasy",
+        "Comedy",
+        "Adventure",
+        "Slice of Life",
+        "Overpowered Female Protagonist",
+        "Historical Mystery",
+        "Political Fantasy",
+        "Magic"
+      ],
+      "tags": [
+        "Immortal Protagonist",
+        "Retired Hero",
+        "Bookstore",
+        "Ancient Magic",
+        "Magical Infrastructure",
+        "No Romance",
+        "100 Chapters",
+        "10 Arcs"
+      ],
+      "synopsis": "Three hundred years ago, Evelyn Ashbourne defeated the Demon King and ended the war that threatened the continent. The immense magic of the final battle transformed her into an immortal being. Exhausted by conflict and responsibility, she disappeared and spent the next three centuries in isolation. When she finally returns to civilization, she wants only a small house, a bookstore, good tea and a peaceful life. But an ordinary incident involving an ancient magical artifact accidentally reveals her identity. Royal investigators, historians, powerful mages, adventurers and political authorities begin arriving, each convinced that the return of humanity's greatest archmage must mean something extraordinary. Evelyn has no intention of becoming anyone's weapon, symbol or emergency solution. As the world confronts the damaged ancient magical network left behind by the final war, she must help others understand the past without surrendering the ordinary future she has chosen.",
+      "plannedChapterCount": 100,
+      "chapterCount": 0,
+      "storyArcs": [
+        {
+          "number": 1,
+          "title": "The World's Worst Retirement",
+          "chapters": "1–10",
+          "focus": "Evelyn returns after three centuries, secures a home and begins building the quiet life she wants."
+        },
+        {
+          "number": 2,
+          "title": "The Bookstore That Attracted Legends",
+          "chapters": "11–20",
+          "focus": "The bookstore opens, unusual visitors arrive and an ancient artifact accidentally reveals Evelyn's identity."
+        },
+        {
+          "number": 3,
+          "title": "The Kingdom That Could Not Relax",
+          "chapters": "21–30",
+          "focus": "Royal authorities, historians and mages struggle to understand her return while she tries to keep life ordinary."
+        },
+        {
+          "number": 4,
+          "title": "The Generation That Inherited a Legend",
+          "chapters": "31–40",
+          "focus": "The younger generation meets the woman behind the heroic histories and questions inherited assumptions."
+        },
+        {
+          "number": 5,
+          "title": "Beyond the Former Demon Empire",
+          "chapters": "41–50",
+          "focus": "Evelyn visits the rebuilding Demon Territories and confronts the practical legacy of the old war."
+        },
+        {
+          "number": 6,
+          "title": "The Companions Who Remained in History",
+          "chapters": "51–60",
+          "focus": "Old alliances, records and the lives of survivors reveal what official histories omitted."
+        },
+        {
+          "number": 7,
+          "title": "The Machinery Beneath the World",
+          "chapters": "61–70",
+          "focus": "The damaged ancient magical network is investigated and its original design and modern dependencies become clear."
+        },
+        {
+          "number": 8,
+          "title": "The World That Learned to Be Afraid",
+          "chapters": "71–80",
+          "focus": "Political fears and competing interests threaten cooperation as the network's risks become undeniable."
+        },
+        {
+          "number": 9,
+          "title": "The Last Emergency of the Ancient World",
+          "chapters": "81–90",
+          "focus": "The network crisis is addressed through coordinated work and fully resolved."
+        },
+        {
+          "number": 10,
+          "title": "A Proper Retirement",
+          "chapters": "91–100",
+          "focus": "Consequences are settled, the cast receives conclusions and Evelyn establishes her permanent bookstore home."
+        }
+      ],
+      "updatedAt": "2026-12-28",
+      "narrativeNotes": [
+        "Exactly 100 chapters across exactly 10 arcs, with 10 chapters per arc; no extra numbered chapters or sequel hook.",
+        "Absolutely no romance, romantic subplots, love interests or romance-based character development.",
+        "No fourth-wall breaks, author commentary, genre-awareness or references to the reader.",
+        "Evelyn remains immortal and retains all her original magical abilities; never weaken her arbitrarily.",
+        "Azrath Veyr genuinely died in the final battle three centuries ago. No resurrection, reincarnation, secret survival or return.",
+        "Evelyn survived through the transformation caused by the final battle's immense magic, then lived in isolation for 300 years.",
+        "Her identity is accidentally discovered through an ancient magical artifact.",
+        "The ancient magical network's history, design, dependencies and crisis must be fully resolved by the end of Arc 9.",
+        "Every important character, political conflict, historical question and subplot receives a meaningful conclusion by Chapter 100.",
+        "No filler, abandoned threads, continuity gaps, unexplained powers or contradictory timeline and geography.",
+        "The ending establishes Evelyn's bookstore as her permanent home. Aetheria reaches stable peace and she is no longer expected to save the world.",
+        "Text-only presentation: no illustrations, character art or embedded image links."
+      ]
     }
   ],
-  "updatedAt": "2026-12-24"
+  "updatedAt": "2026-12-28"
 }
