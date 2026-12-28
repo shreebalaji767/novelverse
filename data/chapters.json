@@ -12882,6 +12882,15 @@
       "path": "./chapters/demon-kings-greatest-enemy/chapter-07.md",
       "publishedAt": "2026-12-28",
       "novelId": "demon-kings-greatest-enemy"
+    },
+    {
+      "id": "demon-kings-greatest-enemy-ch08",
+      "number": "08",
+      "order": 8,
+      "title": "The Royal Guard Has a Very Difficult Assignment",
+      "path": "./chapters/demon-kings-greatest-enemy/chapter-08.md",
+      "publishedAt": "2026-12-28",
+      "novelId": "demon-kings-greatest-enemy"
     }
   ],
   "updatedAt": "2026-12-24"
