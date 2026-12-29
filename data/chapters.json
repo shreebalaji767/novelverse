@@ -12981,7 +12981,16 @@
       "path": "./chapters/demon-kings-greatest-enemy/chapter-18.md",
       "publishedAt": "2026-12-28",
       "novelId": "demon-kings-greatest-enemy"
+    },
+    {
+      "id": "demon-kings-greatest-enemy-ch19",
+      "number": "19",
+      "order": 19,
+      "title": "The Historian Who Found a Receipt",
+      "path": "./chapters/demon-kings-greatest-enemy/chapter-19.md",
+      "publishedAt": "2026-12-29",
+      "novelId": "demon-kings-greatest-enemy"
     }
   ],
-  "updatedAt": "2026-12-28"
+  "updatedAt": "2026-12-29"
 }
