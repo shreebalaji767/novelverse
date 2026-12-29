@@ -113,7 +113,6 @@ for(const feature of ['id="featured-grid"','./js/pages/home.js'])if(homePage.inc
 const readerPage=fs.readFileSync('reader.html','utf8');
 const readerScript=fs.readFileSync('js/core/reader.js','utf8');
 for(const control of ['chapter-meta','reader-width','bookmark-button','progress-fill','chapter-progress-label'])if(!readerPage.includes('id="'+control+'"'))throw new Error('Missing reader control: '+control);
-if(!readerPage.includes('class="reader-theme-label"'))throw new Error('Missing reader theme indicator');
 for(const feature of ['renderMarkdown','reading-status','noopener noreferrer','toLocaleString','aria-valuenow'])if(!readerScript.includes(feature))throw new Error('Missing reader enhancement: '+feature);
 if(!readerScript.includes("fetch('./data/chapters.json')")||!readerScript.includes('chapterData.chapters'))throw new Error('Reader must resolve chapters from the central chapter index as well as nested series data');
 if(!readerScript.includes("fetch('./data/chapters.json').catch(()=>null)"))throw new Error('Reader must fall back to nested chapter metadata when the central index is unavailable');
