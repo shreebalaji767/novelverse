@@ -121,7 +121,7 @@ if(!fs.readFileSync('css/reader.css','utf8').includes('max-width:min(var(--reade
 if(readerScript.includes('NovelVerseShelf.add')||readerScript.includes('novelverse.myLibrary.v1'))throw new Error('Reading chapters must never automatically add novels to My Library');
 if(!readerPage.includes('Reading never adds a series to My Library automatically'))throw new Error('Reader must explain that saving to My Library is always manual');
 const offlineShell=fs.readFileSync('sw.js','utf8');
-if(!/const VERSION='novelverse-shell-v[0-9]+'/.test(offlineShell))throw new Error('Offline shell cache must use a versioned cache key');
+if(!/const\s+VERSION\s*=\s*['"]novelverse-shell-v[0-9]+['"]/.test(offlineShell))throw new Error('Offline shell cache must use a versioned cache key');
 for(const asset of ['./assets/logo/novelverse-mark.svg','./assets/icons/download.png','./assets/vendor/jspdf.umd.min.js'])if(!offlineShell.includes(asset))throw new Error('Offline shell cache missing required asset: '+asset);
 if(!offlineShell.includes('./data/releases.json'))throw new Error('Release data must be cached for offline calendar access');
 if(!offlineShell.includes('./data/announcements.json')||!fs.readFileSync('js/pages/calendar.js','utf8').includes("getJSON('announcements.json')"))throw new Error('Calendar announcements must load and be cached for offline access');
