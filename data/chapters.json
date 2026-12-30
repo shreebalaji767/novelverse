@@ -13107,7 +13107,16 @@
       "path": "./chapters/demon-kings-greatest-enemy/chapter-32.md",
       "publishedAt": "2026-12-29",
       "novelId": "demon-kings-greatest-enemy"
+    },
+    {
+      "id": "demon-kings-greatest-enemy-ch33",
+      "number": "33",
+      "order": 33,
+      "title": "The Children Who Asked Better Questions",
+      "path": "./chapters/demon-kings-greatest-enemy/chapter-33.md",
+      "publishedAt": "2026-12-30",
+      "novelId": "demon-kings-greatest-enemy"
     }
   ],
-  "updatedAt": "2026-12-29"
+  "updatedAt": "2026-12-30"
 }
