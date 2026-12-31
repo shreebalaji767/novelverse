@@ -13179,7 +13179,16 @@
       "path": "./chapters/worlds-strongest-hero-quiet-life/epilogue.md",
       "publishedAt": "2026-12-21",
       "novelId": "worlds-strongest-hero-quiet-life"
+    },
+    {
+      "id": "demon-kings-greatest-enemy-ch41",
+      "number": "41",
+      "order": 41,
+      "title": "The Town Beyond the Border",
+      "path": "./chapters/demon-kings-greatest-enemy/chapter-41.md",
+      "publishedAt": "2026-12-31",
+      "novelId": "demon-kings-greatest-enemy"
     }
   ],
-  "updatedAt": "2026-12-30"
+  "updatedAt": "2026-12-31"
 }
