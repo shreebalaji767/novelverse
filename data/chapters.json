@@ -13188,7 +13188,16 @@
       "path": "./chapters/demon-kings-greatest-enemy/chapter-41.md",
       "publishedAt": "2026-12-31",
       "novelId": "demon-kings-greatest-enemy"
+    },
+    {
+      "id": "demon-kings-greatest-enemy-ch42",
+      "number": "42",
+      "order": 42,
+      "title": "The Other Side of the Map",
+      "path": "./chapters/demon-kings-greatest-enemy/chapter-42.md",
+      "publishedAt": "2027-01-01",
+      "novelId": "demon-kings-greatest-enemy"
     }
   ],
-  "updatedAt": "2026-12-31"
+  "updatedAt": "2027-01-01"
 }
