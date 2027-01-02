@@ -13287,7 +13287,16 @@
       "path": "./chapters/demon-kings-greatest-enemy/chapter-52.md",
       "publishedAt": "2027-01-02",
       "novelId": "demon-kings-greatest-enemy"
+    },
+    {
+      "id": "demon-kings-greatest-enemy-ch53",
+      "number": "53",
+      "order": 53,
+      "title": "The Doctor Who Refused to Choose",
+      "path": "./chapters/demon-kings-greatest-enemy/chapter-53.md",
+      "publishedAt": "2027-01-02",
+      "novelId": "demon-kings-greatest-enemy"
     }
   ],
-  "updatedAt": "2027-01-01"
+  "updatedAt": "2027-01-02"
 }
